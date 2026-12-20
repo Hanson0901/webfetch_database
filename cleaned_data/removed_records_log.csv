@@ -1,0 +1,522 @@
+﻿doc_id,batch,title,source_url,reason
+page_015,A,觀音坑溪,https://zh.wikipedia.org/wiki/%E8%A7%80%E9%9F%B3%E5%9D%91%E6%BA%AA,地理範圍不符：觀音坑溪位於新北市五股區，非桃園市觀音區
+page_015_ext_01,A,淡水河,https://zh.wikipedia.org/wiki/%E6%B7%A1%E6%B0%B4%E6%B2%B3,地理範圍不符：淡水河（由五股觀音坑溪延伸）非桃園市觀音區
+page_015_ext_02,A,觀音山 (新北市),https://zh.wikipedia.org/wiki/%E8%A7%80%E9%9F%B3%E5%B1%B1_(%E6%96%B0%E5%8C%97%E5%B8%82),地理範圍不符：觀音山位於新北市五股／八里區，非桃園市觀音區
+page_005_ext_05,B,潮汐預報 - 中央氣象署全球資訊網,https://www.cwa.gov.tw/V8/C/M/tide.html?NSeaID=NSea03,非觀音專屬內容：中央氣象署全國通用潮汐預報說明頁，正文未提及觀音區
+page_013_ext_02,C,蓮花園休閒農業區－農業易遊網,https://ezgo.ardswc.gov.tw/zh-tw/leisure-area/1529/,重複網址（跨組或 URL 編碼重複）
+page_013_ext_04,C,首頁 | 經濟部產業園區管理局臺北分局,https://www.bip.gov.tw/iphw/tpb/,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_06,C,網站導覽 | 經濟部觀音產業園區服務中心,https://www.bip.gov.tw/iphw/kuangin/index.do?id=99,網站導覽／隱私政策／行政表單雜訊
+page_013_ext_08,C,RSS | 經濟部觀音產業園區服務中心,https://www.bip.gov.tw/iphw/kuangin/index.do?id=80,網站導覽／隱私政策／行政表單雜訊
+page_013_ext_14,C,表單文件下載 | 經濟部觀音產業園區服務中心,https://www.bip.gov.tw/iphw/kuangin/index.do?id=download,網站導覽／隱私政策／行政表單雜訊
+page_013_ext_18,C,網路資源 | 經濟部觀音產業園區服務中心,https://www.bip.gov.tw/iphw/kuangin/index.do?id=70,網站導覽／隱私政策／行政表單雜訊
+page_013_ext_19,C,首頁 | 經濟部觀音產業園區服務中心,https://www.bip.gov.tw/iphw/kuangin/index.do?id=0,重複正文內容
+page_013_ext_21,C,經濟部產業園區管理局- 網站資料開放宣告,https://www.bip.gov.tw/page.aspx?pageid=2b22a8184c06e87f,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_22,C,經濟部產業園區管理局- 隱私權政策聲明,https://www.bip.gov.tw/page.aspx?pageid=5890c0f4b258de11,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_23,C,經濟部產業園區管理局- 網站安全政策,https://www.bip.gov.tw/page.aspx?pageid=71edf48eb01bcb07,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_24,C,桃園市觀音區戶政事務所,https://www.guanyin-hro.tycg.gov.tw/Advanced_Search.aspx?q=書表下載,空頁或極短雜訊（正文不足 60 字）
+page_013_ext_25,C,桃園市觀音區戶政事務所,https://www.guanyin-hro.tycg.gov.tw/Advanced_Search.aspx?q=門牌查詢,空頁或極短雜訊（正文不足 60 字）
+page_013_ext_26,C,認識我們,https://www.guanyin-hro.tycg.gov.tw/cl.aspx?n=13766,空頁或極短雜訊（正文不足 60 字）
+page_013_ext_27,C,主管介紹,https://www.guanyin-hro.tycg.gov.tw/cp.aspx?n=13767,網站導覽／隱私政策／行政表單雜訊
+page_013_ext_29,C,組織架構,https://www.guanyin-hro.tycg.gov.tw/cp.aspx?n=13769,網站導覽／隱私政策／行政表單雜訊
+page_013_ext_34,C,志工園地,https://www.guanyin-hro.tycg.gov.tw/cp.aspx?n=13775,網站導覽／隱私政策／行政表單雜訊
+page_013_ext_35,C,志工活動花絮,https://www.guanyin-hro.tycg.gov.tw/News_Photo.aspx?n=17201&sms=18535,網站導覽／隱私政策／行政表單雜訊
+page_013_ext_36,C,訊息公告,https://www.guanyin-hro.tycg.gov.tw/cl.aspx?n=13776,空頁或極短雜訊（正文不足 60 字）
+page_013_ext_38,C,活動花絮,https://www.guanyin-hro.tycg.gov.tw/News_Photo.aspx?n=18346&sms=18892,空頁或極短雜訊（正文不足 60 字）
+page_013_ext_39,C,藝文廊區,https://www.guanyin-hro.tycg.gov.tw/cl.aspx?n=27095,空頁或極短雜訊（正文不足 60 字）
+page_013_ext_40,C,業務資訊,https://www.guanyin-hro.tycg.gov.tw/cl.aspx?n=13779,空頁或極短雜訊（正文不足 60 字）
+page_013_ext_41,C,統計資訊-人口統計,https://www.guanyin-hro.tycg.gov.tw/cl.aspx?n=13780,空頁或極短雜訊（正文不足 60 字）
+page_013_ext_42,C,新住民專區,https://www.guanyin-hro.tycg.gov.tw/cl.aspx?n=13786,空頁或極短雜訊（正文不足 60 字）
+page_013_ext_43,C,門牌專區,https://www.guanyin-hro.tycg.gov.tw/cl.aspx?n=13793,空頁或極短雜訊（正文不足 60 字）
+page_013_ext_44,C,【公告】戶政收費標準,https://www.guanyin-hro.tycg.gov.tw/News_Content.aspx?n=13777&s=1098928,網站導覽／隱私政策／行政表單雜訊
+page_013_ext_45,C,便民服務,https://www.guanyin-hro.tycg.gov.tw/cl.aspx?n=13808,空頁或極短雜訊（正文不足 60 字）
+page_013_ext_46,C,桃園市各區戶所等待人數,https://www.guanyin-hro.tycg.gov.tw/cp.aspx?n=20219,空頁或極短雜訊（正文不足 60 字）
+page_013_ext_47,C,桃園市各區戶所線上取號,https://www.guanyin-hro.tycg.gov.tw/cp.aspx?n=25023,空頁或極短雜訊（正文不足 60 字）
+page_013_ext_48,C,常用服務,https://www.guanyin-hro.tycg.gov.tw/News_Link.aspx?n=13809&sms=15805,空頁或極短雜訊（正文不足 60 字）
+page_013_ext_49,C,線上申辦,https://www.guanyin-hro.tycg.gov.tw/ENews.aspx?n=13811&sms=17539,網站導覽／隱私政策／行政表單雜訊
+page_013_ext_50,C,桃園市代收代辦代送首次申辦護照服務,https://www.guanyin-hro.tycg.gov.tw/cp.aspx?n=13813,網站導覽／隱私政策／行政表單雜訊
+page_013_ext_51,C,跨機關通報進度查詢網頁,https://www.guanyin-hro.tycg.gov.tw/News_Link.aspx?n=13814&sms=15807,空頁或極短雜訊（正文不足 60 字）
+page_013_ext_53,C,書表下載,https://www.guanyin-hro.tycg.gov.tw/News.aspx?n=13817&sms=15808,網站導覽／隱私政策／行政表單雜訊
+page_013_ext_58,C,觀音甘泉寺,https://www.ganquan-temple.org.tw/news/活動公告,空頁或極短雜訊（正文不足 60 字）
+page_013_ext_59,C,觀音甘泉寺,https://www.ganquan-temple.org.tw/news/活動花絮,空頁或極短雜訊（正文不足 60 字）
+page_013_ext_61,C,心得分享,https://www.ganquan-temple.org.tw/blog,空頁或極短雜訊（正文不足 60 字）
+page_013_ext_62,C,觀音甘泉寺,https://www.ganquan-temple.org.tw/blog/贊普,空頁或極短雜訊（正文不足 60 字）
+page_013_ext_63,C,觀音甘泉寺,https://www.ganquan-temple.org.tw/blog/公益慈善,空頁或極短雜訊（正文不足 60 字）
+page_013_ext_64,C,觀音甘泉寺,https://www.ganquan-temple.org.tw/asset,空頁或極短雜訊（正文不足 60 字）
+page_013_ext_65,C,觀音甘泉寺,https://www.ganquan-temple.org.tw/asset/文物介紹,空頁或極短雜訊（正文不足 60 字）
+page_013_ext_66,C,聯絡我們,https://www.ganquan-temple.org.tw/contactus,網站導覽／隱私政策／行政表單雜訊
+page_013_ext_69,C,網站地圖,https://www.ganquan-temple.org.tw/sitemap,網站導覽／隱私政策／行政表單雜訊
+page_013_ext_70,C,觀音甘泉寺,https://www.ganquan-temple.org.tw/service/隱私權政策,網站導覽／隱私政策／行政表單雜訊
+page_013_ext_71,C,農業易遊網｜台灣最大休閒農業旅遊資訊入口平台,https://ezgo.ardswc.gov.tw/zh-tw/,非觀音頁面（農業易遊網他區／導覽頁）
+page_013_ext_72,C,發燒話題－農業易遊網,https://ezgo.ardswc.gov.tw/zh-tw/hot-topic/,非觀音頁面（農業易遊網他區／導覽頁）
+page_013_ext_73,C,2026 農遊行事曆－農業易遊網,https://ezgo.ardswc.gov.tw/zh-tw/events/,非觀音頁面（農業易遊網他區／導覽頁）
+page_013_ext_74,C,2026 農遊月報－農業易遊網,https://ezgo.ardswc.gov.tw/zh-tw/epapers/,非觀音頁面（農業易遊網他區／導覽頁）
+page_013_ext_75,C,社群精選－農業易遊網,https://ezgo.ardswc.gov.tw/zh-tw/social-medias/,非觀音頁面（農業易遊網他區／導覽頁）
+page_013_ext_76,C,人氣票選－農業易遊網,https://ezgo.ardswc.gov.tw/zh-tw/votes/,非觀音頁面（農業易遊網他區／導覽頁）
+page_013_ext_77,C,四季農遊體驗－農業易遊網,https://ezgo.ardswc.gov.tw/zh-tw/seasonal-tours/,非觀音頁面（農業易遊網他區／導覽頁）
+page_013_ext_78,C,精選農遊行程－農業易遊網,https://ezgo.ardswc.gov.tw/zh-tw/selected-tours/,非觀音頁面（農業易遊網他區／導覽頁）
+page_013_ext_79,C,精選專欄－農業易遊網,https://ezgo.ardswc.gov.tw/zh-tw/selected-columns/,非觀音頁面（農業易遊網他區／導覽頁）
+page_013_ext_80,C,熱門標籤－農業易遊網,https://ezgo.ardswc.gov.tw/zh-tw/tags/,非觀音頁面（農業易遊網他區／導覽頁）
+page_013_ext_81,C,主題玩法－農業易遊網,https://ezgo.ardswc.gov.tw/zh-tw/themes/,非觀音頁面（農業易遊網他區／導覽頁）
+page_013_ext_82,C,區域農遊－農業易遊網,https://ezgo.ardswc.gov.tw/zh-tw/areas/,非觀音頁面（農業易遊網他區／導覽頁）
+page_013_ext_83,C,休閒農業區－農業易遊網,https://ezgo.ardswc.gov.tw/zh-tw/leisure-areas/,非觀音頁面（農業易遊網他區／導覽頁）
+page_013_ext_84,C,休閒農場－農業易遊網,https://ezgo.ardswc.gov.tw/zh-tw/farms/,非觀音頁面（農業易遊網他區／導覽頁）
+page_013_ext_85,C,農村好店－農業易遊網,https://ezgo.ardswc.gov.tw/zh-tw/shops/,非觀音頁面（農業易遊網他區／導覽頁）
+page_013_ext_86,C,田媽媽－農業易遊網,https://ezgo.ardswc.gov.tw/zh-tw/tianmamas/,非觀音頁面（農業易遊網他區／導覽頁）
+page_013_ext_87,C,全部農遊點－農業易遊網,https://ezgo.ardswc.gov.tw/zh-tw/spots/,非觀音頁面（農業易遊網他區／導覽頁）
+page_013_ext_88,C,全部農遊點－農業易遊網,https://ezgo.ardswc.gov.tw/zh-tw/spots/?category=32,非觀音頁面（農業易遊網他區／導覽頁）
+page_013_ext_89,C,全部農遊點－農業易遊網,https://ezgo.ardswc.gov.tw/zh-tw/spots/?category=34,非觀音頁面（農業易遊網他區／導覽頁）
+page_013_ext_90,C,全部農遊點－農業易遊網,https://ezgo.ardswc.gov.tw/zh-tw/spots/?category=35,非觀音頁面（農業易遊網他區／導覽頁）
+page_013_ext_91,C,全部農遊點－農業易遊網,https://ezgo.ardswc.gov.tw/zh-tw/spots/?category=36,非觀音頁面（農業易遊網他區／導覽頁）
+page_013_ext_92,C,全部農遊點－農業易遊網,https://ezgo.ardswc.gov.tw/zh-tw/spots/?category=306,非觀音頁面（農業易遊網他區／導覽頁）
+page_013_ext_93,C,全部農遊點－農業易遊網,https://ezgo.ardswc.gov.tw/zh-tw/spots/?primary=81,非觀音頁面（農業易遊網他區／導覽頁）
+page_013_ext_94,C,全部農遊點－農業易遊網,https://ezgo.ardswc.gov.tw/zh-tw/spots/?primary=76,非觀音頁面（農業易遊網他區／導覽頁）
+page_013_ext_96,C,虛擬農遊－農業易遊網,https://ezgo.ardswc.gov.tw/zh-tw/immersive/,非觀音頁面（農業易遊網他區／導覽頁）
+page_013_ext_97,C,認識田媽媽－農業易遊網,https://ezgo.ardswc.gov.tw/zh-tw/gourment/tianmama/,非觀音頁面（農業易遊網他區／導覽頁）
+page_013_ext_98,C,記憶中的那一味－農業易遊網,https://ezgo.ardswc.gov.tw/zh-tw/dishes/,非觀音頁面（農業易遊網他區／導覽頁）
+page_013_ext_99,C,全部農遊點－農業易遊網,https://ezgo.ardswc.gov.tw/zh-tw/spots/?primary=74,非觀音頁面（農業易遊網他區／導覽頁）
+page_013_ext_100,C,全部農遊點－農業易遊網,"https://ezgo.ardswc.gov.tw/zh-tw/spots/?primary=83,84",非觀音頁面（農業易遊網他區／導覽頁）
+page_013_ext_102,C,公佈欄 | 經濟部觀音產業園區服務中心,https://www.bip.gov.tw/iphw/kuangin/bulletin.do?method=goContent&sn=109367,工業區全國性轉知公文（與觀音在地無關）
+page_013_ext_103,C,公佈欄 | 經濟部觀音產業園區服務中心,https://www.bip.gov.tw/iphw/kuangin/bulletin.do?method=goContent&sn=109366,工業區全國性轉知公文（與觀音在地無關）
+page_013_ext_106,C,網站導覽 | 經濟部產業園區管理局臺北分局,https://www.bip.gov.tw/iphw/tpb/index.do?id=99,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_107,C,常見問答集 | 經濟部產業園區管理局臺北分局,https://www.bip.gov.tw/iphw/tpb/tbfaq.do?method=list,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_108,C,RSS | 經濟部產業園區管理局臺北分局,https://www.bip.gov.tw/iphw/tpb/index.do?id=80,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_109,C,關於臺北分局 | 經濟部產業園區管理局臺北分局,https://www.bip.gov.tw/iphw/tpb/index.do?id=20,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_110,C,公佈欄 | 經濟部產業園區管理局臺北分局,https://www.bip.gov.tw/iphw/tpb/bulletin.do?method=list,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_111,C,活動訊息 | 經濟部產業園區管理局臺北分局,https://www.bip.gov.tw/iphw/tpb/activity.do?method=list,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_112,C,政令宣導 | 經濟部產業園區管理局臺北分局,https://www.bip.gov.tw/iphw/tpb/policy.do?method=list,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_113,C,入區相關規定 | 經濟部產業園區管理局臺北分局,https://www.bip.gov.tw/iphw/tpb/entreg.do?method=list,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_114,C,表單文件下載 | 經濟部產業園區管理局臺北分局,https://www.bip.gov.tw/iphw/tpb/index.do?id=download,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_115,C,廠商名錄 | 經濟部產業園區管理局臺北分局,https://www.bip.gov.tw/iphw/tpb/factory.do?method=list,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_116,C,網路資源 | 經濟部產業園區管理局臺北分局,https://www.bip.gov.tw/iphw/tpb/index.do?id=70,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_117,C,入區相關規定 | 經濟部產業園區管理局臺北分局,https://www.bip.gov.tw/iphw/tpb/entreg.do?method=goContent&sn=107682,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_118,C,入區相關規定 | 經濟部產業園區管理局臺北分局,https://www.bip.gov.tw/iphw/tpb/entreg.do?method=goContent&sn=93036,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_119,C,公佈欄 | 經濟部產業園區管理局臺北分局,https://www.bip.gov.tw/iphw/tpb/bulletin.do?method=goContent&sn=109377,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_120,C,公佈欄 | 經濟部產業園區管理局臺北分局,https://www.bip.gov.tw/iphw/tpb/bulletin.do?method=goContent&sn=109376,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_121,C,活動訊息 | 經濟部產業園區管理局臺北分局,https://www.bip.gov.tw/iphw/tpb/activity.do?method=goContent&sn=29864,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_122,C,活動訊息 | 經濟部產業園區管理局臺北分局,https://www.bip.gov.tw/iphw/tpb/activity.do?method=goContent&sn=29790,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_133,C,公佈欄 | 經濟部觀音產業園區服務中心,https://www.bip.gov.tw/iphw/kuangin/bulletin.do?method=goContent&sn=109348,工業區全國性轉知公文（與觀音在地無關）
+page_013_ext_134,C,公佈欄 | 經濟部觀音產業園區服務中心,https://www.bip.gov.tw/iphw/kuangin/bulletin.do?method=goContent&sn=109295,工業區全國性轉知公文（與觀音在地無關）
+page_013_ext_135,C,公佈欄 | 經濟部觀音產業園區服務中心,https://www.bip.gov.tw/iphw/kuangin/bulletin.do?method=goContent&sn=109292,工業區全國性轉知公文（與觀音在地無關）
+page_013_ext_136,C,公佈欄 | 經濟部觀音產業園區服務中心,https://www.bip.gov.tw/iphw/kuangin/bulletin.do?method=goContent&sn=109286,工業區全國性轉知公文（與觀音在地無關）
+page_013_ext_137,C,公佈欄 | 經濟部觀音產業園區服務中心,https://www.bip.gov.tw/iphw/kuangin/bulletin.do?method=goContent&sn=109262,工業區全國性轉知公文（與觀音在地無關）
+page_013_ext_138,C,公佈欄 | 經濟部觀音產業園區服務中心,https://www.bip.gov.tw/iphw/kuangin/bulletin.do?method=goContent&sn=109257,工業區全國性轉知公文（與觀音在地無關）
+page_013_ext_139,C,公佈欄 | 經濟部觀音產業園區服務中心,https://www.bip.gov.tw/iphw/kuangin/bulletin.do?method=goContent&sn=109256,工業區全國性轉知公文（與觀音在地無關）
+page_013_ext_140,C,公佈欄 | 經濟部觀音產業園區服務中心,https://www.bip.gov.tw/iphw/kuangin/bulletin.do?method=goContent&sn=109243,工業區全國性轉知公文（與觀音在地無關）
+page_013_ext_141,C,公佈欄 | 經濟部觀音產業園區服務中心,https://www.bip.gov.tw/iphw/kuangin/bulletin.do?method=list&page=2,分頁列表重複頁（公佈欄分頁）
+page_013_ext_142,C,公佈欄 | 經濟部觀音產業園區服務中心,https://www.bip.gov.tw/iphw/kuangin/bulletin.do?method=list&page=3,分頁列表重複頁（公佈欄分頁）
+page_013_ext_143,C,公佈欄 | 經濟部觀音產業園區服務中心,https://www.bip.gov.tw/iphw/kuangin/bulletin.do?method=list&page=4,分頁列表重複頁（公佈欄分頁）
+page_013_ext_144,C,公佈欄 | 經濟部觀音產業園區服務中心,https://www.bip.gov.tw/iphw/kuangin/bulletin.do?method=list&page=5,分頁列表重複頁（公佈欄分頁）
+page_013_ext_145,C,公佈欄 | 經濟部觀音產業園區服務中心,https://www.bip.gov.tw/iphw/kuangin/bulletin.do?method=list&page=6,分頁列表重複頁（公佈欄分頁）
+page_013_ext_146,C,公佈欄 | 經濟部觀音產業園區服務中心,https://www.bip.gov.tw/iphw/kuangin/bulletin.do?method=list&page=7,分頁列表重複頁（公佈欄分頁）
+page_013_ext_147,C,公佈欄 | 經濟部觀音產業園區服務中心,https://www.bip.gov.tw/iphw/kuangin/bulletin.do?method=list&page=8,分頁列表重複頁（公佈欄分頁）
+page_013_ext_148,C,公佈欄 | 經濟部觀音產業園區服務中心,https://www.bip.gov.tw/iphw/kuangin/bulletin.do?method=list&page=9,分頁列表重複頁（公佈欄分頁）
+page_013_ext_149,C,公佈欄 | 經濟部觀音產業園區服務中心,https://www.bip.gov.tw/iphw/kuangin/bulletin.do?method=list&page=10,分頁列表重複頁（公佈欄分頁）
+page_013_ext_150,C,公佈欄 | 經濟部觀音產業園區服務中心,https://www.bip.gov.tw/iphw/kuangin/bulletin.do?method=list&page=11,分頁列表重複頁（公佈欄分頁）
+page_013_ext_184,C,經濟部產業園區管理局- 網站導覽,https://www.bip.gov.tw/sitemap.aspx,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_185,C,經濟部產業園區管理局,https://www.bip.gov.tw/index.aspx,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_186,C,經濟部產業園區管理局- FAQ常見問答,https://www.bip.gov.tw/qa.aspx?pageid=075874dc882a5bfd,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_187,C,經濟部產業園區管理局- 民意信箱,https://www.bip.gov.tw/formemail.aspx?tid=45da8e73a81d495d&pageid=0a4848283dfe9c40,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_188,C,"Bureau of Industrial Parks, Ministry of Economic Affairs",https://www.bip.gov.tw/english/index.aspx,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_190,C,經濟部產業園區管理局- 科技產業園區,https://www.bip.gov.tw/pagelist.aspx?pageid=d029508289e436b7&nowid=1161169820bf2ac4,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_191,C,經濟部產業園區管理局- 臺北分局所轄產業園區,https://www.bip.gov.tw/friendlink.aspx?pageid=3459e2617205287e,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_192,C,經濟部產業園區管理局- 本局新聞,https://www.bip.gov.tw/list.aspx?pageid=5aa966ecd020763c,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_193,C,經濟部產業園區管理局- 訊息公告,https://www.bip.gov.tw/list.aspx?pageid=35c6d56cf2bc1f47,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_194,C,經濟部產業園區管理局- 活動訊息,https://www.bip.gov.tw/list.aspx?pageid=9aef2da48d1c26b7,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_195,C,經濟部產業園區管理局- 就業資訊,https://www.bip.gov.tw/list.aspx?pageid=fb7b56f7a69ce4bc,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_196,C,經濟部產業園區管理局- 業務法規,https://www.bip.gov.tw/lawlist.aspx?pageid=1f07e8862ba550cf,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_197,C,經濟部產業園區管理局- 網路相簿,https://www.bip.gov.tw/photos.aspx?pageid=327e35461197b44d,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_198,C,經濟部產業園區管理局- 勞工資訊,https://www.bip.gov.tw/list.aspx?pageid=7b98079d47d2133b,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_199,C,經濟部產業園區管理局- 園區區內事業名錄,https://www.bip.gov.tw/parkmanufacturerexport.aspx?pageid=5e01715488ed70f0,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_200,C,經濟部產業園區管理局- 投資指南,https://www.bip.gov.tw/pagelist.aspx?pageid=36fe40e3c355f116&nowid=36fe40e3c355f116,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_201,C,經濟部產業園區管理局- 廠商服務,https://www.bip.gov.tw/pagelist.aspx?pageid=f0435aa07e86514e&nowid=bc121365e7b1593d,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_202,C,經濟部產業園區管理局- 廉政園地,https://www.bip.gov.tw/pagelist.aspx?pageid=9e411e75899935ba&nowid=5a0eb18b87124450,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_203,C,經濟部產業園區管理局- 甄選園地,https://www.bip.gov.tw/list.aspx?pageid=3c8e85eb9ed6d47b,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_204,C,經濟部產業園區管理局- 115年摘要科技產業園區統計月報(SUMMARY),https://www.bip.gov.tw/formdownload.aspx?pageid=ba9bc8e2b5bc5183,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_205,C,經濟部產業園區管理局- 投資,https://www.bip.gov.tw/pagelist.aspx?pageid=80736c3f53d96f0c&nowid=80736c3f53d96f0c,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_206,C,經濟部產業園區管理局- 外貿,https://www.bip.gov.tw/pagelist.aspx?pageid=2d731b07f768cd64&nowid=f6aa1694bdf640d8,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_207,C,經濟部產業園區管理局- 工商,https://www.bip.gov.tw/pagelist.aspx?pageid=079f1fa027a4a3e7&nowid=54b18c71dbdb1a0c,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_208,C,經濟部產業園區管理局- 勞工,https://www.bip.gov.tw/pagelist.aspx?pageid=ee50d45d1c23f8fa&nowid=4fe70f0e92a3402e,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_209,C,經濟部產業園區管理局- 115年土地放租現況統計表,https://www.bip.gov.tw/formdownload.aspx?pageid=96db24ec1b9e3711,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_210,C,經濟部產業園區管理局- 115年來賓統計,https://www.bip.gov.tw/formdownload.aspx?pageid=17ea6b51236653d1,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_211,C,經濟部產業園區管理局- 園區簡介,https://www.bip.gov.tw/formdownload.aspx?pageid=cd3a207628fcff2c,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_212,C,經濟部產業園區管理局- 保管個資項目,https://www.bip.gov.tw/formdownload.aspx?pageid=065c2dca7c1dcd48,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_213,C,經濟部產業園區管理局- 本局相關連結,https://www.bip.gov.tw/links.aspx?pageid=71af3fadbed2da2c,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_214,C,觀音甘泉寺,https://www.ganquan-temple.org.tw/news/data/%E4%B8%99%E5%8D%88%E5%B9%B42-16%E6%A1%83%E5%9C%92%E7%94%98%E6%B3%89%E5%AF%BA,空頁或極短雜訊（正文不足 60 字）
+page_013_ext_216,C,觀音甘泉寺,https://www.ganquan-temple.org.tw/news/data/%E7%9F%B3%E8%A7%80%E9%9F%B3%E4%BD%9B%E7%A5%96%E7%A5%9E%E5%B0%8A%E9%9C%87%E9%9D%88%E7%B4%80%E5%BF%B5%E6%97%A5,空頁或極短雜訊（正文不足 60 字）
+page_013_ext_218,C,觀音甘泉寺,https://www.ganquan-temple.org.tw/news/data/%E6%A1%83%E5%9C%92-%E7%9F%B3%E8%A7%80%E9%9F%B3%E7%94%98%E6%B3%89%E5%AF%BA,空頁或極短雜訊（正文不足 60 字）
+page_013_ext_219,C,觀音甘泉寺,https://www.ganquan-temple.org.tw/news/data/%E8%90%AC%E5%AE%B6%E7%87%88%E7%81%AB%E6%A1%83%E5%9C%92%E8%A7%80%E9%9F%B3%E9%84%89,空頁或極短雜訊（正文不足 60 字）
+page_013_ext_222,C,觀音甘泉寺,https://www.ganquan-temple.org.tw/news/data/annual-events-calendar,甘泉寺站內雙路徑重複頁面
+page_013_ext_223,C,觀音甘泉寺,https://www.ganquan-temple.org.tw/news/data/%E8%81%8A%E8%81%8A%E5%AE%89%E5%A4%AA%E6%AD%B2%E9%82%A3%E4%BA%9B%E4%BA%8B,甘泉寺站內雙路徑重複頁面
+page_013_ext_224,C,觀音甘泉寺,https://www.ganquan-temple.org.tw/news/%E5%AA%92%E9%AB%94%E5%A0%B1%E5%B0%8E/%E4%B8%99%E5%8D%88%E5%B9%B42-16%E6%A1%83%E5%9C%92%E7%94%98%E6%B3%89%E5%AF%BA,空頁或極短雜訊（正文不足 60 字）
+page_013_ext_225,C,觀音甘泉寺,https://www.ganquan-temple.org.tw/news/%E5%AA%92%E9%AB%94%E5%A0%B1%E5%B0%8E/%E8%90%AC%E5%AE%B6%E7%87%88%E7%81%AB-%E6%A1%83%E5%9C%92%E8%A7%80%E9%9F%B3%E9%84%89-%E7%94%98%E6%B3%89%E5%AF%BA-%E6%96%B0%E5%B9%B4%E5%BF%AB%E6%A8%82,甘泉寺站內雙路徑重複頁面
+page_013_ext_226,C,觀音甘泉寺,https://www.ganquan-temple.org.tw/news/%E5%AA%92%E9%AB%94%E5%A0%B1%E5%B0%8E/%E7%9F%B3%E8%A7%80%E9%9F%B3%E4%BD%9B%E7%A5%96%E7%A5%9E%E5%B0%8A%E9%9C%87%E9%9D%88%E7%B4%80%E5%BF%B5%E6%97%A5,空頁或極短雜訊（正文不足 60 字）
+page_013_ext_227,C,觀音甘泉寺,https://www.ganquan-temple.org.tw/news/%E5%AA%92%E9%AB%94%E5%A0%B1%E5%B0%8E/%E8%90%AC%E5%AE%B6%E7%87%88%E7%81%AB-%E6%A1%83%E5%9C%92%E8%A7%80%E9%9F%B3%E9%84%89-%E7%94%98%E6%B3%89%E5%AF%BA-%E5%B9%B4%E5%BA%A6%E6%B4%BB%E5%8B%95,甘泉寺站內雙路徑重複頁面
+page_013_ext_228,C,觀音甘泉寺,https://www.ganquan-temple.org.tw/news/%E5%AA%92%E9%AB%94%E5%A0%B1%E5%B0%8E/%E6%A1%83%E5%9C%92-%E7%9F%B3%E8%A7%80%E9%9F%B3%E7%94%98%E6%B3%89%E5%AF%BA,空頁或極短雜訊（正文不足 60 字）
+page_013_ext_229,C,觀音甘泉寺,https://www.ganquan-temple.org.tw/news/%E5%AA%92%E9%AB%94%E5%A0%B1%E5%B0%8E/%E8%90%AC%E5%AE%B6%E7%87%88%E7%81%AB%E6%A1%83%E5%9C%92%E8%A7%80%E9%9F%B3%E9%84%89,空頁或極短雜訊（正文不足 60 字）
+page_013_ext_230,C,觀音甘泉寺,https://www.ganquan-temple.org.tw/news/%E5%AA%92%E9%AB%94%E5%A0%B1%E5%B0%8E/%E6%A1%83%E5%9C%92%E8%88%AA%E7%A9%BA%E5%9F%8E-%E8%A7%80%E9%9F%B3%E9%84%89%E7%94%98%E6%B3%89%E5%AF%BA%E5%90%84%E7%A5%88%E7%A6%8F%E6%96%B0%E7%87%88%E5%95%9F%E7%94%A8,甘泉寺站內雙路徑重複頁面
+page_013_ext_231,C,觀音甘泉寺,https://www.ganquan-temple.org.tw/news/%E5%AA%92%E9%AB%94%E5%A0%B1%E5%B0%8E/about-ganquan-temple,甘泉寺站內雙路徑重複頁面
+page_013_ext_233,C,觀音甘泉寺,https://www.ganquan-temple.org.tw/blog/%E8%B4%8A%E6%99%AE,空頁或極短雜訊（正文不足 60 字）
+page_013_ext_234,C,觀音甘泉寺,https://www.ganquan-temple.org.tw/blog/%E5%85%AC%E7%9B%8A%E6%85%88%E5%96%84,空頁或極短雜訊（正文不足 60 字）
+page_013_ext_235,C,觀音甘泉寺,https://www.ganquan-temple.org.tw/blog/%E8%B4%8A%E6%99%AE/114%E5%B9%B4%E5%BA%A6%E6%99%AE%E6%B8%A1%E6%B3%95%E6%9C%83,甘泉寺站內雙路徑重複頁面
+page_013_ext_238,C,觀音甘泉寺,https://www.ganquan-temple.org.tw/asset/%E6%96%87%E7%89%A9%E4%BB%8B%E7%B4%B9/%E7%9F%B3%E7%8D%85,甘泉寺站內雙路徑重複頁面
+page_013_ext_239,C,觀音甘泉寺,https://www.ganquan-temple.org.tw/news/%E6%B4%BB%E5%8B%95%E5%85%AC%E5%91%8A,空頁或極短雜訊（正文不足 60 字）
+page_013_ext_240,C,觀音甘泉寺,https://www.ganquan-temple.org.tw/aboutus/history,重複正文內容
+page_013_ext_241,C,觀音甘泉寺,https://www.ganquan-temple.org.tw/aboutus/%E5%A5%89%E7%A5%80%E7%A5%9E%E7%A5%87,甘泉寺站內雙路徑重複頁面
+page_013_ext_242,C,觀音甘泉寺,https://www.ganquan-temple.org.tw/aboutus/%E5%8F%83%E6%8B%9C%E9%A0%86%E5%BA%8F,甘泉寺站內雙路徑重複頁面
+page_013_ext_243,C,觀音甘泉寺,https://www.ganquan-temple.org.tw/news/%E6%B4%BB%E5%8B%95%E8%8A%B1%E7%B5%AE,空頁或極短雜訊（正文不足 60 字）
+page_013_ext_244,C,觀音甘泉寺,https://www.ganquan-temple.org.tw/news/%E5%AA%92%E9%AB%94%E5%A0%B1%E5%B0%8E,甘泉寺站內雙路徑重複頁面
+page_013_ext_245,C,會員登入－農業易遊網,https://ezgo.ardswc.gov.tw/zh-tw/member/login/,非觀音頁面（農業易遊網他區／導覽頁）
+page_013_ext_246,C,會員登入－農業易遊網,https://ezgo.ardswc.gov.tw/zh-tw/member/point-rules/,非觀音頁面（農業易遊網他區／導覽頁）
+page_013_ext_247,C,農遊行程－農業易遊網,https://ezgo.ardswc.gov.tw/zh-tw/tours/,非觀音頁面（農業易遊網他區／導覽頁）
+page_013_ext_251,C,農業易遊網-花東特色農遊,https://ezgo.ardswc.gov.tw/HappyAvenue,非觀音頁面（農業易遊網他區／導覽頁）
+page_013_ext_252,C,農業易遊網-臺三線尋香趣,https://ezgo.ardswc.gov.tw/RomanticAvenue,非觀音頁面（農業易遊網他區／導覽頁）
+page_013_ext_253,C,食農教育－農業易遊網,https://ezgo.ardswc.gov.tw/zh-tw/theme/agri-food-education/,非觀音頁面（農業易遊網他區／導覽頁）
+page_013_ext_254,C,樂活漁業－農業易遊網,https://ezgo.ardswc.gov.tw/zh-tw/theme/fishery/,非觀音頁面（農業易遊網他區／導覽頁）
+page_013_ext_255,C,2026 螢火蟲季-農業易遊網｜台灣最大休閒農業旅遊資訊入口平台,https://ezgo.ardswc.gov.tw/zh-TW/Front/FireflySeason,非觀音頁面（農業易遊網他區／導覽頁）
+page_013_ext_256,C,穆斯林友善農遊－農業易遊網,https://ezgo.ardswc.gov.tw/zh-tw/theme/muslim-friendly/,非觀音頁面（農業易遊網他區／導覽頁）
+page_013_ext_257,C,農遊專欄－農業易遊網,https://ezgo.ardswc.gov.tw/zh-tw/columns/,非觀音頁面（農業易遊網他區／導覽頁）
+page_013_ext_258,C,2025 農遊月報－農業易遊網,https://ezgo.ardswc.gov.tw/zh-tw/epapers/2025/,非觀音頁面（農業易遊網他區／導覽頁）
+page_013_ext_259,C,2027 農遊月報－農業易遊網,https://ezgo.ardswc.gov.tw/zh-tw/epapers/2027/,非觀音頁面（農業易遊網他區／導覽頁）
+page_013_ext_260,C,在地食令－農業易遊網,https://ezgo.ardswc.gov.tw/zh-tw/seasonal-foods/,非觀音頁面（農業易遊網他區／導覽頁）
+page_013_ext_262,C,休閒農業區－農業易遊網,https://ezgo.ardswc.gov.tw/zh-tw/leisure-areas/?category=31,非觀音頁面（農業易遊網他區／導覽頁）
+page_013_ext_263,C,休閒農業區－農業易遊網,https://ezgo.ardswc.gov.tw/zh-tw/leisure-areas/?category=32,非觀音頁面（農業易遊網他區／導覽頁）
+page_013_ext_264,C,休閒農業區－農業易遊網,https://ezgo.ardswc.gov.tw/zh-tw/leisure-areas/?category=33,非觀音頁面（農業易遊網他區／導覽頁）
+page_013_ext_265,C,休閒農業區－農業易遊網,https://ezgo.ardswc.gov.tw/zh-tw/leisure-areas/?category=34,非觀音頁面（農業易遊網他區／導覽頁）
+page_013_ext_266,C,休閒農業區－農業易遊網,https://ezgo.ardswc.gov.tw/zh-tw/leisure-areas/?category=36,非觀音頁面（農業易遊網他區／導覽頁）
+page_013_ext_267,C,休閒農場－農業易遊網,https://ezgo.ardswc.gov.tw/zh-tw/farms/?category=31,非觀音頁面（農業易遊網他區／導覽頁）
+page_013_ext_268,C,休閒農場－農業易遊網,https://ezgo.ardswc.gov.tw/zh-tw/farms/?category=32,非觀音頁面（農業易遊網他區／導覽頁）
+page_013_ext_269,C,休閒農場－農業易遊網,https://ezgo.ardswc.gov.tw/zh-tw/farms/?category=33,非觀音頁面（農業易遊網他區／導覽頁）
+page_013_ext_270,C,休閒農場－農業易遊網,https://ezgo.ardswc.gov.tw/zh-tw/farms/?category=34,非觀音頁面（農業易遊網他區／導覽頁）
+page_013_ext_271,C,休閒農場－農業易遊網,https://ezgo.ardswc.gov.tw/zh-tw/farms/?category=36,非觀音頁面（農業易遊網他區／導覽頁）
+page_013_ext_279,C,首頁 | 經濟部產業園區管理局臺北分局,https://www.bip.gov.tw/iphw/tpb/index.do?id=0,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_283,C,首頁 | 經濟部大武崙(兼瑞芳)產業園區服務中心,https://www.bip.gov.tw/iphw/dawulun/,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_284,C,首頁 | 經濟部新北產業園區服務中心,https://www.bip.gov.tw/iphw/wuku/,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_285,C,首頁 | 經濟部樹林產業園區服務中心,https://www.bip.gov.tw/iphw/shulin/,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_286,C,首頁 | 經濟部土城產業園區服務中心,https://www.bip.gov.tw/iphw/tucheng/,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_287,C,首頁 | 經濟部林口產業園區服務中心,https://www.bip.gov.tw/iphw/linkou/,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_288,C,首頁 | 經濟部大園產業園區服務中心,https://www.bip.gov.tw/iphw/dayuan/,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_289,C,首頁 | 經濟部中壢產業園區服務中心,https://www.bip.gov.tw/iphw/jhongli/,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_290,C,首頁 | 經濟部龜山產業園區服務中心,https://www.bip.gov.tw/iphw/gueishan/,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_291,C,首頁 | 經濟部桃園幼獅產業園區服務中心,https://www.bip.gov.tw/iphw/taoyuanyouth/,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_292,C,首頁 | 經濟部平鎮產業園區服務中心,https://www.bip.gov.tw/iphw/pingjhen/,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_293,C,首頁 | 經濟部新竹產業園區服務中心,https://www.bip.gov.tw/iphw/hsinchu/,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_294,C,首頁 | 經濟部龍德兼利澤產業園區服務中心,https://www.bip.gov.tw/iphw/lungte/,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_295,C,首頁 | 經濟部和平工業港管理小組,https://www.bip.gov.tw/iphw/hpharb/,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_296,C,首頁 | 經濟部美崙產業園區服務中心,https://www.bip.gov.tw/iphw/meeluen/,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_297,C,公佈欄 | 經濟部產業園區管理局臺北分局,https://www.bip.gov.tw/iphw/tpb/bulletin.do?method=goContent&sn=109375,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_298,C,公佈欄 | 經濟部產業園區管理局臺北分局,https://www.bip.gov.tw/iphw/tpb/bulletin.do?method=goContent&sn=109371,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_299,C,公佈欄 | 經濟部產業園區管理局臺北分局,https://www.bip.gov.tw/iphw/tpb/bulletin.do?method=goContent&sn=109370,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_300,C,公佈欄 | 經濟部產業園區管理局臺北分局,https://www.bip.gov.tw/iphw/tpb/bulletin.do?method=goContent&sn=109369,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_301,C,公佈欄 | 經濟部產業園區管理局臺北分局,https://www.bip.gov.tw/iphw/tpb/bulletin.do?method=goContent&sn=109368,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_302,C,公佈欄 | 經濟部產業園區管理局臺北分局,https://www.bip.gov.tw/iphw/tpb/bulletin.do?method=goContent&sn=109347,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_303,C,公佈欄 | 經濟部產業園區管理局臺北分局,https://www.bip.gov.tw/iphw/tpb/bulletin.do?method=goContent&sn=109367,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_304,C,公佈欄 | 經濟部產業園區管理局臺北分局,https://www.bip.gov.tw/iphw/tpb/bulletin.do?method=goContent&sn=109366,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_305,C,公佈欄 | 經濟部產業園區管理局臺北分局,https://www.bip.gov.tw/iphw/tpb/bulletin.do?method=list&page=2,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_306,C,公佈欄 | 經濟部產業園區管理局臺北分局,https://www.bip.gov.tw/iphw/tpb/bulletin.do?method=list&page=3,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_307,C,公佈欄 | 經濟部產業園區管理局臺北分局,https://www.bip.gov.tw/iphw/tpb/bulletin.do?method=list&page=4,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_308,C,公佈欄 | 經濟部產業園區管理局臺北分局,https://www.bip.gov.tw/iphw/tpb/bulletin.do?method=list&page=5,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_309,C,公佈欄 | 經濟部產業園區管理局臺北分局,https://www.bip.gov.tw/iphw/tpb/bulletin.do?method=list&page=6,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_310,C,公佈欄 | 經濟部產業園區管理局臺北分局,https://www.bip.gov.tw/iphw/tpb/bulletin.do?method=list&page=7,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_311,C,公佈欄 | 經濟部產業園區管理局臺北分局,https://www.bip.gov.tw/iphw/tpb/bulletin.do?method=list&page=8,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_312,C,活動訊息 | 經濟部產業園區管理局臺北分局,https://www.bip.gov.tw/iphw/tpb/activity.do?method=goContent&sn=29882,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_313,C,活動訊息 | 經濟部產業園區管理局臺北分局,https://www.bip.gov.tw/iphw/tpb/activity.do?method=goContent&sn=29883,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_314,C,活動訊息 | 經濟部產業園區管理局臺北分局,https://www.bip.gov.tw/iphw/tpb/activity.do?method=goContent&sn=29884,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_315,C,活動訊息 | 經濟部產業園區管理局臺北分局,https://www.bip.gov.tw/iphw/tpb/activity.do?method=goContent&sn=29881,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_316,C,活動訊息 | 經濟部產業園區管理局臺北分局,https://www.bip.gov.tw/iphw/tpb/activity.do?method=goContent&sn=29880,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_317,C,活動訊息 | 經濟部產業園區管理局臺北分局,https://www.bip.gov.tw/iphw/tpb/activity.do?method=goContent&sn=29875,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_318,C,活動訊息 | 經濟部產業園區管理局臺北分局,https://www.bip.gov.tw/iphw/tpb/activity.do?method=goContent&sn=29872,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_319,C,活動訊息 | 經濟部產業園區管理局臺北分局,https://www.bip.gov.tw/iphw/tpb/activity.do?method=goContent&sn=29868,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_320,C,活動訊息 | 經濟部產業園區管理局臺北分局,https://www.bip.gov.tw/iphw/tpb/activity.do?method=list&p=2,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_321,C,活動訊息 | 經濟部產業園區管理局臺北分局,https://www.bip.gov.tw/iphw/tpb/activity.do?method=list&p=3,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_322,C,入區相關規定 | 經濟部產業園區管理局臺北分局,https://www.bip.gov.tw/iphw/tpb/entreg.do?method=goContent&sn=104920,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_323,C,入區相關規定 | 經濟部產業園區管理局臺北分局,https://www.bip.gov.tw/iphw/tpb/entreg.do?method=goContent&sn=95316,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_324,C,入區相關規定 | 經濟部產業園區管理局臺北分局,https://www.bip.gov.tw/iphw/tpb/entreg.do?method=goContent&sn=93184,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_325,C,入區相關規定 | 經濟部產業園區管理局臺北分局,https://www.bip.gov.tw/iphw/tpb/entreg.do?method=goContent&sn=93161,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_326,C,入區相關規定 | 經濟部產業園區管理局臺北分局,https://www.bip.gov.tw/iphw/tpb/entreg.do?method=goContent&sn=93120,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_327,C,入區相關規定 | 經濟部產業園區管理局臺北分局,https://www.bip.gov.tw/iphw/tpb/entreg.do?method=goContent&sn=96040,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_328,C,入區相關規定 | 經濟部產業園區管理局臺北分局,https://www.bip.gov.tw/iphw/tpb/entreg.do?method=goContent&sn=93361,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_329,C,入區相關規定 | 經濟部產業園區管理局臺北分局,https://www.bip.gov.tw/iphw/tpb/entreg.do?method=goContent&sn=93348,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_330,C,入區相關規定 | 經濟部產業園區管理局臺北分局,https://www.bip.gov.tw/iphw/tpb/entreg.do?method=list&page=2&unitId=0511&lang=0,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_331,C,經濟部產業園區管理局- 廉政園地,https://www.bip.gov.tw/pagelist.aspx?pageid=9e411e75899935ba&nowid=5aed715db2d69f84,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_339,C,廠商名錄 | 經濟部產業園區管理局臺北分局,https://www.bip.gov.tw/iphw/tpb/factory.do?method=goContent&encId=526B4E384D4441774D5330774D4877774E5445784D444134,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_340,C,廠商名錄 | 經濟部產業園區管理局臺北分局,https://www.bip.gov.tw/iphw/tpb/factory.do?method=goContent&encId=565642384D4441774D5330774D4877774E5445784D444535,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_341,C,廠商名錄 | 經濟部產業園區管理局臺北分局,https://www.bip.gov.tw/iphw/tpb/factory.do?method=goContent&encId=536B46384D4441774D5330774D4877774E5445784D444533,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_342,C,廠商名錄 | 經濟部產業園區管理局臺北分局,https://www.bip.gov.tw/iphw/tpb/factory.do?method=goContent&encId=534646384D4441774D5330774D4877774E5445784D444531,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_344,C,廠商名錄 | 經濟部產業園區管理局臺北分局,https://www.bip.gov.tw/iphw/tpb/factory.do?method=goContent&encId=526B56384D4441774D5330774D4877774E5445784D444578,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_345,C,廠商名錄 | 經濟部產業園區管理局臺北分局,https://www.bip.gov.tw/iphw/tpb/factory.do?method=goContent&encId=534646384D4441774D5330774D5877774E5445784D444531,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_347,C,廠商名錄 | 經濟部產業園區管理局臺北分局,https://www.bip.gov.tw/iphw/tpb/factory.do?method=goContent&encId=534570384D4441774D5330774D5877774E5445784D444577,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_348,C,廠商名錄 | 經濟部產業園區管理局臺北分局,https://www.bip.gov.tw/iphw/tpb/factory.do?method=goContent&encId=534556384D4441774D5330774D5877774E5445784D444579,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_350,C,廠商名錄 | 經濟部產業園區管理局臺北分局,https://www.bip.gov.tw/iphw/tpb/factory.do?method=goContent&encId=53454E384D4441774D5330774D5877774E5445784D444530,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_352,C,廠商名錄 | 經濟部產業園區管理局臺北分局,https://www.bip.gov.tw/iphw/tpb/factory.do?method=goContent&encId=51304A384D4441774D5330774D5877774E5445784D444131,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_367,C,公佈欄 | 經濟部觀音產業園區服務中心,https://www.bip.gov.tw/iphw/kuangin/bulletin.do?method=goContent&sn=109242,工業區全國性轉知公文（與觀音在地無關）
+page_013_ext_368,C,公佈欄 | 經濟部觀音產業園區服務中心,https://www.bip.gov.tw/iphw/kuangin/bulletin.do?method=goContent&sn=109207,工業區全國性轉知公文（與觀音在地無關）
+page_013_ext_370,C,公佈欄 | 經濟部觀音產業園區服務中心,https://www.bip.gov.tw/iphw/kuangin/bulletin.do?method=goContent&sn=109184,工業區全國性轉知公文（與觀音在地無關）
+page_013_ext_371,C,公佈欄 | 經濟部觀音產業園區服務中心,https://www.bip.gov.tw/iphw/kuangin/bulletin.do?method=goContent&sn=109159,工業區全國性轉知公文（與觀音在地無關）
+page_013_ext_372,C,公佈欄 | 經濟部觀音產業園區服務中心,https://www.bip.gov.tw/iphw/kuangin/bulletin.do?method=goContent&sn=109158,工業區全國性轉知公文（與觀音在地無關）
+page_013_ext_373,C,公佈欄 | 經濟部觀音產業園區服務中心,https://www.bip.gov.tw/iphw/kuangin/bulletin.do?method=goContent&sn=109157,工業區全國性轉知公文（與觀音在地無關）
+page_013_ext_374,C,公佈欄 | 經濟部觀音產業園區服務中心,https://www.bip.gov.tw/iphw/kuangin/bulletin.do?method=goContent&sn=109143,工業區全國性轉知公文（與觀音在地無關）
+page_013_ext_375,C,公佈欄 | 經濟部觀音產業園區服務中心,https://www.bip.gov.tw/iphw/kuangin/bulletin.do?method=goContent&sn=109120,工業區全國性轉知公文（與觀音在地無關）
+page_013_ext_376,C,公佈欄 | 經濟部觀音產業園區服務中心,https://www.bip.gov.tw/iphw/kuangin/bulletin.do?method=goContent&sn=109051,工業區全國性轉知公文（與觀音在地無關）
+page_013_ext_377,C,公佈欄 | 經濟部觀音產業園區服務中心,https://www.bip.gov.tw/iphw/kuangin/bulletin.do?method=list&page=1,分頁列表重複頁（公佈欄分頁）
+page_013_ext_378,C,公佈欄 | 經濟部觀音產業園區服務中心,https://www.bip.gov.tw/iphw/kuangin/bulletin.do?method=goContent&sn=108990,工業區全國性轉知公文（與觀音在地無關）
+page_013_ext_379,C,公佈欄 | 經濟部觀音產業園區服務中心,https://www.bip.gov.tw/iphw/kuangin/bulletin.do?method=goContent&sn=108977,工業區全國性轉知公文（與觀音在地無關）
+page_013_ext_380,C,公佈欄 | 經濟部觀音產業園區服務中心,https://www.bip.gov.tw/iphw/kuangin/bulletin.do?method=goContent&sn=108972,工業區全國性轉知公文（與觀音在地無關）
+page_013_ext_381,C,公佈欄 | 經濟部觀音產業園區服務中心,https://www.bip.gov.tw/iphw/kuangin/bulletin.do?method=goContent&sn=108954,工業區全國性轉知公文（與觀音在地無關）
+page_013_ext_382,C,公佈欄 | 經濟部觀音產業園區服務中心,https://www.bip.gov.tw/iphw/kuangin/bulletin.do?method=goContent&sn=108893,工業區全國性轉知公文（與觀音在地無關）
+page_013_ext_383,C,公佈欄 | 經濟部觀音產業園區服務中心,https://www.bip.gov.tw/iphw/kuangin/bulletin.do?method=goContent&sn=108892,工業區全國性轉知公文（與觀音在地無關）
+page_013_ext_384,C,公佈欄 | 經濟部觀音產業園區服務中心,https://www.bip.gov.tw/iphw/kuangin/bulletin.do?method=goContent&sn=108820,工業區全國性轉知公文（與觀音在地無關）
+page_013_ext_385,C,公佈欄 | 經濟部觀音產業園區服務中心,https://www.bip.gov.tw/iphw/kuangin/bulletin.do?method=goContent&sn=108819,工業區全國性轉知公文（與觀音在地無關）
+page_013_ext_386,C,公佈欄 | 經濟部觀音產業園區服務中心,https://www.bip.gov.tw/iphw/kuangin/bulletin.do?method=goContent&sn=108790,工業區全國性轉知公文（與觀音在地無關）
+page_013_ext_387,C,公佈欄 | 經濟部觀音產業園區服務中心,https://www.bip.gov.tw/iphw/kuangin/bulletin.do?method=goContent&sn=108789,工業區全國性轉知公文（與觀音在地無關）
+page_013_ext_388,C,公佈欄 | 經濟部觀音產業園區服務中心,https://www.bip.gov.tw/iphw/kuangin/bulletin.do?method=goContent&sn=108787,工業區全國性轉知公文（與觀音在地無關）
+page_013_ext_389,C,公佈欄 | 經濟部觀音產業園區服務中心,https://www.bip.gov.tw/iphw/kuangin/bulletin.do?method=goContent&sn=108781,工業區全國性轉知公文（與觀音在地無關）
+page_013_ext_390,C,公佈欄 | 經濟部觀音產業園區服務中心,https://www.bip.gov.tw/iphw/kuangin/bulletin.do?method=goContent&sn=108739,工業區全國性轉知公文（與觀音在地無關）
+page_013_ext_391,C,公佈欄 | 經濟部觀音產業園區服務中心,https://www.bip.gov.tw/iphw/kuangin/bulletin.do?method=goContent&sn=108661,工業區全國性轉知公文（與觀音在地無關）
+page_013_ext_392,C,公佈欄 | 經濟部觀音產業園區服務中心,https://www.bip.gov.tw/iphw/kuangin/bulletin.do?method=goContent&sn=108639,工業區全國性轉知公文（與觀音在地無關）
+page_013_ext_393,C,公佈欄 | 經濟部觀音產業園區服務中心,https://www.bip.gov.tw/iphw/kuangin/bulletin.do?method=goContent&sn=108600,工業區全國性轉知公文（與觀音在地無關）
+page_013_ext_394,C,公佈欄 | 經濟部觀音產業園區服務中心,https://www.bip.gov.tw/iphw/kuangin/bulletin.do?method=goContent&sn=108586,工業區全國性轉知公文（與觀音在地無關）
+page_013_ext_395,C,公佈欄 | 經濟部觀音產業園區服務中心,https://www.bip.gov.tw/iphw/kuangin/bulletin.do?method=goContent&sn=108572,工業區全國性轉知公文（與觀音在地無關）
+page_013_ext_396,C,公佈欄 | 經濟部觀音產業園區服務中心,https://www.bip.gov.tw/iphw/kuangin/bulletin.do?method=goContent&sn=108541,工業區全國性轉知公文（與觀音在地無關）
+page_013_ext_397,C,公佈欄 | 經濟部觀音產業園區服務中心,https://www.bip.gov.tw/iphw/kuangin/bulletin.do?method=goContent&sn=108540,工業區全國性轉知公文（與觀音在地無關）
+page_013_ext_398,C,公佈欄 | 經濟部觀音產業園區服務中心,https://www.bip.gov.tw/iphw/kuangin/bulletin.do?method=goContent&sn=108396,工業區全國性轉知公文（與觀音在地無關）
+page_013_ext_399,C,公佈欄 | 經濟部觀音產業園區服務中心,https://www.bip.gov.tw/iphw/kuangin/bulletin.do?method=goContent&sn=108357,工業區全國性轉知公文（與觀音在地無關）
+page_013_ext_400,C,公佈欄 | 經濟部觀音產業園區服務中心,https://www.bip.gov.tw/iphw/kuangin/bulletin.do?method=goContent&sn=108270,工業區全國性轉知公文（與觀音在地無關）
+page_013_ext_401,C,公佈欄 | 經濟部觀音產業園區服務中心,https://www.bip.gov.tw/iphw/kuangin/bulletin.do?method=goContent&sn=107983,工業區全國性轉知公文（與觀音在地無關）
+page_013_ext_402,C,公佈欄 | 經濟部觀音產業園區服務中心,https://www.bip.gov.tw/iphw/kuangin/bulletin.do?method=goContent&sn=108131,工業區全國性轉知公文（與觀音在地無關）
+page_013_ext_403,C,公佈欄 | 經濟部觀音產業園區服務中心,https://www.bip.gov.tw/iphw/kuangin/bulletin.do?method=goContent&sn=107831,工業區全國性轉知公文（與觀音在地無關）
+page_013_ext_404,C,公佈欄 | 經濟部觀音產業園區服務中心,https://www.bip.gov.tw/iphw/kuangin/bulletin.do?method=goContent&sn=107824,工業區全國性轉知公文（與觀音在地無關）
+page_013_ext_405,C,公佈欄 | 經濟部觀音產業園區服務中心,https://www.bip.gov.tw/iphw/kuangin/bulletin.do?method=goContent&sn=107750,工業區全國性轉知公文（與觀音在地無關）
+page_013_ext_406,C,公佈欄 | 經濟部觀音產業園區服務中心,https://www.bip.gov.tw/iphw/kuangin/bulletin.do?method=goContent&sn=107724,工業區全國性轉知公文（與觀音在地無關）
+page_013_ext_407,C,公佈欄 | 經濟部觀音產業園區服務中心,https://www.bip.gov.tw/iphw/kuangin/bulletin.do?method=goContent&sn=107609,工業區全國性轉知公文（與觀音在地無關）
+page_013_ext_408,C,公佈欄 | 經濟部觀音產業園區服務中心,https://www.bip.gov.tw/iphw/kuangin/bulletin.do?method=goContent&sn=107462,工業區全國性轉知公文（與觀音在地無關）
+page_013_ext_409,C,公佈欄 | 經濟部觀音產業園區服務中心,https://www.bip.gov.tw/iphw/kuangin/bulletin.do?method=goContent&sn=107357,工業區全國性轉知公文（與觀音在地無關）
+page_013_ext_410,C,公佈欄 | 經濟部觀音產業園區服務中心,https://www.bip.gov.tw/iphw/kuangin/bulletin.do?method=goContent&sn=107279,工業區全國性轉知公文（與觀音在地無關）
+page_013_ext_411,C,公佈欄 | 經濟部觀音產業園區服務中心,https://www.bip.gov.tw/iphw/kuangin/bulletin.do?method=goContent&sn=107041,工業區全國性轉知公文（與觀音在地無關）
+page_013_ext_412,C,公佈欄 | 經濟部觀音產業園區服務中心,https://www.bip.gov.tw/iphw/kuangin/bulletin.do?method=goContent&sn=107017,工業區全國性轉知公文（與觀音在地無關）
+page_013_ext_413,C,公佈欄 | 經濟部觀音產業園區服務中心,https://www.bip.gov.tw/iphw/kuangin/bulletin.do?method=goContent&sn=107008,工業區全國性轉知公文（與觀音在地無關）
+page_013_ext_414,C,公佈欄 | 經濟部觀音產業園區服務中心,https://www.bip.gov.tw/iphw/kuangin/bulletin.do?method=goContent&sn=107005,工業區全國性轉知公文（與觀音在地無關）
+page_013_ext_415,C,公佈欄 | 經濟部觀音產業園區服務中心,https://www.bip.gov.tw/iphw/kuangin/bulletin.do?method=goContent&sn=106933,工業區全國性轉知公文（與觀音在地無關）
+page_013_ext_416,C,公佈欄 | 經濟部觀音產業園區服務中心,https://www.bip.gov.tw/iphw/kuangin/bulletin.do?method=goContent&sn=106932,工業區全國性轉知公文（與觀音在地無關）
+page_013_ext_418,C,公佈欄 | 經濟部觀音產業園區服務中心,https://www.bip.gov.tw/iphw/kuangin/bulletin.do?method=goContent&sn=106896,工業區全國性轉知公文（與觀音在地無關）
+page_013_ext_419,C,公佈欄 | 經濟部觀音產業園區服務中心,https://www.bip.gov.tw/iphw/kuangin/bulletin.do?method=goContent&sn=106877,工業區全國性轉知公文（與觀音在地無關）
+page_013_ext_420,C,公佈欄 | 經濟部觀音產業園區服務中心,https://www.bip.gov.tw/iphw/kuangin/bulletin.do?method=goContent&sn=106636,工業區全國性轉知公文（與觀音在地無關）
+page_013_ext_421,C,公佈欄 | 經濟部觀音產業園區服務中心,https://www.bip.gov.tw/iphw/kuangin/bulletin.do?method=goContent&sn=106634,工業區全國性轉知公文（與觀音在地無關）
+page_013_ext_422,C,公佈欄 | 經濟部觀音產業園區服務中心,https://www.bip.gov.tw/iphw/kuangin/bulletin.do?method=goContent&sn=106629,工業區全國性轉知公文（與觀音在地無關）
+page_013_ext_423,C,公佈欄 | 經濟部觀音產業園區服務中心,https://www.bip.gov.tw/iphw/kuangin/bulletin.do?method=goContent&sn=106306,工業區全國性轉知公文（與觀音在地無關）
+page_013_ext_424,C,公佈欄 | 經濟部觀音產業園區服務中心,https://www.bip.gov.tw/iphw/kuangin/bulletin.do?method=goContent&sn=106264,工業區全國性轉知公文（與觀音在地無關）
+page_013_ext_425,C,公佈欄 | 經濟部觀音產業園區服務中心,https://www.bip.gov.tw/iphw/kuangin/bulletin.do?method=goContent&sn=106219,工業區全國性轉知公文（與觀音在地無關）
+page_013_ext_426,C,公佈欄 | 經濟部觀音產業園區服務中心,https://www.bip.gov.tw/iphw/kuangin/bulletin.do?method=goContent&sn=106090,工業區全國性轉知公文（與觀音在地無關）
+page_013_ext_427,C,公佈欄 | 經濟部觀音產業園區服務中心,https://www.bip.gov.tw/iphw/kuangin/bulletin.do?method=goContent&sn=105868,工業區全國性轉知公文（與觀音在地無關）
+page_013_ext_428,C,公佈欄 | 經濟部觀音產業園區服務中心,https://www.bip.gov.tw/iphw/kuangin/bulletin.do?method=goContent&sn=105865,工業區全國性轉知公文（與觀音在地無關）
+page_013_ext_429,C,公佈欄 | 經濟部觀音產業園區服務中心,https://www.bip.gov.tw/iphw/kuangin/bulletin.do?method=goContent&sn=105844,工業區全國性轉知公文（與觀音在地無關）
+page_013_ext_430,C,公佈欄 | 經濟部觀音產業園區服務中心,https://www.bip.gov.tw/iphw/kuangin/bulletin.do?method=goContent&sn=105710,工業區全國性轉知公文（與觀音在地無關）
+page_013_ext_431,C,公佈欄 | 經濟部觀音產業園區服務中心,https://www.bip.gov.tw/iphw/kuangin/bulletin.do?method=goContent&sn=105704,工業區全國性轉知公文（與觀音在地無關）
+page_013_ext_432,C,公佈欄 | 經濟部觀音產業園區服務中心,https://www.bip.gov.tw/iphw/kuangin/bulletin.do?method=goContent&sn=105635,工業區全國性轉知公文（與觀音在地無關）
+page_013_ext_433,C,公佈欄 | 經濟部觀音產業園區服務中心,https://www.bip.gov.tw/iphw/kuangin/bulletin.do?method=goContent&sn=105597,工業區全國性轉知公文（與觀音在地無關）
+page_013_ext_434,C,公佈欄 | 經濟部觀音產業園區服務中心,https://www.bip.gov.tw/iphw/kuangin/bulletin.do?method=goContent&sn=105505,工業區全國性轉知公文（與觀音在地無關）
+page_013_ext_435,C,公佈欄 | 經濟部觀音產業園區服務中心,https://www.bip.gov.tw/iphw/kuangin/bulletin.do?method=goContent&sn=105445,工業區全國性轉知公文（與觀音在地無關）
+page_013_ext_436,C,公佈欄 | 經濟部觀音產業園區服務中心,https://www.bip.gov.tw/iphw/kuangin/bulletin.do?method=goContent&sn=105321,工業區全國性轉知公文（與觀音在地無關）
+page_013_ext_437,C,公佈欄 | 經濟部觀音產業園區服務中心,https://www.bip.gov.tw/iphw/kuangin/bulletin.do?method=goContent&sn=105304,工業區全國性轉知公文（與觀音在地無關）
+page_013_ext_438,C,公佈欄 | 經濟部觀音產業園區服務中心,https://www.bip.gov.tw/iphw/kuangin/bulletin.do?method=goContent&sn=105227,工業區全國性轉知公文（與觀音在地無關）
+page_013_ext_439,C,公佈欄 | 經濟部觀音產業園區服務中心,https://www.bip.gov.tw/iphw/kuangin/bulletin.do?method=goContent&sn=105192,工業區全國性轉知公文（與觀音在地無關）
+page_013_ext_440,C,公佈欄 | 經濟部觀音產業園區服務中心,https://www.bip.gov.tw/iphw/kuangin/bulletin.do?method=goContent&sn=105136,工業區全國性轉知公文（與觀音在地無關）
+page_013_ext_441,C,公佈欄 | 經濟部觀音產業園區服務中心,https://www.bip.gov.tw/iphw/kuangin/bulletin.do?method=goContent&sn=105129,工業區全國性轉知公文（與觀音在地無關）
+page_013_ext_442,C,公佈欄 | 經濟部觀音產業園區服務中心,https://www.bip.gov.tw/iphw/kuangin/bulletin.do?method=goContent&sn=104847,工業區全國性轉知公文（與觀音在地無關）
+page_013_ext_443,C,公佈欄 | 經濟部觀音產業園區服務中心,https://www.bip.gov.tw/iphw/kuangin/bulletin.do?method=goContent&sn=104784,工業區全國性轉知公文（與觀音在地無關）
+page_013_ext_444,C,公佈欄 | 經濟部觀音產業園區服務中心,https://www.bip.gov.tw/iphw/kuangin/bulletin.do?method=goContent&sn=104653,工業區全國性轉知公文（與觀音在地無關）
+page_013_ext_445,C,公佈欄 | 經濟部觀音產業園區服務中心,https://www.bip.gov.tw/iphw/kuangin/bulletin.do?method=goContent&sn=104563,工業區全國性轉知公文（與觀音在地無關）
+page_013_ext_446,C,公佈欄 | 經濟部觀音產業園區服務中心,https://www.bip.gov.tw/iphw/kuangin/bulletin.do?method=goContent&sn=104551,工業區全國性轉知公文（與觀音在地無關）
+page_013_ext_447,C,公佈欄 | 經濟部觀音產業園區服務中心,https://www.bip.gov.tw/iphw/kuangin/bulletin.do?method=goContent&sn=104741,工業區全國性轉知公文（與觀音在地無關）
+page_013_ext_448,C,公佈欄 | 經濟部觀音產業園區服務中心,https://www.bip.gov.tw/iphw/kuangin/bulletin.do?method=goContent&sn=104558,工業區全國性轉知公文（與觀音在地無關）
+page_013_ext_449,C,公佈欄 | 經濟部觀音產業園區服務中心,https://www.bip.gov.tw/iphw/kuangin/bulletin.do?method=goContent&sn=104396,工業區全國性轉知公文（與觀音在地無關）
+page_013_ext_450,C,公佈欄 | 經濟部觀音產業園區服務中心,https://www.bip.gov.tw/iphw/kuangin/bulletin.do?method=goContent&sn=104137,工業區全國性轉知公文（與觀音在地無關）
+page_013_ext_451,C,公佈欄 | 經濟部觀音產業園區服務中心,https://www.bip.gov.tw/iphw/kuangin/bulletin.do?method=goContent&sn=104133,工業區全國性轉知公文（與觀音在地無關）
+page_013_ext_452,C,公佈欄 | 經濟部觀音產業園區服務中心,https://www.bip.gov.tw/iphw/kuangin/bulletin.do?method=goContent&sn=104132,工業區全國性轉知公文（與觀音在地無關）
+page_013_ext_453,C,公佈欄 | 經濟部觀音產業園區服務中心,https://www.bip.gov.tw/iphw/kuangin/bulletin.do?method=goContent&sn=103755,工業區全國性轉知公文（與觀音在地無關）
+page_013_ext_454,C,公佈欄 | 經濟部觀音產業園區服務中心,https://www.bip.gov.tw/iphw/kuangin/bulletin.do?method=goContent&sn=103622,工業區全國性轉知公文（與觀音在地無關）
+page_013_ext_455,C,公佈欄 | 經濟部觀音產業園區服務中心,https://www.bip.gov.tw/iphw/kuangin/bulletin.do?method=goContent&sn=103524,工業區全國性轉知公文（與觀音在地無關）
+page_013_ext_456,C,公佈欄 | 經濟部觀音產業園區服務中心,https://www.bip.gov.tw/iphw/kuangin/bulletin.do?method=goContent&sn=103431,工業區全國性轉知公文（與觀音在地無關）
+page_013_ext_457,C,公佈欄 | 經濟部觀音產業園區服務中心,https://www.bip.gov.tw/iphw/kuangin/bulletin.do?method=goContent&sn=103335,工業區全國性轉知公文（與觀音在地無關）
+page_013_ext_458,C,公佈欄 | 經濟部觀音產業園區服務中心,https://www.bip.gov.tw/iphw/kuangin/bulletin.do?method=goContent&sn=103246,工業區全國性轉知公文（與觀音在地無關）
+page_013_ext_459,C,公佈欄 | 經濟部觀音產業園區服務中心,https://www.bip.gov.tw/iphw/kuangin/bulletin.do?method=goContent&sn=103244,工業區全國性轉知公文（與觀音在地無關）
+page_013_ext_460,C,公佈欄 | 經濟部觀音產業園區服務中心,https://www.bip.gov.tw/iphw/kuangin/bulletin.do?method=goContent&sn=103177,工業區全國性轉知公文（與觀音在地無關）
+page_013_ext_461,C,公佈欄 | 經濟部觀音產業園區服務中心,https://www.bip.gov.tw/iphw/kuangin/bulletin.do?method=goContent&sn=103319,工業區全國性轉知公文（與觀音在地無關）
+page_013_ext_462,C,公佈欄 | 經濟部觀音產業園區服務中心,https://www.bip.gov.tw/iphw/kuangin/bulletin.do?method=goContent&sn=103317,工業區全國性轉知公文（與觀音在地無關）
+page_013_ext_463,C,公佈欄 | 經濟部觀音產業園區服務中心,https://www.bip.gov.tw/iphw/kuangin/bulletin.do?method=goContent&sn=102800,工業區全國性轉知公文（與觀音在地無關）
+page_013_ext_464,C,公佈欄 | 經濟部觀音產業園區服務中心,https://www.bip.gov.tw/iphw/kuangin/bulletin.do?method=goContent&sn=102718,工業區全國性轉知公文（與觀音在地無關）
+page_013_ext_465,C,公佈欄 | 經濟部觀音產業園區服務中心,https://www.bip.gov.tw/iphw/kuangin/bulletin.do?method=goContent&sn=102709,工業區全國性轉知公文（與觀音在地無關）
+page_013_ext_466,C,公佈欄 | 經濟部觀音產業園區服務中心,https://www.bip.gov.tw/iphw/kuangin/bulletin.do?method=goContent&sn=102599,工業區全國性轉知公文（與觀音在地無關）
+page_013_ext_467,C,公佈欄 | 經濟部觀音產業園區服務中心,https://www.bip.gov.tw/iphw/kuangin/bulletin.do?method=goContent&sn=102511,工業區全國性轉知公文（與觀音在地無關）
+page_013_ext_468,C,公佈欄 | 經濟部觀音產業園區服務中心,https://www.bip.gov.tw/iphw/kuangin/bulletin.do?method=list&page=12,分頁列表重複頁（公佈欄分頁）
+page_013_ext_469,C,公佈欄 | 經濟部觀音產業園區服務中心,https://www.bip.gov.tw/iphw/kuangin/bulletin.do?method=list&page=13,分頁列表重複頁（公佈欄分頁）
+page_013_ext_470,C,公佈欄 | 經濟部觀音產業園區服務中心,https://www.bip.gov.tw/iphw/kuangin/bulletin.do?method=list&page=14,分頁列表重複頁（公佈欄分頁）
+page_013_ext_471,C,公佈欄 | 經濟部觀音產業園區服務中心,https://www.bip.gov.tw/iphw/kuangin/bulletin.do?method=list&page=15,分頁列表重複頁（公佈欄分頁）
+page_013_ext_472,C,公佈欄 | 經濟部觀音產業園區服務中心,https://www.bip.gov.tw/iphw/kuangin/bulletin.do?method=list&page=16,分頁列表重複頁（公佈欄分頁）
+page_013_ext_473,C,經濟部產業園區管理局- 局長介紹,https://www.bip.gov.tw/page.aspx?pageid=cebdd9807d700b40,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_474,C,經濟部產業園區管理局- 便民服務,https://www.bip.gov.tw/pagelist.aspx?pageid=5fd1826a304c6dcd&nowid=bb877b9dbdde3f37,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_475,C,"Bureau of Industrial Parks, Ministry of Economic Affairs- Sitemap",https://www.bip.gov.tw/english/sitemap.aspx,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_476,C,"Bureau of Industrial Parks, Ministry of Economic Affairs- Nanzih TIP",https://www.bip.gov.tw/english/page.aspx?pageid=53960b98a33f336b,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_477,C,"Bureau of Industrial Parks, Ministry of Economic Affairs- Kaohsiung Cianjhen Technology Industrial Park",https://www.bip.gov.tw/english/page.aspx?pageid=2672909c0aae9b3a,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_478,C,"Bureau of Industrial Parks, Ministry of Economic Affairs- Kaohsiung Software Park",https://www.bip.gov.tw/english/page.aspx?pageid=f2b8a0da03fad78f,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_479,C,"Bureau of Industrial Parks, Ministry of Economic Affairs- Taichung Tanzi Technology Industrial Park",https://www.bip.gov.tw/english/page.aspx?pageid=b7c9e14939b35bb0,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_480,C,"Bureau of Industrial Parks, Ministry of Economic Affairs- Taichung Software Park",https://www.bip.gov.tw/english/page.aspx?pageid=fdcd18e6f4ff0b1c,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_481,C,"Bureau of Industrial Parks, Ministry of Economic Affairs- Taichung Port Technology Industrial Park",https://www.bip.gov.tw/english/page.aspx?pageid=0aafc9f8551d6164,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_482,C,"Bureau of Industrial Parks, Ministry of Economic Affairs- Kaohsiung Linkuang Technology Industrial Park",https://www.bip.gov.tw/english/page.aspx?pageid=cd27f1cf3682e924,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_483,C,"Bureau of Industrial Parks, Ministry of Economic Affairs- Pingtung Technology Industrial Park",https://www.bip.gov.tw/english/page.aspx?pageid=6145b2396e058a86,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_484,C,"Bureau of Industrial Parks, Ministry of Economic Affairs- Kaohsiung Chenggong Logistics Park",https://www.bip.gov.tw/english/page.aspx?pageid=377b9fdaca6edc82,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_485,C,"Bureau of Industrial Parks, Ministry of Economic Affairs- Latest News",https://www.bip.gov.tw/english/list.aspx?pageid=32b13bb28f1cda3f,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_486,C,"Bureau of Industrial Parks, Ministry of Economic Affairs- Regulations",https://www.bip.gov.tw/english/formdownload.aspx?pageid=bb4b6204eec4862f,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_487,C,"Bureau of Industrial Parks, Ministry of Economic Affairs- Photo",https://www.bip.gov.tw/english/list.aspx?pageid=b9b6ff993c09d56c,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_488,C,"Bureau of Industrial Parks, Ministry of Economic Affairs- Investment Requirements",https://www.bip.gov.tw/english/page.aspx?pageid=20eba8186eabcf1d,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_489,C,"Bureau of Industrial Parks, Ministry of Economic Affairs- Conditions for Investment and Establishment",https://www.bip.gov.tw/english/page.aspx?pageid=1027c7f4aa49e7fa,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_490,C,經濟部產業園區管理局- 111年摘要科技產業園區統計月報(SUMMARY),https://www.bip.gov.tw/formdownload.aspx?pageid=c37c966dfd6a4fcc,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_491,C,"Bureau of Industrial Parks, Ministry of Economic Affairs- Foreign trade",https://www.bip.gov.tw/english/pagelist.aspx?pageid=6d8e69ce251614f5&nowid=6d8e69ce251614f5,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_492,C,"Bureau of Industrial Parks, Ministry of Economic Affairs- Industry and commerce",https://www.bip.gov.tw/english/pagelist.aspx?pageid=9edd6bfd715f7016&nowid=9edd6bfd715f7016,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_496,C,"Bureau of Industrial Parks, Ministry of Economic Affairs- Guidelines for the Control of Total Volume",https://www.bip.gov.tw/english/page.aspx?pageid=3771ff332e5752f5,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_497,C,"Bureau of Industrial Parks, Ministry of Economic Affairs- Governmental Website Open Data Declaration",https://www.bip.gov.tw/english/page.aspx?pageid=e91b6cf8b56f1759,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_498,C,"Bureau of Industrial Parks, Ministry of Economic Affairs- Privacy Policy Statement",https://www.bip.gov.tw/english/page.aspx?pageid=eba5b9355f27d615,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_499,C,"Bureau of Industrial Parks, Ministry of Economic Affairs- Network Security Protection Measure",https://www.bip.gov.tw/english/page.aspx?pageid=a1baf71cb1bd04db,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_500,C,"Bureau of Industrial Parks, Ministry of Economic Affairs- Director General Introduction",https://www.bip.gov.tw/english/page.aspx?pageid=28a47107474f13db,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_501,C,"Bureau of Industrial Parks, Ministry of Economic Affairs- Origin",https://www.bip.gov.tw/english/page.aspx?pageid=ce7b2de9e958965c,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_502,C,"Bureau of Industrial Parks, Ministry of Economic Affairs- Division duties of the BIP",https://www.bip.gov.tw/english/page.aspx?pageid=a268c7851e93eb40,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_503,C,"Bureau of Industrial Parks, Ministry of Economic Affairs- The office's organizational structure",https://www.bip.gov.tw/english/page.aspx?pageid=2662c6ec24b5ce3a,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_504,C,"Bureau of Industrial Parks, Ministry of Economic Affairs- Search",https://www.bip.gov.tw/english/searchall.aspx,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_505,C,經濟部產業園區管理局- 園區,https://www.bip.gov.tw/pagelist.aspx?pageid=0d6a4ecb0ecd4a42&nowid=d029508289e436b7,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_506,C,經濟部產業園區管理局- 園區簡介,https://www.bip.gov.tw/page.aspx?pageid=79285697a9c68b88,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_507,C,經濟部產業園區管理局- 園區簡介,https://www.bip.gov.tw/page.aspx?pageid=2eb53cce859507e1,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_508,C,經濟部產業園區管理局- 園管局臺中軟體園區數位轉型服務團展現成果 數創大賞注入產業新動能,https://www.bip.gov.tw/info.aspx?pageid=5aa966ecd020763c&cid=71e67de4b12f1519,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_509,C,經濟部產業園區管理局- 經濟部︰持續特工區監測 落實各項減污承諾 維護區域空品,https://www.bip.gov.tw/info.aspx?pageid=5aa966ecd020763c&cid=e92c42a313806758,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_510,C,經濟部產業園區管理局- 瑞儀光電持續深耕高雄 新建廠房今上梁 估創造300個就業機會,https://www.bip.gov.tw/info.aspx?pageid=5aa966ecd020763c&cid=8eb1f9f57cb85812,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_511,C,經濟部產業園區管理局- 園管局智慧治理升級 AI辨識工業管線風險 污水智慧管網提升收費效益,https://www.bip.gov.tw/info.aspx?pageid=5aa966ecd020763c&cid=261b96b255765385,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_512,C,經濟部產業園區管理局- 楠梓園區徵才18日登場 釋出逾300個職缺,https://www.bip.gov.tw/info.aspx?pageid=5aa966ecd020763c&cid=ed44c345a6ae3714,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_513,C,經濟部產業園區管理局- 園管局強化園區安全韌性 實兵演練結合高階管理 公私協力提升複合災害應變力,https://www.bip.gov.tw/info.aspx?pageid=5aa966ecd020763c&cid=0c4bea46d3d481b4,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_514,C,經濟部產業園區管理局- AI賦能產業園區 經濟部攜手六都推動智慧治理新升級,https://www.bip.gov.tw/info.aspx?pageid=5aa966ecd020763c&cid=59a1b051b83652b0,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_515,C,"經濟部產業園區管理局- 矽品精密千億投資雲林產業園區 打造中部先進封裝新聚落 創造2,200個就業",https://www.bip.gov.tw/info.aspx?pageid=5aa966ecd020763c&cid=c38a0a45c74c9057,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_516,C,經濟部產業園區管理局- 半導體供應鏈高機能材料領導廠商 台灣日東電工投資44.83億元高雄新廠竣工,https://www.bip.gov.tw/info.aspx?pageid=5aa966ecd020763c&cid=e5ef453617d74bd3,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_517,C,經濟部產業園區管理局- 產業園區管理局高屏分局新任分局長吳淼文就職視事 持續推動升級轉型 打造智慧安全永續園區,https://www.bip.gov.tw/info.aspx?pageid=5aa966ecd020763c&cid=2ffb60323c06f11d,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_518,C,經濟部產業園區管理局- 經濟部產業園區管理局公告楠梓科技產業園區作業單位服務大樓及從業員工育樂活動中心等建物受理投資申請，歡迎有意投資進駐之投資人提出申請,https://www.bip.gov.tw/info.aspx?pageid=35c6d56cf2bc1f47&cid=e08bd26e7c0ff3e8,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_519,C,經濟部產業園區管理局- 有關經濟部產業園區管理局楠梓示範員工子女非營利幼兒園114學年度財務資訊公告，敬請參閱。,https://www.bip.gov.tw/info.aspx?pageid=35c6d56cf2bc1f47&cid=687e771992db440d,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_520,C,經濟部產業園區管理局- 掌握綠色競爭力！經濟部「永續發展專區」網站全新上線，歡迎各界踴躍點閱,https://www.bip.gov.tw/info.aspx?pageid=35c6d56cf2bc1f47&cid=0d92982b2e3d566f,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_521,C,經濟部產業園區管理局- 經濟部公告：預告修正「產業創新條例」第四十三條。,https://www.bip.gov.tw/info.aspx?pageid=35c6d56cf2bc1f47&cid=8cd938b0e6b19a6d,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_522,C,經濟部產業園區管理局- 公告「受理115年度龍德等58處產業園區用地變更規劃（一般類型案適用）申請」,https://www.bip.gov.tw/info.aspx?pageid=35c6d56cf2bc1f47&cid=14516c973105af9e,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_523,C,經濟部產業園區管理局- 公告經濟部轄管產業園區土地或建築物租售審查於整併後之投資申請書書件變更,https://www.bip.gov.tw/info.aspx?pageid=35c6d56cf2bc1f47&cid=287b24c04fac0f22,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_524,C,經濟部產業園區管理局- 115年中小企業資安專家會談諮詢服務計畫,https://www.bip.gov.tw/info.aspx?pageid=35c6d56cf2bc1f47&cid=1a9fa3ae74842fdd,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_525,C,經濟部產業園區管理局- 嘉義中埔產業園區第一區第三期產業用地(ㄧ) 土地第二次公告，自115年3月11日起受理申請，適用「產業園區土地出租優惠方案(第4期)執行計畫」，詳如公告及出租手冊，歡迎有意願申租廠商儘速申請。,https://www.bip.gov.tw/info.aspx?pageid=35c6d56cf2bc1f47&cid=85ee3e96f4d1d0a7,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_526,C,經濟部產業園區管理局- 產業園區下水道系統營運中心及冷卻水廠 113年度營運績效評定結果,https://www.bip.gov.tw/info.aspx?pageid=35c6d56cf2bc1f47&cid=a44c476a1be77aaa,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_527,C,經濟部產業園區管理局- 115年度小人提計畫說明會熱情邀約【勞動部免費補助】,https://www.bip.gov.tw/info.aspx?pageid=35c6d56cf2bc1f47&cid=55ba2e0990b51d3d,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_528,C,經濟部產業園區管理局- 從服中心第679期電子報,https://www.bip.gov.tw/info.aspx?pageid=9aef2da48d1c26b7&cid=ef0b9e13215fca86,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_529,C,經濟部產業園區管理局- 從服中心第678期電子報,https://www.bip.gov.tw/info.aspx?pageid=9aef2da48d1c26b7&cid=0eb8c9a293a06043,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_530,C,經濟部產業園區管理局- 從服中心第677期電子報,https://www.bip.gov.tw/info.aspx?pageid=9aef2da48d1c26b7&cid=45e6f614993e2bd1,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_531,C,經濟部產業園區管理局- 楠梓科技產業園區從業員工育樂活動中心場地規定及收費標準表(修訂版),https://www.bip.gov.tw/info.aspx?pageid=9aef2da48d1c26b7&cid=591a5c6a3d95e28d,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_532,C,經濟部產業園區管理局- 115年供應鏈韌性輔導計畫正式啟動！,https://www.bip.gov.tw/info.aspx?pageid=9aef2da48d1c26b7&cid=996b619b900ee68f,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_533,C,經濟部產業園區管理局- 113年供應鏈韌性研討會與推動案例分享,https://www.bip.gov.tw/info.aspx?pageid=9aef2da48d1c26b7&cid=200050c33a5a5022,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_534,C,經濟部產業園區管理局- 經濟部所屬產業園區管理機構約僱人員甄選112年及113年考題,https://www.bip.gov.tw/info.aspx?pageid=fb7b56f7a69ce4bc&cid=b3ee9b04106838aa,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_535,C,經濟部產業園區管理局- 經濟部產業園區管理局勞資爭議調解人名冊,https://www.bip.gov.tw/info.aspx?pageid=7b98079d47d2133b&cid=00cc6a6f9e48236c,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_536,C,經濟部產業園區管理局- 經濟部產業園區管理局勞資爭議調解委員名冊,https://www.bip.gov.tw/info.aspx?pageid=7b98079d47d2133b&cid=464228dee654643f,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_537,C,經濟部產業園區管理局- 勞動部「因應美國關稅我國出口供應鏈支持方案專區」,https://www.bip.gov.tw/info.aspx?pageid=7b98079d47d2133b&cid=917701390dc73143,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_538,C,經濟部產業園區管理局- 經濟部產業園區管理局第5屆勞資爭議仲裁委員名冊,https://www.bip.gov.tw/info.aspx?pageid=7b98079d47d2133b&cid=532787872fe719d0,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_539,C,經濟部產業園區管理局- 經濟部產業園區管理局第5屆勞資爭議仲裁人名冊,https://www.bip.gov.tw/info.aspx?pageid=7b98079d47d2133b&cid=034efbbbfebe0c00,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_540,C,經濟部產業園區管理局- 經濟部產業園區管理局就業歧視評議委員會第2屆委員名單,https://www.bip.gov.tw/info.aspx?pageid=7b98079d47d2133b&cid=ab656de1e9b7abbe,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_541,C,經濟部產業園區管理局- 經濟部產業園區管理局處理違反勞動基準法事件統一裁罰要點,https://www.bip.gov.tw/info.aspx?pageid=7b98079d47d2133b&cid=71317355e1a3c7ec,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_542,C,經濟部產業園區管理局- 勞動部勞工法律扶助申請書,https://www.bip.gov.tw/info.aspx?pageid=7b98079d47d2133b&cid=84c70b02c55854bb,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_543,C,經濟部產業園區管理局- 勞動派遣權益指導原則及契約約定事項,https://www.bip.gov.tw/info.aspx?pageid=7b98079d47d2133b&cid=fff0b8039f959ced,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_544,C,經濟部產業園區管理局- 事業單位大量解僱計畫書,https://www.bip.gov.tw/info.aspx?pageid=7b98079d47d2133b&cid=3efe1dcc807a04c2,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_547,C,經濟部產業園區管理局- 廠商服務,https://www.bip.gov.tw/pagelist.aspx?pageid=f0435aa07e86514e&nowid=49fca46d46336c5e,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_548,C,經濟部產業園區管理局- 廠商服務,https://www.bip.gov.tw/pagelist.aspx?pageid=f0435aa07e86514e&nowid=4c19a0252bbef869,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_549,C,經濟部產業園區管理局- 投資設立條件,https://www.bip.gov.tw/page.aspx?pageid=2aed707093c857d2,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_550,C,經濟部產業園區管理局- 主要費用（下列費用如變更時，依新核定標準計收）,https://www.bip.gov.tw/page.aspx?pageid=3af5ff11a08d5eb7,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_551,C,經濟部產業園區管理局- 區內事業設立,https://www.bip.gov.tw/page.aspx?pageid=7cbd3d1755b38a30,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_552,C,經濟部產業園區管理局- 區內事業撤資,https://www.bip.gov.tw/page.aspx?pageid=d119eb08cd9b6c22,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_553,C,經濟部產業園區管理局- 區內事業增資、減資,https://www.bip.gov.tw/page.aspx?pageid=971fd6ce50d6e0a8,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_554,C,經濟部產業園區管理局- 區內事業投資計畫變更,https://www.bip.gov.tw/page.aspx?pageid=e5014e71e5adb756,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_555,C,經濟部產業園區管理局- 僑外資事業投資額審定,https://www.bip.gov.tw/page.aspx?pageid=5da2859355a0b81c,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_556,C,經濟部產業園區管理局- 僑外投資人股份轉受讓,https://www.bip.gov.tw/page.aspx?pageid=fb9ef82c9f4d5bdf,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_557,C,經濟部產業園區管理局- 區內事業之廢品下腳處理查驗,https://www.bip.gov.tw/page.aspx?pageid=25639c15291402a9,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_558,C,經濟部產業園區管理局- 推薦區內事業創櫃板登錄,https://www.bip.gov.tw/page.aspx?pageid=484741ef74fba199,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_559,C,經濟部產業園區管理局- 區內事業從事轉運業務證明書作業,https://www.bip.gov.tw/page.aspx?pageid=80a4b1eb093bef7c,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_560,C,經濟部產業園區管理局- 外籍商務人士快速查驗通關,https://www.bip.gov.tw/page.aspx?pageid=99c48a05021e8c96,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_561,C,經濟部產業園區管理局- 公職人員利益衝突迴避法宣導專區,https://www.bip.gov.tw/list.aspx?pageid=2df650b648a910f3,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_562,C,經濟部產業園區管理局- 相關表單下載專區,https://www.bip.gov.tw/list.aspx?pageid=19366a8da56e3236,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_563,C,經濟部產業園區管理局- 115年,https://www.bip.gov.tw/list.aspx?pageid=7b88c787c03f4ba5,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_564,C,經濟部產業園區管理局- 115年,https://www.bip.gov.tw/list.aspx?pageid=fa52ded57c7bf96a,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_565,C,經濟部產業園區管理局- 115年,https://www.bip.gov.tw/list.aspx?pageid=e44771b539662b54,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_566,C,經濟部產業園區管理局- 經濟部所屬產業園區管理機構 115年度新進約僱人員甄選 錄取名單,https://www.bip.gov.tw/info.aspx?pageid=3c8e85eb9ed6d47b&cid=1a990eec19fac94a,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_567,C,經濟部產業園區管理局- 經濟部所屬產業園區管理機構約僱人員甄選114年考題,https://www.bip.gov.tw/info.aspx?pageid=3c8e85eb9ed6d47b&cid=6d9c84e6d6de8e2b,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_568,C,經濟部產業園區管理局- 經濟部所屬產業園區管理機構約僱人員甄選113年考題,https://www.bip.gov.tw/info.aspx?pageid=3c8e85eb9ed6d47b&cid=9626e87ed28d5f32,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_569,C,經濟部產業園區管理局- 經濟部所屬產業園區管理機構約僱人員甄選112年考題,https://www.bip.gov.tw/info.aspx?pageid=3c8e85eb9ed6d47b&cid=34fe25645c889bc9,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_570,C,經濟部產業園區管理局- 經濟部所屬產業園區管理機構 114 年度新進約僱人員甄選 錄取名單,https://www.bip.gov.tw/info.aspx?pageid=3c8e85eb9ed6d47b&cid=a908fa054930526a,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_571,C,經濟部產業園區管理局- 業務統計,https://www.bip.gov.tw/pagelist.aspx?pageid=373a5453bee17cf8&nowid=67b7b6af9ee544f2,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_584,C,經濟部產業園區管理局- 115年,https://www.bip.gov.tw/formdownload.aspx?pageid=6f6f466efab3ef27,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_585,C,經濟部產業園區管理局- 114年,https://www.bip.gov.tw/formdownload.aspx?pageid=e633a418e5520a57,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_586,C,經濟部產業園區管理局- 113年,https://www.bip.gov.tw/formdownload.aspx?pageid=77f8dd04e1748e88,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_587,C,經濟部產業園區管理局- 112年,https://www.bip.gov.tw/formdownload.aspx?pageid=fa3101677382b027,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_588,C,經濟部產業園區管理局- 111年,https://www.bip.gov.tw/formdownload.aspx?pageid=11bbb71e6901f155,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_589,C,經濟部產業園區管理局- 110年,https://www.bip.gov.tw/formdownload.aspx?pageid=16b59ec638cb4cd4,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_590,C,經濟部產業園區管理局- 109年,https://www.bip.gov.tw/formdownload.aspx?pageid=7f5417fe1f62e23f,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_591,C,經濟部產業園區管理局- 108年,https://www.bip.gov.tw/formdownload.aspx?pageid=6bb624a753764c26,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_592,C,經濟部產業園區管理局- 107年,https://www.bip.gov.tw/formdownload.aspx?pageid=eb05a385779fe4ab,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_593,C,經濟部產業園區管理局- 106年,https://www.bip.gov.tw/formdownload.aspx?pageid=d02e6c4db0717218,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_594,C,經濟部產業園區管理局- 115年,https://www.bip.gov.tw/formdownload.aspx?pageid=af6dcaa8080c6d43,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_595,C,經濟部產業園區管理局- 114年,https://www.bip.gov.tw/formdownload.aspx?pageid=5ee24c903b6315fa,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_596,C,經濟部產業園區管理局- 113年,https://www.bip.gov.tw/formdownload.aspx?pageid=6a3f1a2183eb4a52,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_597,C,經濟部產業園區管理局- 112年,https://www.bip.gov.tw/formdownload.aspx?pageid=3fc9c78c70a7fcde,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_598,C,經濟部產業園區管理局- 111年,https://www.bip.gov.tw/formdownload.aspx?pageid=2df5753a5a39db83,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_599,C,經濟部產業園區管理局- 110年,https://www.bip.gov.tw/formdownload.aspx?pageid=9bf9153532d78a42,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_600,C,經濟部產業園區管理局- 109年,https://www.bip.gov.tw/formdownload.aspx?pageid=9a47ced2dbfd3062,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_601,C,經濟部產業園區管理局- 108年,https://www.bip.gov.tw/formdownload.aspx?pageid=b3534e6b48b4747f,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_602,C,經濟部產業園區管理局- 107年,https://www.bip.gov.tw/formdownload.aspx?pageid=b6c667d9c616b4c2,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_603,C,經濟部產業園區管理局- 106年,https://www.bip.gov.tw/formdownload.aspx?pageid=f097b5261a25c090,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_604,C,經濟部產業園區管理局- 115年受雇員工統計表,https://www.bip.gov.tw/formdownload.aspx?pageid=71a15448e1f999e4,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_605,C,經濟部產業園區管理局- 114年受雇員工統計表,https://www.bip.gov.tw/formdownload.aspx?pageid=c888385a83251f60,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_606,C,經濟部產業園區管理局- 113年受雇員工統計表,https://www.bip.gov.tw/formdownload.aspx?pageid=07c89046a09523f4,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_607,C,經濟部產業園區管理局- 112年受雇員工統計表,https://www.bip.gov.tw/formdownload.aspx?pageid=012950acf6defcfa,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_608,C,經濟部產業園區管理局- 111年受雇員工統計表,https://www.bip.gov.tw/formdownload.aspx?pageid=d51b2cadf7d40c99,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_609,C,經濟部產業園區管理局- 110年受雇員工統計表,https://www.bip.gov.tw/formdownload.aspx?pageid=4beaf94b3b474fc7,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_610,C,經濟部產業園區管理局- 109年受雇員工統計表,https://www.bip.gov.tw/formdownload.aspx?pageid=1b3a8010998dc42b,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_611,C,經濟部產業園區管理局- 108年受雇員工統計表,https://www.bip.gov.tw/formdownload.aspx?pageid=f1ae81ed5f9707c4,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_630,C,經濟部產業園區管理局- 資訊園地,https://www.bip.gov.tw/pagelist.aspx?pageid=aeee12d5f107197d&nowid=8e2ad7b2e35760da,非觀音分站（經濟部產業園區總局／臺北分局）
+page_013_ext_646,C,觀音甘泉寺,https://www.ganquan-temple.org.tw/asset/%E6%96%87%E7%89%A9%E4%BB%8B%E7%B4%B9,空頁或極短雜訊（正文不足 60 字）
+page_013_ext_647,C,LINE Login,https://ezgo.ardswc.gov.tw/_api/member/line,非觀音頁面（農業易遊網他區／導覽頁）
+page_013_ext_648,C,農業易遊網-花東特色農遊,https://ezgo.ardswc.gov.tw/HappyAvenue/Home/Spring,非觀音頁面（農業易遊網他區／導覽頁）
+page_013_ext_649,C,農業易遊網-花東特色農遊,https://ezgo.ardswc.gov.tw/HappyAvenue/Home/Summer,非觀音頁面（農業易遊網他區／導覽頁）
+page_013_ext_650,C,農業易遊網-花東特色農遊,https://ezgo.ardswc.gov.tw/HappyAvenue/Home/Autumn,非觀音頁面（農業易遊網他區／導覽頁）
+page_013_ext_651,C,農業易遊網-花東特色農遊,https://ezgo.ardswc.gov.tw/HappyAvenue/Home/Winter,非觀音頁面（農業易遊網他區／導覽頁）
+page_013_ext_652,C,農業易遊網｜台灣最大休閒農業旅遊資訊入口平台,https://ezgo.ardswc.gov.tw/,非觀音頁面（農業易遊網他區／導覽頁）
+page_013_ext_653,C,農業易遊網-臺三線尋香趣,https://ezgo.ardswc.gov.tw/RomanticAvenue/Home/Spring,非觀音頁面（農業易遊網他區／導覽頁）
+page_013_ext_654,C,農業易遊網-臺三線尋香趣,https://ezgo.ardswc.gov.tw/RomanticAvenue/Home/Summer,非觀音頁面（農業易遊網他區／導覽頁）
+page_013_ext_655,C,農業易遊網-臺三線尋香趣,https://ezgo.ardswc.gov.tw/RomanticAvenue/Home/Autumn,非觀音頁面（農業易遊網他區／導覽頁）
+page_013_ext_656,C,農業易遊網-臺三線尋香趣,https://ezgo.ardswc.gov.tw/RomanticAvenue/Home/Winter,非觀音頁面（農業易遊網他區／導覽頁）
+page_013_ext_657,C,2026 螢火蟲季-農業易遊網｜台灣最大休閒農業旅遊資訊入口平台,https://ezgo.ardswc.gov.tw/fireflyseason/Home/News,非觀音頁面（農業易遊網他區／導覽頁）
+page_013_ext_658,C,2026 螢火蟲季-農業易遊網｜台灣最大休閒農業旅遊資訊入口平台,https://ezgo.ardswc.gov.tw/fireflyseason/Home/About,非觀音頁面（農業易遊網他區／導覽頁）
+page_013_ext_659,C,陽明山國家公園－農業易遊網,https://ezgo.ardswc.gov.tw/zh-tw/spot/642/,非觀音頁面（農業易遊網他區／導覽頁）
+page_013_ext_660,C,千蝶谷昆蟲生態農場－農業易遊網,https://ezgo.ardswc.gov.tw/zh-tw/spot/994/,非觀音頁面（農業易遊網他區／導覽頁）
+page_013_ext_661,C,雙溪平林休閒農場－農業易遊網,https://ezgo.ardswc.gov.tw/zh-tw/farm/96/,非觀音頁面（農業易遊網他區／導覽頁）
+page_013_ext_662,C,三才靈芝農場－農業易遊網,https://ezgo.ardswc.gov.tw/zh-tw/spot/992/,非觀音頁面（農業易遊網他區／導覽頁）
+page_013_ext_663,C,全興茶園－農業易遊網,https://ezgo.ardswc.gov.tw/zh-tw/spot/7250/,非觀音頁面（農業易遊網他區／導覽頁）
+page_013_ext_664,C,新北市農會文山休閒農場－農業易遊網,https://ezgo.ardswc.gov.tw/zh-tw/farm/1758/,非觀音頁面（農業易遊網他區／導覽頁）
+page_013_ext_665,C,準休閒農場－農業易遊網,https://ezgo.ardswc.gov.tw/zh-tw/farm/94/,非觀音頁面（農業易遊網他區／導覽頁）
+page_013_ext_666,C,雲仙樂園－農業易遊網,https://ezgo.ardswc.gov.tw/zh-tw/spot/633/,非觀音頁面（農業易遊網他區／導覽頁）
+page_013_ext_667,C,滿月圓國家森林遊樂區－農業易遊網,https://ezgo.ardswc.gov.tw/zh-tw/spot/1101/,非觀音頁面（農業易遊網他區／導覽頁）
+page_013_ext_668,C,鳳凰宿甲蟲生態民宿－農業易遊網,https://ezgo.ardswc.gov.tw/zh-tw/spot/767/,非觀音頁面（農業易遊網他區／導覽頁）
+page_013_ext_669,C,石頭屋蝴蝶農場－農業易遊網,https://ezgo.ardswc.gov.tw/zh-tw/spot/2975/,非觀音頁面（農業易遊網他區／導覽頁）
+page_013_ext_670,C,光腳丫民宿－農業易遊網,https://ezgo.ardswc.gov.tw/zh-tw/spot/2365/,非觀音頁面（農業易遊網他區／導覽頁）
+page_013_ext_671,C,童話村有機渡假農場－農業易遊網,https://ezgo.ardswc.gov.tw/zh-tw/spot/1022/,非觀音頁面（農業易遊網他區／導覽頁）
+page_013_ext_672,C,星源茶園－農業易遊網,https://ezgo.ardswc.gov.tw/zh-tw/spot/2317/,非觀音頁面（農業易遊網他區／導覽頁）
+page_013_ext_673,C,頭城休閒農場－農業易遊網,https://ezgo.ardswc.gov.tw/zh-tw/farm/101/,非觀音頁面（農業易遊網他區／導覽頁）
+page_013_ext_674,C,香格里拉休閒農場－農業易遊網,https://ezgo.ardswc.gov.tw/zh-tw/farm/99/,非觀音頁面（農業易遊網他區／導覽頁）
+page_013_ext_675,C,玉露茶驛棧－農業易遊網,https://ezgo.ardswc.gov.tw/zh-tw/spot/851/,非觀音頁面（農業易遊網他區／導覽頁）
+page_013_ext_676,C,梅花湖休閒農場－農業易遊網,https://ezgo.ardswc.gov.tw/zh-tw/farm/110/,非觀音頁面（農業易遊網他區／導覽頁）
+page_013_ext_677,C,藏酒酒莊－農業易遊網,https://ezgo.ardswc.gov.tw/zh-tw/spot/345/,非觀音頁面（農業易遊網他區／導覽頁）
+page_013_ext_678,C,花泉休閒農場－農業易遊網,https://ezgo.ardswc.gov.tw/zh-tw/farm/131/,非觀音頁面（農業易遊網他區／導覽頁）
+page_013_ext_679,C,三富休閒農場(紫森林)－農業易遊網,https://ezgo.ardswc.gov.tw/zh-tw/farm/117/,非觀音頁面（農業易遊網他區／導覽頁）
+page_013_ext_680,C,玉蘭休閒農業區－農業易遊網,https://ezgo.ardswc.gov.tw/zh-tw/leisure-area/4/,非觀音頁面（農業易遊網他區／導覽頁）
+page_013_ext_681,C,東眼山自然教育中心－農業易遊網,https://ezgo.ardswc.gov.tw/zh-tw/spot/961/,非觀音頁面（農業易遊網他區／導覽頁）
+page_013_ext_682,C,溪洲環教園區－農業易遊網,https://ezgo.ardswc.gov.tw/zh-tw/spot/7256/,非觀音頁面（農業易遊網他區／導覽頁）
+page_013_ext_683,C,枕頭山農莊－農業易遊網,https://ezgo.ardswc.gov.tw/zh-tw/spot/4057/,非觀音頁面（農業易遊網他區／導覽頁）
+page_013_ext_684,C,百吉星墅莊園－農業易遊網,https://ezgo.ardswc.gov.tw/zh-tw/spot/7252/,非觀音頁面（農業易遊網他區／導覽頁）
+page_013_ext_685,C,北埔六塘石柿餅-落羽松－農業易遊網,https://ezgo.ardswc.gov.tw/zh-tw/spot/7257/,非觀音頁面（農業易遊網他區／導覽頁）
+page_013_ext_686,C,大地農場－農業易遊網,https://ezgo.ardswc.gov.tw/zh-tw/spot/7251/,非觀音頁面（農業易遊網他區／導覽頁）
+page_013_ext_687,C,2024 農遊月報－農業易遊網,https://ezgo.ardswc.gov.tw/zh-tw/epapers/2024/,非觀音頁面（農業易遊網他區／導覽頁）
+page_013_ext_688,C,2026 農遊月報－農業易遊網,https://ezgo.ardswc.gov.tw/zh-tw/epapers/2026/,非觀音頁面（農業易遊網他區／導覽頁）
+page_013_ext_689,C,2026 農遊月報－農業易遊網,https://ezgo.ardswc.gov.tw/zh-tw/epapers/2028/,非觀音頁面（農業易遊網他區／導覽頁）
+page_034,C,大溪老街,https://travel.tycg.gov.tw/zh-tw/travel/attraction/414,地理範圍不符（桃園大溪老街）

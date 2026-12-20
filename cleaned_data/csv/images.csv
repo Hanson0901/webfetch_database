@@ -1,0 +1,717 @@
+﻿image_id,doc_id,image_file,image_url,caption
+1,page_001,images/page_001_image_01.jpg,https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/%E7%99%BD%E6%B2%99%E5%B2%AC%E7%87%88%E5%A1%94%E5%85%A5%E5%8F%A3.jpg/250px-%E7%99%BD%E6%B2%99%E5%B2%AC%E7%87%88%E5%A1%94%E5%85%A5%E5%8F%A3.jpg?utm_source=zh.wikipedia.org&utm_campaign=parser&utm_content=thumbnail,白沙岬燈塔
+2,page_001,images/page_001_image_02.jpg,"https://maps.wikimedia.org/img/osm-intl,9,a,a,300x200.png?lang=zh&domain=zh.wikipedia.org&title=%E8%A7%80%E9%9F%B3%E5%8D%80&revid=95104651&groups=_1356c5a5669b736994baded2376326244a652599&parser=legacy",地圖
+3,page_001,images/page_001_image_03.jpg,https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Guanyin_district.png/330px-Guanyin_district.png?utm_source=zh.wikipedia.org&utm_campaign=parser&utm_content=thumbnail,觀音區位置圖
+4,page_001,images/page_001_image_04.jpg,https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/GuanyinMap.png/330px-GuanyinMap.png?utm_source=zh.wikipedia.org&utm_campaign=parser&utm_content=thumbnail,觀音區的次分區
+5,page_001_ext_02,images/page_001_ext_02_image_01.jpg,https://ws.tycg.gov.tw/001/Upload/141/relpic/-1/141/f933f95a-679a-4a29-af66-19b02736beb1.png,
+6,page_001_ext_02,images/page_001_ext_02_image_02.jpg,https://ws.tycg.gov.tw/001/Upload/141/relpic/-1/141/3ef2b12f-6377-4867-8698-1b1ff678edec.png,
+7,page_001_ext_02,images/page_001_ext_02_image_03.jpg,https://ws.tycg.gov.tw/001/Upload/141/relpic/-1/141/80fc75a8-3173-4261-99d3-4d8b53fc07ec.png,
+8,page_010,images/page_010_image_01.jpg,https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/%E8%A7%80%E9%9F%B3%E7%94%98%E6%B3%89%E5%AF%BA.jpg/250px-%E8%A7%80%E9%9F%B3%E7%94%98%E6%B3%89%E5%AF%BA.jpg?utm_source=zh.wikipedia.org&utm_campaign=parser&utm_content=thumbnail,
+9,page_010,images/page_010_image_02.jpg,"https://maps.wikimedia.org/img/osm-intl,13,a,a,270x200.png?lang=zh&domain=zh.wikipedia.org&title=%E7%94%98%E6%B3%89%E5%AF%BA_%28%E6%A1%83%E5%9C%92%E5%B8%82%29&revid=88894640&groups=_d653a4567c9cba2333f2c7b87534a00bb2efb859&parser=legacy",地圖
+10,page_010,images/page_010_image_03.jpg,https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/%E7%94%98%E6%B3%89%E5%AF%BA%E7%9F%B3%E8%A7%80%E9%9F%B3.jpg/250px-%E7%94%98%E6%B3%89%E5%AF%BA%E7%9F%B3%E8%A7%80%E9%9F%B3.jpg?utm_source=zh.wikipedia.org&utm_campaign=parser&utm_content=thumbnail,石觀音
+11,page_010,images/page_010_image_04.jpg,https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/%E8%A7%80%E9%9F%B3%E7%94%98%E6%B3%89%E5%AF%BA%E7%94%98%E6%B3%89%E4%BA%AD.jpg/250px-%E8%A7%80%E9%9F%B3%E7%94%98%E6%B3%89%E5%AF%BA%E7%94%98%E6%B3%89%E4%BA%AD.jpg?utm_source=zh.wikipedia.org&utm_campaign=parser&utm_content=thumbnail,甘泉亭
+12,page_010,images/page_010_image_05.jpg,https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/%E7%94%98%E6%B3%89%E5%AF%BA%E7%94%98%E6%B3%89%E4%BA%95.jpg/250px-%E7%94%98%E6%B3%89%E5%AF%BA%E7%94%98%E6%B3%89%E4%BA%95.jpg?utm_source=zh.wikipedia.org&utm_campaign=parser&utm_content=thumbnail,甘泉井
+13,page_010_ext_01,images/page_010_ext_01_image_01.jpg,https://travel.tycg.gov.tw/content/images/2022/attraction-region/328.png,
+14,page_010_ext_01,images/page_010_ext_01_image_02.jpg,https://travel.tycg.gov.tw/Image/111540/?r=1753948157355,參拜香客
+15,page_016,images/page_016_image_01.jpg,"https://maps.wikimedia.org/img/osm-intl,a,a,a,250x200.png?lang=zh&domain=zh.wikipedia.org&title=%E5%A4%A7%E5%A0%80%E6%BA%AA&revid=85607001&groups=_b39eee3035ef976a286cd55055d35a4bc0fc90a0&parser=legacy",地圖
+16,page_016_ext_01,images/page_016_ext_01_image_01.jpg,https://ws.tycg.gov.tw/001/Upload/141/relpic/-1/141/f933f95a-679a-4a29-af66-19b02736beb1.png,
+17,page_016_ext_01,images/page_016_ext_01_image_02.jpg,https://ws.tycg.gov.tw/001/Upload/141/relpic/-1/141/3ef2b12f-6377-4867-8698-1b1ff678edec.png,
+18,page_016_ext_01,images/page_016_ext_01_image_03.jpg,https://ws.tycg.gov.tw/001/Upload/141/relpic/-1/141/80fc75a8-3173-4261-99d3-4d8b53fc07ec.png,
+19,page_020,images/page_020_image_01.jpg,https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Tatan_Power_Plant_20190606.jpg/330px-Tatan_Power_Plant_20190606.jpg?utm_source=zh.wikipedia.org&utm_campaign=parser&utm_content=thumbnail,
+20,page_020,images/page_020_image_02.jpg,"https://maps.wikimedia.org/img/osm-intl,13,a,a,270x200.png?lang=zh&domain=zh.wikipedia.org&title=%E5%A4%A7%E6%BD%AD%E7%99%BC%E9%9B%BB%E5%BB%A0&revid=94099281&groups=_3df58c961856034f275e77481f0b8b20eb00b127&parser=legacy",地圖
+21,page_020_ext_02,images/page_020_ext_02_image_01.jpg,https://ea01.moeaea.gov.tw/e0408/upload/web/map/%e5%a4%a7%e6%bd%ad%e7%81%ab%e5%8a%9b%e7%99%bc%e9%9b%bb%e5%bb%a0.jpg,大潭火力發電廠
+22,page_028,images/page_028_image_01.jpg,https://dcm.s3.hicloud.net.tw/new/collection/2020-10-30/519824cf-d761-46c2-a304-a02caedc0603/bcec0ed3-5c80-4196-bbfa-3ced582f1155.jpg,石門水庫移民聚落─觀音草漯移民新村
+23,page_028_ext_01,images/page_028_ext_01_image_01.jpg,https://dcm.s3.hicloud.net.tw/new/collection/2020-10-22/30ddf639-095f-440a-a6d0-4628226b25be/1c11eeea-fccc-4305-99ef-6c364a04dec8.jpg,石門水庫移民新村牌樓
+24,page_028_ext_02,images/page_028_ext_02_image_01.jpg,https://ws.tycg.gov.tw/001/Upload/111/relpic/14627/1066849/73f67d15-0dbe-4cc4-8baf-6d543a84366b@710x470.png,封面
+25,page_031,images/page_031_image_01.jpg,https://ihc.cip.gov.tw/ihcfile/EJournals/59/Content/P75_0001.jpg,P75_0001
+26,page_031,images/page_031_image_02.jpg,https://ihc.cip.gov.tw/ihcfile/EJournals/59/Content/P75_0002.jpg,P75_0002
+27,page_031,images/page_031_image_03.jpg,https://ihc.cip.gov.tw/ihcfile/EJournals/59/Content/P75_0003.jpg,P75_0003
+28,page_031,images/page_031_image_04.jpg,https://ihc.cip.gov.tw/ihcfile/EJournals/59/Content/P75_0004.jpg,P75_0004
+29,page_031,images/page_031_image_05.jpg,https://ihc.cip.gov.tw/ihcfile/EJournals/59/Content/P76_0002.jpg,P76_0002
+30,page_031,images/page_031_image_06.jpg,https://ihc.cip.gov.tw/ihcfile/EJournals/59/Content/P76_0004.jpg,P76_0004
+31,page_031,images/page_031_image_07.jpg,https://ihc.cip.gov.tw/ihcfile/EJournals/59/Content/P76_0005.jpg,P76_0005
+32,page_031,images/page_031_image_08.jpg,https://ihc.cip.gov.tw/ihcfile/EJournals/59/Content/P76_0003.jpg,P76_0003
+33,page_031_ext_01,images/page_031_ext_01_image_01.jpg,https://ws.tycg.gov.tw/001/Upload/1/RelPic/7885/316772/0@710x470.jpg,原民局出版《流動的社群：卡拉社族裔生命故事》專書
+34,page_031_ext_01,images/page_031_ext_01_image_02.jpg,https://ws.tycg.gov.tw/001/Upload/1/RelPic/7885/316772/1@710x470.jpg,《流動的社群：卡拉社族裔生命故事》記錄卡拉部落遷移軌跡
+35,page_031_ext_01,images/page_031_ext_01_image_03.jpg,https://ws.tycg.gov.tw/001/Upload/1/RelPic/7885/316772/3@710x470.jpg,市長期盼透過文字及影像留下歷史紀錄，並凝聚卡拉部落族人的情感
+36,page_031_ext_01,images/page_031_ext_01_image_04.jpg,https://ws.tycg.gov.tw/001/Upload/1/RelPic/7885/316772/4@710x470.jpg,卡拉社族人演出
+37,page_031_ext_02,images/page_031_ext_02_image_01.jpg,https://ihc.cip.gov.tw/ihcfile/EJournals/59/Content/P69_0001.jpg,P69_0001
+38,page_031_ext_02,images/page_031_ext_02_image_02.jpg,https://ihc.cip.gov.tw/ihcfile/EJournals/59/Content/P69_0002.jpg,P69_0002
+39,page_031_ext_02,images/page_031_ext_02_image_03.jpg,https://ihc.cip.gov.tw/ihcfile/EJournals/59/Content/P69_0003.jpg,P69_0003
+40,page_031_ext_02,images/page_031_ext_02_image_04.jpg,https://ihc.cip.gov.tw/ihcfile/EJournals/59/Content/P69_0004.jpg,P69_0004
+41,page_005,images/page_005_image_01.jpg,https://natsuphil.com/wp-content/uploads/2026/06/baisha-cape_wp.jpg,baisha-cape_wp
+42,page_005,images/page_005_image_02.jpg,https://natsuphil.com/wp-content/uploads/2021/07/baisha-cape_001.jpg,baisha-cape_001
+43,page_005,images/page_005_image_03.jpg,https://natsuphil.com/wp-content/uploads/2026/09/DSC_4292.jpg,DSC_4292
+44,page_005,images/page_005_image_04.jpg,https://natsuphil.com/wp-content/uploads/2021/07/baisha-cape_002.jpg,baisha-cape_002
+45,page_005,images/page_005_image_05.jpg,https://natsuphil.com/wp-content/uploads/2021/07/baisha-cape_003.jpg,baisha-cape_003
+46,page_005,images/page_005_image_06.jpg,https://natsuphil.com/wp-content/uploads/2021/07/baisha-cape_004.jpg,baisha-cape_004
+47,page_005,images/page_005_image_07.jpg,https://natsuphil.com/wp-content/uploads/2021/07/baisha-cape_005.jpg,baisha-cape_005
+48,page_005,images/page_005_image_08.jpg,https://natsuphil.com/wp-content/uploads/2021/07/baisha-cape_006.jpg,baisha-cape_006
+49,page_005,images/page_005_image_09.jpg,https://natsuphil.com/wp-content/uploads/2021/07/baisha-cape_007.jpg,baisha-cape_007
+50,page_005,images/page_005_image_10.jpg,https://natsuphil.com/wp-content/uploads/2021/07/baisha-cape_008.jpg,baisha-cape_008
+51,page_005,images/page_005_image_11.jpg,https://natsuphil.com/wp-content/uploads/2021/07/baisha-cape_008-1.jpg,baisha-cape_008-1
+52,page_005,images/page_005_image_12.jpg,https://natsuphil.com/wp-content/uploads/2026/09/DSC_4294.jpg,DSC_4294
+53,page_005,images/page_005_image_13.jpg,https://natsuphil.com/wp-content/uploads/2021/07/baisha-cape_010.jpg,baisha-cape_010
+54,page_005,images/page_005_image_14.jpg,https://natsuphil.com/wp-content/uploads/2021/07/baisha-cape_010-2.jpg,baisha-cape_010-2
+55,page_005,images/page_005_image_15.jpg,https://natsuphil.com/wp-content/uploads/2021/07/baisha-cape_010-1.jpg,baisha-cape_010-1
+56,page_005,images/page_005_image_16.jpg,https://natsuphil.com/wp-content/uploads/2026/09/IMG_8960.jpg,IMG_8960
+57,page_005,images/page_005_image_17.jpg,https://natsuphil.com/wp-content/uploads/2026/09/DSC_4296.jpg,DSC_4296
+58,page_005,images/page_005_image_18.jpg,https://natsuphil.com/wp-content/uploads/2021/07/baisha-cape_011-1.jpg,baisha-cape_011-1
+59,page_005,images/page_005_image_19.jpg,https://natsuphil.com/wp-content/uploads/2026/09/IMG_8917.jpg,IMG_8917
+60,page_005,images/page_005_image_20.jpg,https://natsuphil.com/wp-content/uploads/2026/09/IMG_8921.jpg,IMG_8921
+61,page_005,images/page_005_image_21.jpg,https://natsuphil.com/wp-content/uploads/2021/07/baisha-cape_013.jpg,baisha-cape_013
+62,page_005,images/page_005_image_22.jpg,https://natsuphil.com/wp-content/uploads/2021/07/baisha-cape_014.jpg,baisha-cape_014
+63,page_005,images/page_005_image_23.jpg,https://natsuphil.com/wp-content/uploads/2021/07/baisha-cape_014-1.jpg,baisha-cape_014-1
+64,page_005,images/page_005_image_24.jpg,https://natsuphil.com/wp-content/uploads/2021/07/baisha-cape_015.jpg,baisha-cape_015
+65,page_005,images/page_005_image_25.jpg,https://natsuphil.com/wp-content/uploads/2021/07/baisha-cape_016.jpg,baisha-cape_016
+66,page_005,images/page_005_image_26.jpg,https://natsuphil.com/wp-content/uploads/2021/07/baisha-cape_017.jpg,baisha-cape_017
+67,page_005,images/page_005_image_27.jpg,https://natsuphil.com/wp-content/uploads/2026/09/DSC_4298.jpg,DSC_4298
+68,page_005,images/page_005_image_28.jpg,https://natsuphil.com/wp-content/uploads/2021/07/baisha-cape_018.jpg,baisha-cape_018
+69,page_005,images/page_005_image_29.jpg,https://natsuphil.com/wp-content/uploads/2021/07/baisha-cape_021.jpg,baisha-cape_021
+70,page_005,images/page_005_image_30.jpg,https://natsuphil.com/wp-content/uploads/2026/09/IMG_8940.jpg,IMG_8940
+71,page_005,images/page_005_image_31.jpg,https://natsuphil.com/wp-content/uploads/2026/09/DSC_4301.jpg,DSC_4301
+72,page_005,images/page_005_image_32.jpg,https://natsuphil.com/wp-content/uploads/2026/09/DSC_4302.jpg,DSC_4302
+73,page_005,images/page_005_image_33.jpg,https://natsuphil.com/wp-content/uploads/2026/09/IMG_8946.jpg,IMG_8946
+74,page_005,images/page_005_image_34.jpg,https://natsuphil.com/wp-content/uploads/2021/07/baisha-cape_024.jpg,baisha-cape_024
+75,page_005,images/page_005_image_35.jpg,https://natsuphil.com/wp-content/uploads/2021/07/baisha-cape_023.jpg,baisha-cape_023
+76,page_005,images/page_005_image_36.jpg,https://natsuphil.com/wp-content/uploads/2026/09/DSC_4312.jpg,DSC_4312
+77,page_011,images/page_011_image_37.jpg,https://travel.tycg.gov.tw/content/images/attractions/48707/1024x768_attractions-image-uoane3hfy0ginrdhrd8nqq.jpg,白沙岬灯塔(灯台)(白沙岬燈塔)
+78,page_011,images/page_011_image_38.jpg,https://travel.tycg.gov.tw/content/images/attractions/48708/1024x768_attractions-image-eighv2vjykezetd7dj-wbw.jpg,白沙岬灯塔(灯台)(白沙岬燈塔)
+79,page_011,images/page_011_image_39.jpg,https://travel.tycg.gov.tw/content/images/attractions/48709/1024x768_attractions-image-apxwwfrok0cof1w1tr9zna.jpg,白沙岬灯塔(灯台)(白沙岬燈塔)
+80,page_011,images/page_011_image_40.jpg,https://travel.tycg.gov.tw/content/images/attractions/48694/1024x768_attractions-image-nfnuld2glu2ko2rkdgo5vq.jpg,白沙岬灯塔(灯台)(白沙岬燈塔)
+81,page_011,images/page_011_image_41.jpg,https://travel.tycg.gov.tw/content/images/attractions/48695/1024x768_attractions-image-hvlaxlcm4ukpausx0tt0ag.jpg,白沙岬灯塔(灯台)(白沙岬燈塔)
+82,page_011,images/page_011_image_42.jpg,https://travel.tycg.gov.tw/content/images/attractions/48697/1024x768_attractions-image-a5yczrgttew_qqxjt4rekw.jpg,白沙岬灯塔(灯台)(白沙岬燈塔)
+83,page_011,images/page_011_image_43.jpg,https://travel.tycg.gov.tw/content/images/attractions/48698/1024x768_attractions-image-wzjd3huc10qyny90-gurcq.jpg,白沙岬灯塔(灯台)(白沙岬燈塔)
+84,page_011,images/page_011_image_44.jpg,https://travel.tycg.gov.tw/content/images/attractions/48703/1024x768_attractions-image-3_ntwqp3cusodqmbsje4lq.jpg,白沙岬灯塔(灯台)(白沙岬燈塔)
+85,page_011,images/page_011_image_45.jpg,https://travel.tycg.gov.tw/content/images/attractions/48704/1024x768_attractions-image-dvd_1zsnjembx-wl9zwurq.jpg,白沙岬灯塔(灯台)(白沙岬燈塔)
+86,page_011,images/page_011_image_46.jpg,https://travel.tycg.gov.tw/content/images/attractions/48705/1024x768_attractions-image-e-ldxtddsksexlh6unczjg.jpg,白沙岬灯塔(灯台)(白沙岬燈塔)
+87,page_011,images/page_011_image_47.jpg,https://travel.tycg.gov.tw/content/images/attractions/48706/1024x768_attractions-image-xvozh_nsruy9cgmgbo8-na.jpg,白沙岬灯塔(灯台)(白沙岬燈塔)
+88,page_011,images/page_011_image_48.jpg,https://travel.tycg.gov.tw/Image/48745/?r=1696575854342,白沙岬燈塔
+89,page_018,images/page_018_image_49.jpg,https://travel.tycg.gov.tw/content/images/attractions/47460/1024x768_attractions-image-tg997k9x5emlwrypkpt_cg.jpg,草漯沙丘地質公園
+90,page_018,images/page_018_image_50.jpg,https://travel.tycg.gov.tw/content/images/attractions/47461/1024x768_attractions-image-f08h7wgoseiq26u1mtkg6g.jpg,草漯沙丘地質公園
+91,page_018,images/page_018_image_51.jpg,https://travel.tycg.gov.tw/content/images/attractions/47462/1024x768_attractions-image-mezpptb7zua7jr7uw4vrlq.jpg,草漯沙丘地質公園
+92,page_018,images/page_018_image_52.jpg,https://travel.tycg.gov.tw/content/images/attractions/47465/1024x768_attractions-image-hlvxqkw8pegyzaqn-egq1a.jpg,草漯沙丘地質公園
+93,page_018,images/page_018_image_53.jpg,https://travel.tycg.gov.tw/content/images/attractions/47466/1024x768_attractions-image-yw0egh4utes5mjtj_vgmwa.jpg,草漯沙丘地質公園
+94,page_018,images/page_018_image_54.jpg,https://travel.tycg.gov.tw/content/images/attractions/47441/1024x768_attractions-image-3si6lmah00uoa3eqwoevwq.jpg,草漯沙丘地質公園
+95,page_018,images/page_018_image_55.jpg,https://travel.tycg.gov.tw/content/images/attractions/47445/1024x768_attractions-image-x-9-dyjyl0aywf-voiko0a.jpg,草漯沙丘地質公園
+96,page_018,images/page_018_image_56.jpg,https://travel.tycg.gov.tw/content/images/attractions/47446/1024x768_attractions-image-ayje2aoioe29vzyuohqgrw.jpg,草漯沙丘地質公園
+97,page_018,images/page_018_image_57.jpg,https://travel.tycg.gov.tw/content/images/attractions/47448/1024x768_attractions-image-pyoyvu-wye-gk-n0caymyg.jpg,草漯沙丘地質公園
+98,page_018,images/page_018_image_58.jpg,https://travel.tycg.gov.tw/content/images/attractions/47449/1024x768_attractions-image-eb5f7s7sxukbjhgejwof3w.jpg,草漯沙丘地質公園
+99,page_018,images/page_018_image_59.jpg,https://travel.tycg.gov.tw/content/images/attractions/47450/1024x768_attractions-image-ku4urr9lk0iqrocrjomydw.jpg,草漯沙丘地質公園
+100,page_018,images/page_018_image_60.jpg,https://travel.tycg.gov.tw/content/images/attractions/47451/1024x768_attractions-image-tgdvb8pzhe6yk5gqy32pyq.jpg,草漯沙丘地質公園
+101,page_018,images/page_018_image_61.jpg,https://travel.tycg.gov.tw/content/images/attractions/47456/1024x768_attractions-image-wltvs6w1y0i0accwlsbyfq.jpg,草漯沙丘地質公園
+102,page_018,images/page_018_image_62.jpg,https://travel.tycg.gov.tw/content/images/attractions/47457/1024x768_attractions-image-u0b7lymrveutqvs7y91sbg.jpg,草漯沙丘地質公園
+103,page_018,images/page_018_image_63.jpg,https://travel.tycg.gov.tw/content/images/attractions/47458/1024x768_attractions-image-kk65nw55yegvitpytinwxa.jpg,草漯沙丘地質公園
+104,page_019,images/page_019_image_64.jpg,https://travel.tycg.gov.tw/content/images/attractions/47725/1024x768_attractions-image-8qm7thgebkyd8k-6fo_xcq.jpg,觀新藻礁生態系野生動物保護區
+105,page_019,images/page_019_image_65.jpg,https://travel.tycg.gov.tw/content/images/attractions/47726/1024x768_attractions-image-0s1zw-bifk-ntnrcfzhkbw.jpg,觀新藻礁生態系野生動物保護區
+106,page_019,images/page_019_image_66.jpg,https://travel.tycg.gov.tw/content/images/attractions/47727/1024x768_attractions-image-m8rvkeogtkqvzytvc-7ekw.jpg,觀新藻礁生態系野生動物保護區
+107,page_019,images/page_019_image_67.jpg,https://travel.tycg.gov.tw/content/images/attractions/47730/1024x768_attractions-image-r7op87tbb0ydr_4gng0r9q.jpg,觀新藻礁生態系野生動物保護區
+108,page_019,images/page_019_image_68.jpg,https://travel.tycg.gov.tw/content/images/attractions/47734/1024x768_attractions-image-40osvcbzg0q0dotmxged7w.jpg,觀新藻礁生態系野生動物保護區
+109,page_019,images/page_019_image_69.jpg,https://travel.tycg.gov.tw/content/images/attractions/47739/1024x768_attractions-image-xrztz_ulu0yclwk9pm5hkg.jpg,觀新藻礁生態系野生動物保護區
+110,page_019,images/page_019_image_70.jpg,https://travel.tycg.gov.tw/content/images/attractions/47741/1024x768_attractions-image-ackpupdwzuyu8vspwmx-dq.jpg,觀新藻礁生態系野生動物保護區
+111,page_019,images/page_019_image_71.jpg,https://travel.tycg.gov.tw/content/images/attractions/47742/1024x768_attractions-image-ds7yzhj5vk6nnbsnc86jow.jpg,觀新藻礁生態系野生動物保護區
+112,page_019,images/page_019_image_72.jpg,https://travel.tycg.gov.tw/content/images/attractions/47743/1024x768_attractions-image-ztsgzobtckuherxfcyqw9g.jpg,觀新藻礁生態系野生動物保護區
+113,page_019,images/page_019_image_73.jpg,https://travel.tycg.gov.tw/content/images/attractions/47744/1024x768_attractions-image-eri6h-ssc0-yfj_xoaghzw.jpg,觀新藻礁生態系野生動物保護區
+114,page_019,images/page_019_image_74.jpg,https://travel.tycg.gov.tw/content/images/attractions/47746/1024x768_attractions-image-wxxzumxlf0ooj41geujypa.jpg,觀新藻礁生態系野生動物保護區
+115,page_019,images/page_019_image_75.jpg,https://travel.tycg.gov.tw/content/images/attractions/47747/1024x768_attractions-image-fkota9dag0i9qjroyan66w.jpg,觀新藻礁生態系野生動物保護區
+116,page_019,images/page_019_image_76.jpg,https://travel.tycg.gov.tw/content/images/attractions/47749/1024x768_attractions-image-pbxvwpsp-eotlooj0kzlpq.jpg,觀新藻礁生態系野生動物保護區
+117,page_019,images/page_019_image_77.jpg,https://travel.tycg.gov.tw/content/images/attractions/47751/1024x768_attractions-image-h3o7pyclh0eza-ngnkplzg.jpg,觀新藻礁生態系野生動物保護區
+118,page_019,images/page_019_image_78.jpg,https://travel.tycg.gov.tw/content/images/attractions/47752/1024x768_attractions-image-nj4mcqlcseu_hmsrwbu3-g.jpg,觀新藻礁生態系野生動物保護區
+119,page_019,images/page_019_image_79.jpg,https://travel.tycg.gov.tw/content/images/attractions/47753/1024x768_attractions-image-tcyftzyww0ytqfgsx_almg.jpg,觀新藻礁生態系野生動物保護區
+120,page_019,images/page_019_image_80.jpg,https://travel.tycg.gov.tw/content/images/attractions/47758/1024x768_attractions-image-jm62i7rldkgwej05qjy29g.jpg,觀新藻礁生態系野生動物保護區
+121,page_019,images/page_019_image_81.jpg,https://travel.tycg.gov.tw/content/images/attractions/47759/1024x768_attractions-image-b1_36jjt2ua0_uv7kbunwa.jpg,觀新藻礁生態系野生動物保護區
+122,page_019,images/page_019_image_82.jpg,https://travel.tycg.gov.tw/content/images/attractions/47760/1024x768_attractions-image-sihcuxscc0in-gyg1cyccq.jpg,觀新藻礁生態系野生動物保護區
+123,page_019,images/page_019_image_83.jpg,https://travel.tycg.gov.tw/content/images/attractions/47761/1024x768_attractions-image-yptnzpi030qnywe433lbdq.jpg,觀新藻礁生態系野生動物保護區
+124,page_019,images/page_019_image_84.jpg,https://travel.tycg.gov.tw/content/images/attractions/47718/1024x768_attractions-image-tyvpbvml9emueesr30rq_g.jpg,觀新藻礁生態系野生動物保護區
+125,page_019,images/page_019_image_85.jpg,https://travel.tycg.gov.tw/content/images/attractions/47721/1024x768_attractions-image-ktmtsmzzaukqrunpvkcfaa.jpg,觀新藻礁生態系野生動物保護區
+126,page_019,images/page_019_image_86.jpg,https://travel.tycg.gov.tw/content/images/attractions/47722/1024x768_attractions-image-7mbsbzggcuk2ox_kuokzva.jpg,觀新藻礁生態系野生動物保護區
+127,page_005_ext_01,images/page_005_ext_01_image_87.jpg,https://natsuphil.com/wp-content/uploads/2021/10/guanyin_F1.jpg,guanyin_F1
+128,page_005_ext_01,images/page_005_ext_01_image_88.jpg,https://natsuphil.com/wp-content/uploads/2021/10/LoFi-Land_F1.jpg,LoFi-Land_F1
+129,page_005_ext_01,images/page_005_ext_01_image_89.jpg,https://natsuphil.com/wp-content/uploads/2021/07/baisha-cape_F1-1.jpg,
+130,page_005_ext_01,images/page_005_ext_01_image_90.jpg,https://natsuphil.com/wp-content/uploads/2021/08/WP封面-1200p.jpg,
+131,page_005_ext_01,images/page_005_ext_01_image_91.jpg,https://natsuphil.com/wp-content/uploads/2021/09/totoro-bus_F1.jpg,
+132,page_005_ext_01,images/page_005_ext_01_image_92.jpg,https://natsuphil.com/wp-content/uploads/2025/08/lotus-farm_F1.jpg,
+133,page_005_ext_01,images/page_005_ext_01_image_93.jpg,https://natsuphil.com/wp-content/uploads/2024/07/sun-green_F13.jpg,
+134,page_005_ext_01,images/page_005_ext_01_image_94.jpg,https://natsuphil.com/wp-content/uploads/2021/10/guanxin-sea_F2.jpg,
+135,page_005_ext_01,images/page_005_ext_01_image_95.jpg,https://natsuphil.com/wp-content/uploads/2023/09/water-mound_F1.jpg,
+136,page_005_ext_01,images/page_005_ext_01_image_96.jpg,https://natsuphil.com/wp-content/uploads/2024/07/caota-dune-indoor_F11.jpg,
+137,page_005_ext_02,images/page_005_ext_02_image_97.jpg,https://natsuphil.com/wp-content/uploads/2024/07/guanyin-sea_F1.jpg,guanyin-sea_F1
+138,page_005_ext_02,images/page_005_ext_02_image_98.jpg,https://natsuphil.com/wp-content/uploads/2021/08/guanyin-sea_006.jpg,guanyin-sea_006
+139,page_005_ext_02,images/page_005_ext_02_image_99.jpg,https://natsuphil.com/wp-content/uploads/2021/08/guanyin-sea_007.jpg,guanyin-sea_007
+140,page_005_ext_02,images/page_005_ext_02_image_100.jpg,https://natsuphil.com/wp-content/uploads/2023/06/IMG_9870.jpg,IMG_9870
+141,page_005_ext_02,images/page_005_ext_02_image_101.jpg,https://natsuphil.com/wp-content/uploads/2021/08/guanyin-sea_002.jpg,guanyin-sea_002
+142,page_005_ext_02,images/page_005_ext_02_image_102.jpg,https://natsuphil.com/wp-content/uploads/2021/08/guanyin-sea_004.jpg,guanyin-sea_004
+143,page_005_ext_02,images/page_005_ext_02_image_103.jpg,https://natsuphil.com/wp-content/uploads/2023/06/IMG_9807.jpg,IMG_9807
+144,page_005_ext_02,images/page_005_ext_02_image_104.jpg,https://natsuphil.com/wp-content/uploads/2022/08/caota-dune-indoor-009.jpg,caota-dune-indoor-009
+145,page_005_ext_02,images/page_005_ext_02_image_105.jpg,https://natsuphil.com/wp-content/uploads/2022/08/caota-dune-indoor-015.jpg,caota-dune-indoor-015
+146,page_005_ext_02,images/page_005_ext_02_image_106.jpg,https://natsuphil.com/wp-content/uploads/2021/08/guanyin-sea_010.jpg,guanyin-sea_010
+147,page_005_ext_02,images/page_005_ext_02_image_107.jpg,https://natsuphil.com/wp-content/uploads/2023/06/IMG_9848.jpg,IMG_9848
+148,page_005_ext_02,images/page_005_ext_02_image_108.jpg,https://natsuphil.com/wp-content/uploads/2021/08/guanyin-sea_014.jpg,guanyin-sea_014
+149,page_005_ext_02,images/page_005_ext_02_image_109.jpg,https://natsuphil.com/wp-content/uploads/2021/08/guanyin-sea_015.jpg,guanyin-sea_015
+150,page_005_ext_02,images/page_005_ext_02_image_110.jpg,https://natsuphil.com/wp-content/uploads/2021/08/guanyin-sea_016.jpg,guanyin-sea_016
+151,page_005_ext_02,images/page_005_ext_02_image_111.jpg,https://natsuphil.com/wp-content/uploads/2021/08/guanyin-sea_017.jpg,guanyin-sea_017
+152,page_005_ext_02,images/page_005_ext_02_image_112.jpg,https://natsuphil.com/wp-content/uploads/2021/08/guanyin-sea_018.jpg,guanyin-sea_018
+153,page_005_ext_02,images/page_005_ext_02_image_113.jpg,https://natsuphil.com/wp-content/uploads/2021/08/guanyin-sea_020.jpg,guanyin-sea_020
+154,page_005_ext_02,images/page_005_ext_02_image_114.jpg,https://natsuphil.com/wp-content/uploads/2023/06/DSC_0653.jpg,DSC_0653
+155,page_005_ext_02,images/page_005_ext_02_image_115.jpg,https://natsuphil.com/wp-content/uploads/2023/06/DSC_0657.jpg,DSC_0657
+156,page_005_ext_02,images/page_005_ext_02_image_116.jpg,https://natsuphil.com/wp-content/uploads/2023/06/DSC_0654.jpg,DSC_0654
+157,page_005_ext_02,images/page_005_ext_02_image_117.jpg,https://natsuphil.com/wp-content/uploads/2023/06/DSC_0655.jpg,DSC_0655
+158,page_005_ext_02,images/page_005_ext_02_image_118.jpg,https://natsuphil.com/wp-content/uploads/2023/06/IMG_9867.jpg,IMG_9867
+159,page_005_ext_02,images/page_005_ext_02_image_119.jpg,https://natsuphil.com/wp-content/uploads/2023/06/IMG_9842.jpg,IMG_9842
+160,page_005_ext_02,images/page_005_ext_02_image_120.jpg,https://natsuphil.com/wp-content/uploads/2021/08/guanyin-sea_021.jpg,guanyin-sea_021
+161,page_005_ext_02,images/page_005_ext_02_image_121.jpg,https://natsuphil.com/wp-content/uploads/2023/06/DSC_0662.jpg,DSC_0662
+162,page_005_ext_02,images/page_005_ext_02_image_122.jpg,https://natsuphil.com/wp-content/uploads/2024/07/DSC_0668.jpg,DSC_0668
+163,page_005_ext_02,images/page_005_ext_02_image_123.jpg,https://natsuphil.com/wp-content/uploads/2023/06/DSC_0671.jpg,DSC_0671
+164,page_005_ext_02,images/page_005_ext_02_image_124.jpg,https://natsuphil.com/wp-content/uploads/2023/06/IMG_9812.jpg,IMG_9812
+165,page_005_ext_02,images/page_005_ext_02_image_125.jpg,https://natsuphil.com/wp-content/uploads/2021/08/guanyin-sea_026-3.jpg,guanyin-sea_026-3
+166,page_005_ext_02,images/page_005_ext_02_image_126.jpg,https://natsuphil.com/wp-content/uploads/2023/06/IMG_9847.jpg,IMG_9847
+167,page_005_ext_02,images/page_005_ext_02_image_127.jpg,https://natsuphil.com/wp-content/uploads/2021/08/guanyin-sea_027.jpg,guanyin-sea_027
+168,page_005_ext_02,images/page_005_ext_02_image_128.jpg,https://natsuphil.com/wp-content/uploads/2023/06/IMG_9839.jpg,IMG_9839
+169,page_005_ext_02,images/page_005_ext_02_image_129.jpg,https://natsuphil.com/wp-content/uploads/2021/08/guanyin-sea_028.jpg,guanyin-sea_028
+170,page_005_ext_02,images/page_005_ext_02_image_130.jpg,https://natsuphil.com/wp-content/uploads/2023/06/DSC_0672.jpg,DSC_0672
+171,page_005_ext_02,images/page_005_ext_02_image_131.jpg,https://natsuphil.com/wp-content/uploads/2021/08/guanyin-sea_031.jpg,guanyin-sea_031
+172,page_005_ext_02,images/page_005_ext_02_image_132.jpg,https://natsuphil.com/wp-content/uploads/2023/06/IMG_9837.jpg,IMG_9837
+173,page_005_ext_02,images/page_005_ext_02_image_133.jpg,https://natsuphil.com/wp-content/uploads/2023/06/IMG_9849.jpg,IMG_9849
+174,page_005_ext_02,images/page_005_ext_02_image_134.jpg,https://natsuphil.com/wp-content/uploads/2021/08/guanyin-sea_032-2.jpg,guanyin-sea_032-2
+175,page_005_ext_02,images/page_005_ext_02_image_135.jpg,https://natsuphil.com/wp-content/uploads/2021/08/guanyin-sea_033.jpg,guanyin-sea_033
+176,page_005_ext_02,images/page_005_ext_02_image_136.jpg,https://natsuphil.com/wp-content/uploads/2021/08/guanyin-sea_034-2.jpg,guanyin-sea_034-2
+177,page_005_ext_02,images/page_005_ext_02_image_137.jpg,https://natsuphil.com/wp-content/uploads/2021/08/guanyin-sea_034.jpg,guanyin-sea_034
+178,page_005_ext_02,images/page_005_ext_02_image_138.jpg,https://natsuphil.com/wp-content/uploads/2021/08/guanyin-sea_034-1.jpg,guanyin-sea_034-1
+179,page_005_ext_02,images/page_005_ext_02_image_139.jpg,https://natsuphil.com/wp-content/uploads/2023/06/DSC_0675.jpg,DSC_0675
+180,page_005_ext_02,images/page_005_ext_02_image_140.jpg,https://natsuphil.com/wp-content/uploads/2021/08/guanyin-sea_035.jpg,guanyin-sea_035
+181,page_005_ext_02,images/page_005_ext_02_image_141.jpg,https://natsuphil.com/wp-content/uploads/2021/08/guanyin-sea_036.jpg,guanyin-sea_036
+182,page_005_ext_02,images/page_005_ext_02_image_142.jpg,https://natsuphil.com/wp-content/uploads/2021/08/guanyin-sea_037.jpg,guanyin-sea_037
+183,page_005_ext_02,images/page_005_ext_02_image_143.jpg,https://natsuphil.com/wp-content/uploads/2021/08/guanyin-sea_039.jpg,guanyin-sea_039
+184,page_005_ext_02,images/page_005_ext_02_image_144.jpg,https://natsuphil.com/wp-content/uploads/2021/08/guanyin-sea_042.jpg,guanyin-sea_042
+185,page_005_ext_02,images/page_005_ext_02_image_145.jpg,https://natsuphil.com/wp-content/uploads/2021/08/guanyin-sea_040.jpg,guanyin-sea_040
+186,page_005_ext_02,images/page_005_ext_02_image_146.jpg,https://natsuphil.com/wp-content/uploads/2023/06/IMG_9834.jpg,IMG_9834
+187,page_005_ext_02,images/page_005_ext_02_image_147.jpg,https://natsuphil.com/wp-content/uploads/2021/08/guanyin-sea_042-1.jpg,guanyin-sea_042-1
+188,page_005_ext_02,images/page_005_ext_02_image_148.jpg,https://natsuphil.com/wp-content/uploads/2021/08/guanyin-sea_048.jpg,guanyin-sea_048
+189,page_005_ext_02,images/page_005_ext_02_image_149.jpg,https://natsuphil.com/wp-content/uploads/2026/09/IMG_9067.jpg,IMG_9067
+190,page_005_ext_02,images/page_005_ext_02_image_150.jpg,https://natsuphil.com/wp-content/uploads/2026/09/IMG_9040.jpg,IMG_9040
+191,page_005_ext_02,images/page_005_ext_02_image_151.jpg,https://natsuphil.com/wp-content/uploads/2026/09/IMG_9071.jpg,IMG_9071
+192,page_005_ext_02,images/page_005_ext_02_image_152.jpg,https://natsuphil.com/wp-content/uploads/2026/09/IMG_9053.jpg,IMG_9053
+193,page_005_ext_02,images/page_005_ext_02_image_153.jpg,https://natsuphil.com/wp-content/uploads/2026/09/IMG_9043.jpg,IMG_9043
+194,page_005_ext_02,images/page_005_ext_02_image_154.jpg,https://natsuphil.com/wp-content/uploads/2023/06/IMG_9854.jpg,IMG_9854
+195,page_005_ext_02,images/page_005_ext_02_image_155.jpg,https://natsuphil.com/wp-content/uploads/2021/08/guanyin-sea_049.jpg,guanyin-sea_049
+196,page_005_ext_02,images/page_005_ext_02_image_156.jpg,https://natsuphil.com/wp-content/uploads/2021/08/guanyin-sea_050.jpg,guanyin-sea_050
+197,page_005_ext_04,images/page_005_ext_01_image_96.jpg,https://natsuphil.com/wp-content/uploads/2024/07/caota-dune-indoor_F11.jpg,caota-dune-indoor_F11
+198,page_005_ext_04,images/page_005_ext_04_image_157.jpg,https://natsuphil.com/wp-content/uploads/2022/08/caota-dune-indoor-001.jpg,caota-dune-indoor-001
+199,page_005_ext_04,images/page_005_ext_04_image_158.jpg,https://natsuphil.com/wp-content/uploads/2022/08/caota-dune-indoor-002.jpg,caota-dune-indoor-002
+200,page_005_ext_04,images/page_005_ext_04_image_159.jpg,https://natsuphil.com/wp-content/uploads/2022/08/caota-dune-indoor-003.jpg,caota-dune-indoor-003
+201,page_005_ext_04,images/page_005_ext_04_image_160.jpg,https://natsuphil.com/wp-content/uploads/2022/08/caota-dune-indoor-004.jpg,caota-dune-indoor-004
+202,page_005_ext_04,images/page_005_ext_04_image_161.jpg,https://natsuphil.com/wp-content/uploads/2022/08/caota-dune-indoor-030.jpg,caota-dune-indoor-030
+203,page_005_ext_04,images/page_005_ext_04_image_162.png,https://natsuphil.com/wp-content/uploads/2023/06/IMG_9917.png,IMG_9917
+204,page_005_ext_04,images/page_005_ext_04_image_163.png,https://natsuphil.com/wp-content/uploads/2024/07/0715-1.png,0715-1
+205,page_005_ext_04,images/page_005_ext_04_image_164.jpg,https://natsuphil.com/wp-content/uploads/2022/08/caota-dune-indoor-005.jpg,caota-dune-indoor-005
+206,page_005_ext_04,images/page_005_ext_04_image_165.jpg,https://natsuphil.com/wp-content/uploads/2022/08/caota-dune-indoor-006.jpg,caota-dune-indoor-006
+207,page_005_ext_04,images/page_005_ext_02_image_103.jpg,https://natsuphil.com/wp-content/uploads/2023/06/IMG_9807.jpg,IMG_9807
+208,page_005_ext_04,images/page_005_ext_04_image_166.jpg,https://natsuphil.com/wp-content/uploads/2022/08/caota-dune-indoor-008.jpg,caota-dune-indoor-008
+209,page_005_ext_04,images/page_005_ext_04_image_167.jpg,https://natsuphil.com/wp-content/uploads/2022/08/caota-dune-indoor-007.jpg,caota-dune-indoor-007
+210,page_005_ext_04,images/page_005_ext_02_image_104.jpg,https://natsuphil.com/wp-content/uploads/2022/08/caota-dune-indoor-009.jpg,caota-dune-indoor-009
+211,page_005_ext_04,images/page_005_ext_04_image_168.jpg,https://natsuphil.com/wp-content/uploads/2022/08/caota-dune-indoor-010.jpg,caota-dune-indoor-010
+212,page_005_ext_04,images/page_005_ext_04_image_169.jpg,https://natsuphil.com/wp-content/uploads/2022/08/caota-dune-indoor-010-1.jpg,caota-dune-indoor-010-1
+213,page_005_ext_04,images/page_005_ext_04_image_170.jpg,https://natsuphil.com/wp-content/uploads/2022/08/caota-dune-indoor-010-3.jpg,caota-dune-indoor-010-3
+214,page_005_ext_04,images/page_005_ext_04_image_171.jpg,https://natsuphil.com/wp-content/uploads/2022/08/caota-dune-indoor-010-2.jpg,caota-dune-indoor-010-2
+215,page_005_ext_04,images/page_005_ext_04_image_172.jpg,https://natsuphil.com/wp-content/uploads/2022/08/caota-dune-indoor-011.jpg,caota-dune-indoor-011
+216,page_005_ext_04,images/page_005_ext_04_image_173.jpg,https://natsuphil.com/wp-content/uploads/2022/08/caota-dune-indoor-012.jpg,caota-dune-indoor-012
+217,page_005_ext_04,images/page_005_ext_02_image_105.jpg,https://natsuphil.com/wp-content/uploads/2022/08/caota-dune-indoor-015.jpg,caota-dune-indoor-015
+218,page_005_ext_04,images/page_005_ext_04_image_174.jpg,https://natsuphil.com/wp-content/uploads/2022/08/caota-dune-indoor-013.jpg,caota-dune-indoor-013
+219,page_005_ext_04,images/page_005_ext_04_image_175.jpg,https://natsuphil.com/wp-content/uploads/2022/08/caota-dune-indoor-011-1.jpg,caota-dune-indoor-011-1
+220,page_005_ext_04,images/page_005_ext_04_image_176.jpg,https://natsuphil.com/wp-content/uploads/2022/08/caota-dune-indoor-014.jpg,caota-dune-indoor-014
+221,page_005_ext_04,images/page_005_ext_04_image_177.jpg,https://natsuphil.com/wp-content/uploads/2022/08/caota-dune-indoor-016.jpg,caota-dune-indoor-016
+222,page_005_ext_04,images/page_005_ext_04_image_178.jpg,https://natsuphil.com/wp-content/uploads/2022/08/caota-dune-indoor-017.jpg,caota-dune-indoor-017
+223,page_005_ext_04,images/page_005_ext_04_image_179.jpg,https://natsuphil.com/wp-content/uploads/2022/08/caota-dune-indoor-018.jpg,caota-dune-indoor-018
+224,page_005_ext_04,images/page_005_ext_04_image_180.jpg,https://natsuphil.com/wp-content/uploads/2022/08/caota-dune-indoor-019.jpg,caota-dune-indoor-019
+225,page_005_ext_04,images/page_005_ext_04_image_181.jpg,https://natsuphil.com/wp-content/uploads/2022/08/caota-dune-indoor-020.jpg,caota-dune-indoor-020
+226,page_005_ext_04,images/page_005_ext_04_image_182.jpg,https://natsuphil.com/wp-content/uploads/2022/08/caota-dune-indoor-021.jpg,caota-dune-indoor-021
+227,page_005_ext_04,images/page_005_ext_04_image_183.jpg,https://natsuphil.com/wp-content/uploads/2022/08/caota-dune-indoor-022.jpg,caota-dune-indoor-022
+228,page_005_ext_04,images/page_005_ext_04_image_184.jpg,https://natsuphil.com/wp-content/uploads/2022/08/caota-dune-indoor-023.jpg,caota-dune-indoor-023
+229,page_005_ext_04,images/page_005_ext_04_image_185.jpg,https://natsuphil.com/wp-content/uploads/2022/08/caota-dune-indoor-024.jpg,caota-dune-indoor-024
+230,page_005_ext_04,images/page_005_ext_04_image_186.jpg,https://natsuphil.com/wp-content/uploads/2022/08/caota-dune-indoor-025.jpg,caota-dune-indoor-025
+231,page_005_ext_04,images/page_005_ext_04_image_187.jpg,https://natsuphil.com/wp-content/uploads/2022/08/caota-dune-indoor-026.jpg,caota-dune-indoor-026
+232,page_005_ext_04,images/page_005_ext_04_image_188.jpg,https://natsuphil.com/wp-content/uploads/2022/08/caota-dune-indoor-027.jpg,caota-dune-indoor-027
+233,page_005_ext_04,images/page_005_ext_04_image_189.jpg,https://natsuphil.com/wp-content/uploads/2022/08/caota-dune-indoor-028.jpg,caota-dune-indoor-028
+234,page_005_ext_04,images/page_005_ext_04_image_190.jpg,https://natsuphil.com/wp-content/uploads/2022/08/caota-dune-indoor-029.jpg,caota-dune-indoor-029
+235,page_005_ext_04,images/page_005_ext_04_image_191.jpg,https://natsuphil.com/wp-content/uploads/2022/08/caota-dune-indoor-031.jpg,caota-dune-indoor-031
+236,page_005_ext_04,images/page_005_ext_04_image_192.jpg,https://natsuphil.com/wp-content/uploads/2022/08/caota-dune-indoor-032.jpg,caota-dune-indoor-032
+237,page_005_ext_04,images/page_005_ext_04_image_193.jpg,https://natsuphil.com/wp-content/uploads/2022/08/caota-dune-indoor-033.jpg,caota-dune-indoor-033
+238,page_005_ext_04,images/page_005_ext_02_image_113.jpg,https://natsuphil.com/wp-content/uploads/2021/08/guanyin-sea_020.jpg,guanyin-sea_020
+239,page_005_ext_04,images/page_005_ext_02_image_123.jpg,https://natsuphil.com/wp-content/uploads/2023/06/DSC_0671.jpg,DSC_0671
+240,page_005_ext_04,images/page_005_ext_04_image_194.jpg,https://natsuphil.com/wp-content/uploads/2022/08/caota-dune-indoor-036.jpg,caota-dune-indoor-036
+241,page_005_ext_04,images/page_005_ext_04_image_195.jpg,https://natsuphil.com/wp-content/uploads/2022/08/caota-dune-indoor-037.jpg,caota-dune-indoor-037
+242,page_005_ext_04,images/page_005_ext_04_image_196.jpg,https://natsuphil.com/wp-content/uploads/2022/08/caota-dune-indoor-037-1.jpg,caota-dune-indoor-037-1
+243,page_005_ext_04,images/page_005_ext_04_image_197.jpg,https://natsuphil.com/wp-content/uploads/2022/08/caota-dune-indoor-038.jpg,caota-dune-indoor-038
+244,page_005_ext_04,images/page_005_ext_04_image_198.jpg,https://natsuphil.com/wp-content/uploads/2022/08/caota-dune-indoor-039.jpg,caota-dune-indoor-039
+245,page_005_ext_04,images/page_005_ext_04_image_199.jpg,https://natsuphil.com/wp-content/uploads/2022/08/caota-dune-indoor-040.jpg,caota-dune-indoor-040
+246,page_005_ext_04,images/page_005_ext_04_image_200.jpg,https://natsuphil.com/wp-content/uploads/2023/06/IMG_9861.jpg,IMG_9861
+247,page_005_ext_04,images/page_005_ext_04_image_201.jpg,https://natsuphil.com/wp-content/uploads/2022/08/caota-dune-indoor-041.jpg,caota-dune-indoor-041
+248,page_003,images/page_003_image_01.jpg,https://cdn-smiletaiwan.cw.com.tw/ckeditor/202312/ckeditor-6577c7f889001.jpg,
+249,page_003,images/page_003_image_02.jpg,https://cdn-smiletaiwan.cw.com.tw/ckeditor/202312/ckeditor-6577d103e3530.jpg,
+250,page_003,images/page_003_image_03.jpg,https://cdn-smiletaiwan.cw.com.tw/ckeditor/202312/ckeditor-6577ca6d3828c.jpg,
+251,page_003,images/page_003_image_04.jpg,https://cdn-smiletaiwan.cw.com.tw/ckeditor/202312/ckeditor-6577c7130e991.jpg,
+252,page_003,images/page_003_image_05.jpg,https://cdn-smiletaiwan.cw.com.tw/ckeditor/202312/ckeditor-6577c7b9e59a0.jpg,
+253,page_003,images/page_003_image_06.jpg,https://cdn-smiletaiwan.cw.com.tw/ckeditor/202312/ckeditor-6577c7815f45a.jpg,
+254,page_003,images/page_003_image_07.jpg,https://cdn-smiletaiwan.cw.com.tw/ckeditor/202312/ckeditor-6577c7e2a0c3c.jpg,
+255,page_003,images/page_003_image_08.jpg,https://cdn-smiletaiwan.cw.com.tw/ckeditor/202312/ckeditor-6577cadee7b47.jpg,
+256,page_003,images/page_003_image_09.jpg,https://cdn-smiletaiwan.cw.com.tw/ckeditor/202312/ckeditor-6577c92f053c9.jpg,
+257,page_003,images/page_003_image_10.jpg,https://cdn-smiletaiwan.cw.com.tw/ckeditor/202312/ckeditor-6577c9441813f.jpg,
+258,page_003,images/page_003_image_11.jpg,https://cdn-smiletaiwan.cw.com.tw/ckeditor/202312/ckeditor-6577c95c8a5e0.jpg,
+259,page_004,images/page_004_image_01.jpg,https://romantichakka.hakka.gov.tw/UserFiles/expertTravel/17/1.jpg,桃園新屋、觀音
+260,page_004,images/page_004_image_02.jpg,https://romantichakka.hakka.gov.tw/UserFiles/expertTravel/17/2.jpg,漁夫體驗
+261,page_004,images/page_004_image_03.jpg,https://romantichakka.hakka.gov.tw/UserFiles/expertTravel/17/3.jpg,漁夫體驗
+262,page_004,images/page_004_image_04.jpg,https://romantichakka.hakka.gov.tw/UserFiles/expertTravel/17/4.jpg,漁夫體驗
+263,page_004,images/page_004_image_05.jpg,https://romantichakka.hakka.gov.tw/UserFiles/expertTravel/17/5.jpg,新屋石滬故事館
+264,page_004,images/page_004_image_06.jpg,https://romantichakka.hakka.gov.tw/UserFiles/expertTravel/17/6.jpg,新屋石滬故事館 陳列
+265,page_004,images/page_004_image_07.jpg,https://romantichakka.hakka.gov.tw/UserFiles/expertTravel/17/7.jpg,新屋石滬故事館 資料
+266,page_004,images/page_004_image_08.jpg,https://romantichakka.hakka.gov.tw/UserFiles/expertTravel/17/8.jpg,海洋客家休閒農業區遊客服務中心
+267,page_004,images/page_004_image_09.jpg,https://romantichakka.hakka.gov.tw/UserFiles/expertTravel/17/9.jpg,海洋客家休閒農業區遊客服務中心 裝置藝術
+268,page_004,images/page_004_image_10.jpg,https://romantichakka.hakka.gov.tw/UserFiles/expertTravel/17/10.jpg,海洋客家休閒農業區遊客服務中心 內部
+269,page_004,images/page_004_image_11.jpg,https://romantichakka.hakka.gov.tw/UserFiles/expertTravel/17/11.jpg,永安海螺文化體驗園區
+270,page_004,images/page_004_image_12.jpg,https://romantichakka.hakka.gov.tw/UserFiles/expertTravel/17/12.jpg,永安海螺文化體驗園區 不同角度
+271,page_004,images/page_004_image_13.jpg,https://romantichakka.hakka.gov.tw/UserFiles/expertTravel/17/13.jpg,永安海螺文化體驗園區 內部
+272,page_004,images/page_004_image_14.jpg,https://romantichakka.hakka.gov.tw/UserFiles/expertTravel/17/14.jpg,向陽農場
+273,page_004,images/page_004_image_15.jpg,https://romantichakka.hakka.gov.tw/UserFiles/expertTravel/17/15.jpg,向陽農場 不同角度
+274,page_004,images/page_004_image_16.jpg,https://romantichakka.hakka.gov.tw/UserFiles/expertTravel/17/16.jpg,白沙岬燈塔
+275,page_004,images/page_004_image_17.jpg,https://romantichakka.hakka.gov.tw/UserFiles/expertTravel/17/17.jpg,白沙岬燈塔 不同角度
+276,page_004,images/page_004_image_18.jpg,https://romantichakka.hakka.gov.tw/UserFiles/expertTravel/17/18.jpg,蓮荷園休閒農場
+277,page_004,images/page_004_image_19.jpg,https://romantichakka.hakka.gov.tw/UserFiles/expertTravel/17/19.jpg,蓮荷園休閒農場 不同角度
+278,page_004,images/page_004_image_20.jpg,https://romantichakka.hakka.gov.tw/UserFiles/expertTravel/17/20.jpg,水之丘主題公園
+279,page_004,images/page_004_image_21.jpg,https://romantichakka.hakka.gov.tw/UserFiles/expertTravel/17/21.jpg,水之丘主題公園 不同角度
+280,page_004,images/page_004_image_22.jpg,https://romantichakka.hakka.gov.tw/UserFiles/expertTravel/17/22.jpg,水之丘主題公園 設施
+281,page_004,images/page_004_image_23.jpg,https://romantichakka.hakka.gov.tw/UserFiles/expertTravel/17/23.jpg,草漯沙丘
+282,page_004,images/page_004_image_24.jpg,https://romantichakka.hakka.gov.tw/UserFiles/expertTravel/17/24.jpg,草漯沙丘 不同角度
+283,page_009,images/page_009_image_01.jpg,https://images.vocus.cc/4c7f1f2a-ed21-490b-bdb7-1ae8b969758e.jpg,龍潭甘泉寺（圖片截圖於網路）
+284,page_009,images/page_009_image_02.jpg,https://images.vocus.cc/8e521fc3-a944-4d23-bc5e-585633344550.jpg,觀音菩薩殿（圖片截圖於網路）
+285,page_009,images/page_009_image_03.jpg,https://images.vocus.cc/8749cb49-ce2b-4d89-b8d6-901c6c1f7aac.jpg,天公爐（圖片截圖於網路）
+286,page_009,images/page_009_image_04.jpg,https://images.vocus.cc/9cba03e1-9af7-4a91-9f80-3787fc67c4e7.jpg,正殿 觀菩薩（圖片截圖於網路）
+287,page_009,images/page_009_image_05.jpg,https://images.vocus.cc/638a50e9-9409-4a28-95f6-ba928b3a09df.jpg,陪祀神佛（圖片截圖於網路）
+288,page_009,images/page_009_image_06.jpg,https://images.vocus.cc/7ca5c11f-df44-4068-9219-67762df60f54.jpg,甘泉井（圖片截圖於網路）
+289,page_009,images/page_009_image_07.jpg,https://images.vocus.cc/7452330c-4517-46b7-942a-0e6175540feb.jpg,園區造景（圖片截圖於網路）
+290,page_009,images/page_009_image_08.jpg,https://images.vocus.cc/74cd0ad9-f967-4e72-9762-f75e09cda1c1.jpg,地標造景（圖片截圖於網路）
+291,page_009,images/page_009_image_09.jpg,https://images.vocus.cc/4b7544f2-2a93-488a-afff-71c534b3a03c.jpg,彩繪浮雕工藝精華（圖片截圖於網路）
+292,page_009,images/page_009_image_10.jpg,https://images.vocus.cc/f2f3ec6e-482f-4525-bbea-9085b2a83a08.jpg,大殿 莊嚴隆重（圖片截圖於網路）
+293,page_009,images/page_009_image_11.jpg,https://images.vocus.cc/16d9e199-17b4-4d51-9ab1-37ba56c91797.jpg,客家菜包（圖片截圖於網路）
+294,page_009,images/page_009_image_12.jpg,https://images.vocus.cc/0caf5db3-9a5f-480e-824c-82e9dd38ca4c.jpg,美味的草仔粿（圖片截圖於網路）
+295,page_009,images/page_009_image_13.jpg,https://images.vocus.cc/8e53bbc5-bd74-4010-a4ab-266b032b9091.jpg,好吃的地瓜球（圖片截圖於網路）
+296,page_009,images/page_009_image_14.jpg,https://images.vocus.cc/88d1e5f6-f3f4-4656-a12d-232b71c1ac60.jpg,古早味花生糖（圖片截圖於網路）
+297,page_014,images/page_014_image_01.jpg,https://duringmyjourney.com/wp-content/uploads/2025/04/treegarden-01.jpg,Treegarden 01
+298,page_014,images/page_014_image_02.jpg,https://duringmyjourney.com/wp-content/uploads/2025/04/DSC_2119.jpg,Dsc 2119
+299,page_014,images/page_014_image_03.jpg,https://duringmyjourney.com/wp-content/uploads/2025/04/DSC_2099.jpg,Dsc 2099
+300,page_014,images/page_014_image_04.jpg,https://duringmyjourney.com/wp-content/uploads/2025/04/01.jpg,01
+301,page_014,images/page_014_image_05.jpg,https://duringmyjourney.com/wp-content/uploads/2025/04/DSC_2022.jpg,Dsc 2022
+302,page_014,images/page_014_image_06.jpg,https://duringmyjourney.com/wp-content/uploads/2025/04/04.jpg,04
+303,page_014,images/page_014_image_07.jpg,https://duringmyjourney.com/wp-content/uploads/2025/04/DSC_1493.jpg,Dsc 1493
+304,page_014,images/page_014_image_08.jpg,https://duringmyjourney.com/wp-content/uploads/2025/04/02.jpg,02
+305,page_014,images/page_014_image_09.jpg,https://duringmyjourney.com/wp-content/uploads/2025/04/DSC_1569.jpg,Dsc 1569
+306,page_014,images/page_014_image_10.jpg,https://duringmyjourney.com/wp-content/uploads/2025/04/DSC_1487.jpg,Dsc 1487
+307,page_014,images/page_014_image_11.jpg,https://duringmyjourney.com/wp-content/uploads/2025/04/DSC_1516.jpg,Dsc 1516
+308,page_014,images/page_014_image_12.jpg,https://duringmyjourney.com/wp-content/uploads/2025/04/DSC_1527.jpg,Dsc 1527
+309,page_014,images/page_014_image_13.jpg,https://duringmyjourney.com/wp-content/uploads/2025/04/03.jpg,03
+310,page_014,images/page_014_image_14.jpg,https://duringmyjourney.com/wp-content/uploads/2025/04/DSC_2014.jpg,Dsc 2014
+311,page_014,images/page_014_image_15.jpg,https://duringmyjourney.com/wp-content/uploads/2025/04/DSC_1683.jpg,Dsc 1683
+312,page_014,images/page_014_image_16.jpg,https://duringmyjourney.com/wp-content/uploads/2025/04/11.jpg,11
+313,page_014,images/page_014_image_17.jpg,https://duringmyjourney.com/wp-content/uploads/2025/04/05.jpg,05
+314,page_014,images/page_014_image_18.jpg,https://duringmyjourney.com/wp-content/uploads/2025/04/DSC_1847.jpg,Dsc 1847
+315,page_014,images/page_014_image_19.jpg,https://duringmyjourney.com/wp-content/uploads/2025/04/06.jpg,06
+316,page_014,images/page_014_image_20.jpg,https://duringmyjourney.com/wp-content/uploads/2025/04/07.jpg,07
+317,page_014,images/page_014_image_21.jpg,https://duringmyjourney.com/wp-content/uploads/2025/04/DSC_1785.jpg,Dsc 1785
+318,page_014,images/page_014_image_22.jpg,https://duringmyjourney.com/wp-content/uploads/2025/04/DSC_1821.jpg,Dsc 1821
+319,page_014,images/page_014_image_23.jpg,https://duringmyjourney.com/wp-content/uploads/2025/04/DSC_1819.jpg,Dsc 1819
+320,page_014,images/page_014_image_24.jpg,https://duringmyjourney.com/wp-content/uploads/2025/04/DSC_1841.jpg,Dsc 1841
+321,page_014,images/page_014_image_25.jpg,https://duringmyjourney.com/wp-content/uploads/2025/04/DSC_1838.jpg,Dsc 1838
+322,page_014,images/page_014_image_26.jpg,https://duringmyjourney.com/wp-content/uploads/2025/04/DSC_1826.jpg,Dsc 1826
+323,page_014,images/page_014_image_27.jpg,https://duringmyjourney.com/wp-content/uploads/2025/04/08.jpg,08
+324,page_014,images/page_014_image_28.jpg,https://duringmyjourney.com/wp-content/uploads/2025/04/DSC_1882.jpg,Dsc 1882
+325,page_014,images/page_014_image_29.jpg,https://duringmyjourney.com/wp-content/uploads/2025/04/DSC_1889.jpg,Dsc 1889
+326,page_014,images/page_014_image_30.jpg,https://duringmyjourney.com/wp-content/uploads/2025/04/DSC_1908.jpg,Dsc 1908
+327,page_014,images/page_014_image_31.jpg,https://duringmyjourney.com/wp-content/uploads/2025/04/09.jpg,09
+328,page_014,images/page_014_image_32.jpg,https://duringmyjourney.com/wp-content/uploads/2025/04/DSC_1948.jpg,Dsc 1948
+329,page_014,images/page_014_image_33.jpg,https://duringmyjourney.com/wp-content/uploads/2025/04/10.jpg,10
+330,page_014,images/page_014_image_34.jpg,https://duringmyjourney.com/wp-content/uploads/2025/04/DSC_1956.jpg,Dsc 1956
+331,page_014,images/page_014_image_35.jpg,https://duringmyjourney.com/wp-content/uploads/2025/04/DSC_1761.jpg,Dsc 1761
+332,page_014,images/page_014_image_36.jpg,https://duringmyjourney.com/wp-content/uploads/2025/04/DSC_2025.jpg,Dsc 2025
+333,page_014,images/page_014_image_37.jpg,https://duringmyjourney.com/wp-content/uploads/2025/04/DSC_2102.jpg,Dsc 2102
+334,page_017,images/page_017_image_01.jpg,https://romantichakka.hakka.gov.tw/fapi/ArtPic?id=9287&w=1000,來來牛家莊
+335,page_021,images/page_021_image_01.jpg,https://supertaste-images.tvbs.com.tw/api/v1/legacy/img/program/upload/2024/05/02/20240502105051-13bbd4d4.jpg?w=1200&q=75,超過２萬朵「純白百合花海」50元拍爆！順遊日系樹林隧道、超低調麵包工廠
+336,page_021,images/page_021_image_02.jpg,https://supertaste-images.tvbs.com.tw/api/v1/legacy/img/program/upload/2024/05/02/20240502110732-1ade900c.jpg?w=1440&q=75,▲每逢母親節前夕，「白千層鐵砲百合花園」就會準時盛開，據說花況一年比一年還要美。（圖片來源：IG@ yijiun_lee ，圖為4/29花況）
+337,page_021,images/page_021_image_03.jpg,https://supertaste-images.tvbs.com.tw/api/v1/legacy/img/program/upload/2024/05/02/20240502110738-0f979904.jpg?w=1440&q=75,▲花園就在白千層綠色隧道附近，民眾參觀要收入園清潔費50元。（圖片來源：IG@ yijiun_lee ，圖為4/29花況）
+338,page_021,images/page_021_image_04.jpg,https://supertaste-images.tvbs.com.tw/api/v1/legacy/img/program/upload/2024/05/02/20240502110744-2182528d.jpg?w=1440&q=75,▲鐵砲百合花外型很像嗩吶，且帶有獨特花香，又有「麝香百合」的別名。（圖片來源：IG@ yijiun_lee ，圖為4/29花況）
+339,page_021,images/page_021_image_05.jpg,https://supertaste-images.tvbs.com.tw/api/v1/legacy/img/program/upload/2024/05/02/20240502110750-826f80de.jpg?w=1440&q=75,▲今年園主種植了超過２萬朵鐵炮百合，一大片純白花海映入眼簾好美啊！（圖片來源：IG@ yijiun_lee ，圖為4/29花況）
+340,page_021,images/page_021_image_06.jpg,https://supertaste-images.tvbs.com.tw/api/v1/legacy/img/program/upload/2024/05/02/20240502110756-36134d27.jpg?w=1440&q=75,▲中間還有１處愛心形狀的百合花海，站在中央從上往下拍的角度也美到炸裂！（圖片來源：IG@ yijiun_lee ，圖為4/29花況）
+341,page_021,images/page_021_image_07.jpg,https://supertaste-images.tvbs.com.tw/api/v1/legacy/img/program/upload/2022/05/12/20220512122926-c54d3f7a.jpg?w=1440&q=75,▲在花園的一旁，還有全長2.8公里的白千層綠色隧道。（許庭瑋 攝）
+342,page_021,images/page_021_image_08.jpg,https://supertaste-images.tvbs.com.tw/api/v1/legacy/img/program/upload/2024/05/01/20240501152635-8d879021.jpg?w=1440&q=75,▲隧道兩旁種滿了超過700棵的白千層樹，站在中央還能拍出日系文青雜誌封面的唯美感。（圖片來源： 蔣妮i拍 ）
+343,page_021,images/page_021_image_09.jpg,https://supertaste-images.tvbs.com.tw/api/v1/legacy/img/program/upload/2023/11/20/20231120185212-5e579878.jpg?w=1440&q=75,▲「全村的希望麵包工廠」藏身在白千層隧道中，這裡是私人民宅，許多老饕都慕名而來。（圖片來源： 蔣妮の冰斗人生 ）
+344,page_021,images/page_021_image_10.jpg,https://supertaste-images.tvbs.com.tw/api/v1/legacy/img/program/upload/2023/11/20/20231120185233-27616881.jpg?w=1440&q=75,▲樸實無華的手工歐式麵包，香醇的小麥香溢散在口齒間，健康清爽。（圖片來源： 蔣妮の冰斗人生 ）
+345,page_021,images/page_021_image_11.jpg,https://supertaste-images.tvbs.com.tw/api/v1/legacy/img/program/upload/2023/11/20/20231120185216-2efde52a.jpg?w=1440&q=75,▲老闆大方提供麵包免費試吃，愛吃再買，更佛心免費招待黑咖啡。（圖片來源： 蔣妮の冰斗人生 ）
+346,page_022,images/page_022_image_01.jpg,https://pimg.1px.tw/wonderfood/1586103282-1873216182.jpg,PhotoCap_122.jpg
+347,page_022,images/page_022_image_02.jpg,https://pimg.1px.tw/wonderfood/1586103280-1012698860.jpg,PhotoCap_114.jpg
+348,page_022,images/page_022_image_03.jpg,https://pimg.1px.tw/wonderfood/1586103277-1758770352.jpg,PhotoCap_126.jpg
+349,page_022,images/page_022_image_04.jpg,https://pimg.1px.tw/wonderfood/1586103278-1560752952.jpg,PhotoCap_127.jpg
+350,page_022,images/page_022_image_05.jpg,https://pimg.1px.tw/wonderfood/1586103280-2224266933.jpg,PhotoCap_110.jpg
+351,page_022,images/page_022_image_06.jpg,https://pimg.1px.tw/wonderfood/1586103282-4086273537.jpg,PhotoCap_121.jpg
+352,page_022,images/page_022_image_07.jpg,https://pimg.1px.tw/wonderfood/1586103280-2428373770.jpg,PhotoCap_111.jpg
+353,page_022,images/page_022_image_08.jpg,https://pimg.1px.tw/wonderfood/1586103281-3910229092.jpg,PhotoCap_117.jpg
+354,page_022,images/page_022_image_09.jpg,https://pimg.1px.tw/wonderfood/1586103277-741331581.jpg,PhotoCap_134.jpg
+355,page_022,images/page_022_image_10.jpg,https://pimg.1px.tw/wonderfood/1586103277-3608823886.jpg,PhotoCap_129.jpg
+356,page_022,images/page_022_image_11.jpg,https://pimg.1px.tw/wonderfood/1586103279-3872380777.jpg,PhotoCap_106-1.jpg
+357,page_022,images/page_022_image_12.jpg,https://pimg.1px.tw/wonderfood/1586103280-2707651742.jpg,PhotoCap_108.jpg
+358,page_022,images/page_022_image_13.jpg,https://pimg.1px.tw/wonderfood/1586103278-1991345431.jpg,PhotoCap_103.jpg
+359,page_022,images/page_022_image_14.jpg,https://pimg.1px.tw/wonderfood/1586103283-4276722590.jpg,PhotoCap_123.jpg
+360,page_023,images/page_023_image_01.jpg,https://s.yimg.com/lo/mysterio/api/d8a3aea4f67e832987016df27b4a34b1cf235c0dc9cb88b47b947236189103dc/lightyear_networkapi/resizefill_w960%3Bquality_80%3Bformat_webp/http%3A%2F%2Fmedia.zenfs.com%2Fzh-Hant-TW%2Fhomerun%2Fmook__193%2Feb63f4bbe98583d6daeaee445e6bf82a,觀音飛機 (圖片提供／yuga1211)
+361,page_023,images/page_023_image_02.jpg,https://s.yimg.com/lo/mysterio/api/0691443a828305ed6b9ca4421873dee3fa5cc500e2e313db194364e44d607daf/lightyear_networkapi/resizefill_w960%3Bquality_80%3Bformat_webp/http%3A%2F%2Fmedia.zenfs.com%2Fzh-Hant-TW%2Fhomerun%2Fmook__193%2F7d7f30d66d83e5fe21b69b6df402c3a2,因違建而被拆除的金湖景觀餐廳外，有真實的飛機可拍照 (圖片提供／yuga1211)
+362,page_023,images/page_023_image_03.jpg,https://s.yimg.com/lo/mysterio/api/e302eaaf3f073f4de3d667057ce6cf7011913bca12a1712a5c1a42fedf7d2095/lightyear_networkapi/resizefill_w960%3Bquality_80%3Bformat_webp/http%3A%2F%2Fmedia.zenfs.com%2Fzh-Hant-TW%2Fhomerun%2Fmook__193%2F2adf4d4f4b177338b6101f1d1b95e815,飛機吸引許多網友前往打卡拍照 (圖片提供／fly_travel120205040610)
+363,page_023,images/page_023_image_04.jpg,https://s.yimg.com/lo/mysterio/api/6c176d7136920e035613bf2340e798f5aa1531bed9815bf3225fa58a2d84344e/lightyear_networkapi/resizefill_w960%3Bquality_80%3Bformat_webp/http%3A%2F%2Fmedia.zenfs.com%2Fzh-Hant-TW%2Fhomerun%2Fmook__193%2Fde2fe34e20aadb8c4c2d939f1f9e4e33,網友可以近距離接觸飛機 (圖片提供／fly_travel120205040610)
+364,page_023,images/page_023_image_05.jpg,https://s.yimg.com/lo/mysterio/api/4aa20d19921ea31d7492adeec4eab6c319ba49cc813b5b44dca9d3783c440ef3/lightyear_networkapi/resizefill_w960%3Bquality_80%3Bformat_webp/http%3A%2F%2Fmedia.zenfs.com%2Fzh-Hant-TW%2Fhomerun%2Fmook__193%2Fb23a0df65a38942c2fcf2c51badd4cde,2018桃園蓮花季開跑 (圖／桃園市政府)
+365,page_023,images/page_023_image_06.jpg,https://s.yimg.com/lo/mysterio/api/cce4b833ae1c11c476aa8d0652ddadb5904bcd33268656ef51a320d75a79cb68/lightyear_networkapi/resizefill_w960%3Bquality_80%3Bformat_webp/http%3A%2F%2Fmedia.zenfs.com%2Fzh-Hant-TW%2Fhomerun%2Fmook__193%2F1bb888d6102befbf9ef66983ed7ba9ff,向陽農場向日葵盛開 (圖／向陽農場)
+366,page_023,images/page_023_image_07.jpg,https://s.yimg.com/lo/mysterio/api/29eb102a4afcceb29ddc73752bd085d8584fe7bb62d766aac9024111fafffbd4/lightyear_networkapi/resizefill_w960%3Bquality_80%3Bformat_webp/http%3A%2F%2Fmedia.zenfs.com%2Fzh-Hant-TW%2Fhomerun%2Fmook__193%2F289856ccc03e7dc8e056345c7e6bc453,位於桃園觀音的龍貓公車 (圖片提供／林亦倫)
+367,page_023,images/page_023_image_08.jpg,https://s.yimg.com/lo/mysterio/api/9eb62d0215ebf90259b0a809fccc4b5c1c683c0eaac98cfa48389d850c86f390/lightyear_networkapi/resizefill_w960%3Bquality_80%3Bformat_webp/http%3A%2F%2Fmedia.zenfs.com%2Fzh-Hant-TW%2Fhomerun%2Fmook__193%2F1618ecd596a426caa006d20af12d8cdf,白沙岬燈塔 (圖片提供／tiffany.1103)
+368,page_029,images/page_029_image_01.jpg,https://images.vocus.cc/b83c255d-4317-4b1a-8a2a-126077e5fcc1.jpg,石門水庫淹沒區居民移民完成紀念碑
+369,page_029,images/page_029_image_02.jpg,https://images.vocus.cc/066c8179-febc-4991-bb3e-ceaef758122e.jpg,位於觀音樹林，整修後的移民新村牌樓
+370,page_035,images/page_035_image_01.webp,https://media.nownews.com/nn_media/thumbnail/2025/08/1754876660684-7005b61558204b129a740698e146d570-800x450.webp?unShow=false&waterMark=false,▲南投「清境農場」2025年前7個月有38萬多人次造訪，拿下季軍頭銜。（圖／翻攝清境農場臉書，2025.08.11）
+371,page_035,images/page_035_image_02.webp,https://media.nownews.com/nn_media/thumbnail/2025/10/1759519277978-15410315249b40fb85d1c8baafdd48e8-800x600.webp?unShow=false&waterMark=false,▲蓮花園休閒農業區內的造型土窯，每年都要為重要活動「千人控窯」做準備。（圖／桃園好農臉書）
+372,page_035,images/page_035_image_03.webp,https://media.nownews.com/nn_media/thumbnail/2025/10/1759519146240-0fa9d50e0e9b4da09531c01fd1dd127b-800x600.webp?unShow=false&waterMark=false,▲觀音蓮花園每一年蓮花季在6至8月，只要是90公斤以下的遊客，都可以被大王蓮乘載。（圖／桃園好農臉書）
+373,page_035,images/page_035_image_04.webp,https://media.nownews.com/nn_media/thumbnail/2025/10/1759519193008-cb7c28ad82dd48daa15e9845c29c4bf2-800x600.webp?unShow=false&waterMark=false,▲蓮花園休閒農業區還能體驗各種活動，洛神花DIY，有專人指導製作，成品零失敗。（圖／特色農場網）
+374,page_022_ext_01,images/page_022_ext_01_image_01.jpg,https://pimg.1px.tw/wonderfood/1438581767-2422413982.jpg,P01
+375,page_022_ext_01,images/page_022_ext_01_image_02.png,https://pimg.1px.tw/wonderfood/1429343293-2622627744.png,葉子
+376,page_022_ext_01,images/page_022_ext_01_image_03.jpg,https://pimg.1px.tw/wonderfood/1438577527-3306932532.jpg?v=1438577697,PhotoCap_138.jpg
+377,page_022_ext_01,images/page_022_ext_01_image_04.jpg,https://pimg.1px.tw/wonderfood/1438577526-2199054669.jpg?v=1438577697,PhotoCap_134.jpg
+378,page_022_ext_01,images/page_022_ext_01_image_05.jpg,https://pimg.1px.tw/wonderfood/1438577600-2123784201.jpg?v=1438577697,PhotoCap_150.jpg
+379,page_022_ext_01,images/page_022_ext_01_image_06.jpg,https://pimg.1px.tw/wonderfood/1438577600-784060320.jpg?v=1438577697,PhotoCap_149.jpg
+380,page_022_ext_01,images/page_022_ext_01_image_07.jpg,https://pimg.1px.tw/wonderfood/1438577564-1637695357.jpg?v=1438577697,PhotoCap_145.jpg
+381,page_022_ext_01,images/page_022_ext_01_image_08.jpg,https://pimg.1px.tw/wonderfood/1438577565-2946522139.jpg?v=1438577697,PhotoCap_148.jpg
+382,page_022_ext_01,images/page_022_ext_01_image_09.jpg,https://pimg.1px.tw/wonderfood/1438577603-760086354.jpg?v=1438577697,PhotoCap_155.jpg
+383,page_022_ext_01,images/page_022_ext_01_image_10.jpg,https://pimg.1px.tw/wonderfood/1438577602-182582994.jpg?v=1438577697,PhotoCap_156.jpg
+384,page_022_ext_01,images/page_022_ext_01_image_11.jpg,https://pimg.1px.tw/wonderfood/1438577603-1294625436.jpg?v=1438577697,PhotoCap_162.jpg
+385,page_022_ext_01,images/page_022_ext_01_image_12.jpg,https://pimg.1px.tw/wonderfood/1438577604-1179585588.jpg?v=1438577697,PhotoCap_163.jpg
+386,page_022_ext_01,images/page_022_ext_01_image_13.jpg,https://pimg.1px.tw/wonderfood/1438577603-1807829301.jpg?v=1438577697,PhotoCap_166.jpg
+387,page_022_ext_01,images/page_022_ext_01_image_14.jpg,https://pimg.1px.tw/wonderfood/1438577632-751039396.jpg?v=1438577697,PhotoCap_168.jpg
+388,page_022_ext_01,images/page_022_ext_01_image_15.jpg,https://pimg.1px.tw/wonderfood/1438577635-4197551157.jpg?v=1438577697,PhotoCap_178.jpg
+389,page_022_ext_01,images/page_022_ext_01_image_16.jpg,https://pimg.1px.tw/wonderfood/1438577634-728592704.jpg?v=1438577697,PhotoCap_175.jpg
+390,page_022_ext_01,images/page_022_ext_01_image_17.jpg,https://pimg.1px.tw/wonderfood/1438577669-3084002468.jpg?v=1438577698,PhotoCap_184.jpg
+391,page_022_ext_01,images/page_022_ext_01_image_18.jpg,https://pimg.1px.tw/wonderfood/1438577668-2449683849.jpg?v=1438577698,PhotoCap_181.jpg
+392,page_022_ext_01,images/page_022_ext_01_image_19.jpg,https://pimg.1px.tw/wonderfood/1438577668-998631031.jpg?v=1438577698,PhotoCap_182.jpg
+393,page_022_ext_01,images/page_022_ext_01_image_20.jpg,https://pimg.1px.tw/wonderfood/1438577670-1564273763.jpg?v=1438577698,PhotoCap_186.jpg
+394,page_022_ext_01,images/page_022_ext_01_image_21.jpg,https://pimg.1px.tw/wonderfood/1438577670-3811744238.jpg?v=1438577698,PhotoCap_187.jpg
+395,page_022_ext_01,images/page_022_ext_01_image_22.jpg,https://pimg.1px.tw/wonderfood/1438577670-2041610874.jpg?v=1438577698,PhotoCap_190.jpg
+396,page_022_ext_01,images/page_022_ext_01_image_23.jpg,https://pimg.1px.tw/wonderfood/1438577671-3513426643.jpg?v=1438577698,PhotoCap_192.jpg
+397,page_022_ext_01,images/page_022_ext_01_image_24.jpg,https://pimg.1px.tw/wonderfood/1438577671-2604092137.jpg?v=1438577698,PhotoCap_193.jpg
+398,page_022_ext_01,images/page_022_ext_01_image_25.jpg,https://pimg.1px.tw/wonderfood/1438577671-1893951588.jpg?v=1438577698,PhotoCap_198.jpg
+399,page_022_ext_01,images/page_022_ext_01_image_26.jpg,https://pimg.1px.tw/wonderfood/1438577673-1429917761.jpg?v=1438577698,PhotoCap_210.jpg
+400,page_022_ext_01,images/page_022_ext_01_image_27.jpg,https://pimg.1px.tw/wonderfood/1438577672-1866761829.jpg?v=1438577698,PhotoCap_201.jpg
+401,page_022_ext_01,images/page_022_ext_01_image_28.jpg,https://pimg.1px.tw/wonderfood/1438577672-2629966854.jpg?v=1438577698,PhotoCap_202.jpg
+402,page_022_ext_01,images/page_022_ext_01_image_29.jpg,https://pimg.1px.tw/wonderfood/1438577672-4027136810.jpg?v=1438577698,PhotoCap_203.jpg
+403,page_022_ext_01,images/page_022_ext_01_image_30.jpg,https://pimg.1px.tw/wonderfood/1438577673-2679971044.jpg?v=1438577698,PhotoCap_206.jpg
+404,page_022_ext_01,images/page_022_ext_01_image_31.jpg,https://pimg.1px.tw/wonderfood/1438577673-1444028863.jpg?v=1438577698,PhotoCap_219.jpg
+405,page_022_ext_02,images/page_022_ext_02_image_01.jpg,https://pimg.1px.tw/wonderfood/1572353267-28992825.jpg,PhotoCap_302.jpg
+406,page_022_ext_02,images/page_022_ext_02_image_02.jpg,https://pimg.1px.tw/wonderfood/1423542200-1648998940.jpg,2008112515147353
+407,page_022_ext_02,images/page_022_ext_02_image_03.jpg,https://pimg.1px.tw/wonderfood/1572353266-2338920687.jpg,PhotoCap_299.jpg
+408,page_022_ext_02,images/page_022_ext_02_image_04.png,https://pimg.1px.tw/wonderfood/1572355702-2486309041.png,觀音鄉白沙岬燈塔園區地圖.png
+409,page_022_ext_02,images/page_022_ext_02_image_05.jpg,https://pimg.1px.tw/wonderfood/1438577527-2240284455.jpg,PhotoCap_144.jpg
+410,page_022_ext_02,images/page_022_ext_02_image_06.jpg,https://pimg.1px.tw/wonderfood/1438577526-2199054669.jpg,PhotoCap_134.jpg
+411,page_022_ext_02,images/page_022_ext_02_image_07.jpg,https://pimg.1px.tw/wonderfood/1438577600-2123784201.jpg,PhotoCap_150.jpg
+412,page_022_ext_02,images/page_022_ext_02_image_08.jpg,https://pimg.1px.tw/wonderfood/1438577600-784060320.jpg,PhotoCap_149.jpg
+413,page_022_ext_02,images/page_022_ext_02_image_09.jpg,https://pimg.1px.tw/wonderfood/1438577565-2946522139.jpg,PhotoCap_148.jpg
+414,page_022_ext_02,images/page_022_ext_02_image_10.jpg,https://pimg.1px.tw/wonderfood/1438577603-1807829301.jpg,PhotoCap_166.jpg
+415,page_022_ext_02,images/page_022_ext_02_image_11.jpg,https://pimg.1px.tw/wonderfood/1438577604-1179585588.jpg,PhotoCap_163.jpg
+416,page_022_ext_02,images/page_022_ext_02_image_12.jpg,https://pimg.1px.tw/wonderfood/1438577632-751039396.jpg,PhotoCap_168.jpg
+417,page_022_ext_02,images/page_022_ext_02_image_13.jpg,https://pimg.1px.tw/wonderfood/1572353266-4164713774.jpg,PhotoCap_307.jpg
+418,page_022_ext_02,images/page_022_ext_02_image_14.jpg,https://pimg.1px.tw/wonderfood/1572353266-3240633879.jpg,PhotoCap_309.jpg
+419,page_022_ext_02,images/page_022_ext_02_image_15.jpg,https://pimg.1px.tw/wonderfood/1572353266-3454960675.jpg,PhotoCap_311-1.jpg
+420,page_022_ext_02,images/page_022_ext_02_image_16.jpg,https://pimg.1px.tw/wonderfood/1572353266-4082149719.jpg,PhotoCap_315.jpg
+421,page_022_ext_02,images/page_022_ext_02_image_17.jpg,https://pimg.1px.tw/wonderfood/1572353269-2978742925.jpg,PhotoCap_335.jpg
+422,page_022_ext_02,images/page_022_ext_02_image_18.jpg,https://pimg.1px.tw/wonderfood/1572353269-2514791244.jpg,PhotoCap_349.jpg
+423,page_022_ext_02,images/page_022_ext_02_image_19.jpg,https://pimg.1px.tw/wonderfood/1572353271-3011224009.jpg,PhotoCap_376-1.jpg
+424,page_022_ext_02,images/page_022_ext_02_image_20.jpg,https://pimg.1px.tw/wonderfood/1572353269-2072875972.jpg,PhotoCap_377-1.jpg
+425,page_022_ext_02,images/page_022_ext_02_image_21.jpg,https://pimg.1px.tw/wonderfood/1572353270-3888891296.jpg,PhotoCap_382-1.jpg
+426,page_022_ext_02,images/page_022_ext_02_image_22.jpg,https://pimg.1px.tw/wonderfood/1438577634-728592704.jpg,PhotoCap_175.jpg
+427,page_022_ext_02,images/page_022_ext_02_image_23.jpg,https://pimg.1px.tw/wonderfood/1572354413-1029222779.jpg,PhotoCap_392-1.jpg
+428,page_003_ext_01,images/page_003_ext_01_image_01.jpg,https://duringmyjourney.com/wp-content/uploads/2023/11/lunping.jpg,《桃園觀音》崙坪文化地景園區 內藏有如被遺忘的神祕古城遺跡、巨大龜殼劇場與茂密樹屋隱藏版秘境
+429,page_003_ext_01,images/page_003_ext_01_image_02.jpg,https://duringmyjourney.com/wp-content/uploads/2023/11/DSC_7806.jpg,《桃園觀音》崙坪文化地景園區 內藏有如被遺忘的神祕古城遺跡、巨大龜殼劇場與茂密樹屋隱藏版秘境
+430,page_003_ext_01,images/page_003_ext_01_image_03.jpg,https://duringmyjourney.com/wp-content/uploads/2023/11/DSC_7808.jpg,《桃園觀音》崙坪文化地景園區 內藏有如被遺忘的神祕古城遺跡、巨大龜殼劇場與茂密樹屋隱藏版秘境
+431,page_003_ext_01,images/page_003_ext_01_image_04.jpg,https://duringmyjourney.com/wp-content/uploads/2023/11/DSC_7803.jpg,《桃園觀音》崙坪文化地景園區 內藏有如被遺忘的神祕古城遺跡、巨大龜殼劇場與茂密樹屋隱藏版秘境
+432,page_003_ext_01,images/page_003_ext_01_image_05.jpg,https://duringmyjourney.com/wp-content/uploads/2023/11/DSC_7915.jpg,《桃園觀音》崙坪文化地景園區 內藏有如被遺忘的神祕古城遺跡、巨大龜殼劇場與茂密樹屋隱藏版秘境
+433,page_003_ext_01,images/page_003_ext_01_image_06.jpg,https://duringmyjourney.com/wp-content/uploads/2023/11/DSC_7794.jpg,《桃園觀音》崙坪文化地景園區 內藏有如被遺忘的神祕古城遺跡、巨大龜殼劇場與茂密樹屋隱藏版秘境
+434,page_003_ext_01,images/page_003_ext_01_image_07.jpg,https://duringmyjourney.com/wp-content/uploads/2023/11/DSC_7928.jpg,龜殼劇場是仿生龜殼木結構設施，主要提供表演活動、小農市集的場地，雖然名為「龜殼」劇場，佇立於在草地上的模樣卻更像甲殼(笑)，內部的木造結構層疊交錯成幾何形狀，更像天使展翅的羽翼，好有奇幻的情境！當天忍不住在這裡拍了好多照片。
+435,page_003_ext_01,images/page_003_ext_01_image_08.jpg,https://duringmyjourney.com/wp-content/uploads/2023/11/DSC_7858.jpg,《桃園觀音》崙坪文化地景園區 內藏有如被遺忘的神祕古城遺跡、巨大龜殼劇場與茂密樹屋隱藏版秘境
+436,page_003_ext_01,images/page_003_ext_01_image_09.jpg,https://duringmyjourney.com/wp-content/uploads/2023/11/DSC_7835.jpg,《桃園觀音》崙坪文化地景園區 內藏有如被遺忘的神祕古城遺跡、巨大龜殼劇場與茂密樹屋隱藏版秘境
+437,page_003_ext_01,images/page_003_ext_01_image_10.jpg,https://duringmyjourney.com/wp-content/uploads/2023/11/DSC_7818.jpg,《桃園觀音》崙坪文化地景園區 內藏有如被遺忘的神祕古城遺跡、巨大龜殼劇場與茂密樹屋隱藏版秘境
+438,page_003_ext_01,images/page_003_ext_01_image_11.jpg,https://duringmyjourney.com/wp-content/uploads/2023/11/01-3.jpg,《桃園觀音》崙坪文化地景園區 內藏有如被遺忘的神祕古城遺跡、巨大龜殼劇場與茂密樹屋隱藏版秘境
+439,page_003_ext_01,images/page_003_ext_01_image_12.jpg,https://duringmyjourney.com/wp-content/uploads/2023/11/DSC_7850.jpg,《桃園觀音》崙坪文化地景園區 內藏有如被遺忘的神祕古城遺跡、巨大龜殼劇場與茂密樹屋隱藏版秘境
+440,page_003_ext_01,images/page_003_ext_01_image_13.jpg,https://duringmyjourney.com/wp-content/uploads/2023/11/DSC_7855.jpg,《桃園觀音》崙坪文化地景園區 內藏有如被遺忘的神祕古城遺跡、巨大龜殼劇場與茂密樹屋隱藏版秘境
+441,page_003_ext_01,images/page_003_ext_01_image_14.jpg,https://duringmyjourney.com/wp-content/uploads/2023/11/02-3.jpg,《桃園觀音》崙坪文化地景園區 內藏有如被遺忘的神祕古城遺跡、巨大龜殼劇場與茂密樹屋隱藏版秘境
+442,page_003_ext_01,images/page_003_ext_01_image_15.jpg,https://duringmyjourney.com/wp-content/uploads/2023/11/DSC_7880.jpg,《桃園觀音》崙坪文化地景園區 內藏有如被遺忘的神祕古城遺跡、巨大龜殼劇場與茂密樹屋隱藏版秘境
+443,page_003_ext_01,images/page_003_ext_01_image_16.jpg,https://duringmyjourney.com/wp-content/uploads/2023/11/DSC_7891.jpg,《桃園觀音》崙坪文化地景園區 內藏有如被遺忘的神祕古城遺跡、巨大龜殼劇場與茂密樹屋隱藏版秘境
+444,page_003_ext_01,images/page_003_ext_01_image_17.jpg,https://duringmyjourney.com/wp-content/uploads/2023/11/DSC_7877.jpg,《桃園觀音》崙坪文化地景園區 內藏有如被遺忘的神祕古城遺跡、巨大龜殼劇場與茂密樹屋隱藏版秘境
+445,page_003_ext_01,images/page_003_ext_01_image_18.jpg,https://duringmyjourney.com/wp-content/uploads/2023/11/03-3.jpg,《桃園觀音》崙坪文化地景園區 內藏有如被遺忘的神祕古城遺跡、巨大龜殼劇場與茂密樹屋隱藏版秘境
+446,page_003_ext_01,images/page_003_ext_01_image_19.jpg,https://duringmyjourney.com/wp-content/uploads/2023/11/DSC_7900.jpg,《桃園觀音》崙坪文化地景園區 內藏有如被遺忘的神祕古城遺跡、巨大龜殼劇場與茂密樹屋隱藏版秘境
+447,page_003_ext_01,images/page_003_ext_01_image_20.jpg,https://duringmyjourney.com/wp-content/uploads/2023/11/DSC_7903.jpg,《桃園觀音》崙坪文化地景園區 內藏有如被遺忘的神祕古城遺跡、巨大龜殼劇場與茂密樹屋隱藏版秘境
+448,page_003_ext_01,images/page_003_ext_01_image_21.jpg,https://duringmyjourney.com/wp-content/uploads/2023/11/DSC_7901.jpg,《桃園觀音》崙坪文化地景園區 內藏有如被遺忘的神祕古城遺跡、巨大龜殼劇場與茂密樹屋隱藏版秘境
+449,page_003_ext_01,images/page_003_ext_01_image_22.jpg,https://duringmyjourney.com/wp-content/uploads/2023/11/DSC_7930.jpg,《桃園觀音》崙坪文化地景園區 內藏有如被遺忘的神祕古城遺跡、巨大龜殼劇場與茂密樹屋隱藏版秘境
+450,page_003_ext_01,images/page_003_ext_01_image_23.jpg,https://duringmyjourney.com/wp-content/uploads/2023/11/DSC_7934.jpg,《桃園觀音》崙坪文化地景園區 內藏有如被遺忘的神祕古城遺跡、巨大龜殼劇場與茂密樹屋隱藏版秘境
+451,page_003_ext_01,images/page_003_ext_01_image_24.jpg,https://duringmyjourney.com/wp-content/uploads/2023/11/DSC_7942.jpg,《桃園觀音》崙坪文化地景園區 內藏有如被遺忘的神祕古城遺跡、巨大龜殼劇場與茂密樹屋隱藏版秘境
+452,page_003_ext_01,images/page_003_ext_01_image_25.jpg,https://duringmyjourney.com/wp-content/uploads/2023/11/DSC_7945.jpg,《桃園觀音》崙坪文化地景園區 內藏有如被遺忘的神祕古城遺跡、巨大龜殼劇場與茂密樹屋隱藏版秘境
+453,page_003_ext_01,images/page_003_ext_01_image_26.jpg,https://duringmyjourney.com/wp-content/uploads/2023/11/DSC_7949.jpg,《桃園觀音》崙坪文化地景園區 內藏有如被遺忘的神祕古城遺跡、巨大龜殼劇場與茂密樹屋隱藏版秘境
+454,page_003_ext_01,images/page_003_ext_01_image_27.jpg,https://duringmyjourney.com/wp-content/uploads/pixnet/1530842070-4237429073.jpg,followfb
+455,page_003_ext_01,images/page_003_ext_01_image_28.jpg,https://duringmyjourney.com/wp-content/uploads/pixnet/1530842078-972166105.jpg,followig
+456,page_003_ext_01,images/page_003_ext_01_image_29.jpg,https://lh3.googleusercontent.com/pw/AM-JKLUk7lg16FUQeIaES7fGF6UPlDuVvVGTzNVBwnTkJvvu6FfECwuV6-lbV7WDwJI1twwxkS0CFQ_GJX5n5ngcymf9r8LK6_BbNailkaJDaeuX6U1tWuJdIaerDAOEzJ6YnQ-4M06XcaV9zJky9aGwEGmq=w800-h250-no?authuser=0,《桃園觀音》崙坪文化地景園區 內藏有如被遺忘的神祕古城遺跡、巨大龜殼劇場與茂密樹屋隱藏版秘境
+457,page_022_ext_03,images/page_022_ext_03_image_01.jpg,https://pimg.1px.tw/wonderfood/1438678023-3795455475.jpg,P01
+458,page_022_ext_03,images/page_022_ext_03_image_02.jpg,https://pimg.1px.tw/wonderfood/1432102521-2645654675.jpg,PhotoCap_001.jpg
+459,page_022_ext_03,images/page_022_ext_03_image_03.jpg,https://pimg.1px.tw/wonderfood/1432102524-1204100235.jpg,PhotoCap_012.jpg
+460,page_022_ext_03,images/page_022_ext_03_image_04.jpg,https://pimg.1px.tw/wonderfood/1432102517-598046537.jpg,PhotoCap_027.jpg
+461,page_022_ext_03,images/page_022_ext_03_image_05.jpg,https://pimg.1px.tw/wonderfood/1432113761-3819952411.jpg,PhotoCap_042.jpg
+462,page_022_ext_03,images/page_022_ext_03_image_06.jpg,https://pimg.1px.tw/wonderfood/1432113754-2385763004.jpg,PhotoCap_063.jpg
+463,page_022_ext_03,images/page_022_ext_03_image_07.jpg,https://pimg.1px.tw/wonderfood/1432113760-3965170820.jpg,PhotoCap_090.jpg
+464,page_022_ext_03,images/page_022_ext_03_image_08.jpg,https://pimg.1px.tw/wonderfood/1438527980-2544833028.jpg,PhotoCap_110.jpg
+465,page_022_ext_03,images/page_022_ext_03_image_09.jpg,https://pimg.1px.tw/wonderfood/1438527976-129329138.jpg,PhotoCap_125.jpg
+466,page_022_ext_03,images/page_022_ext_03_image_10.jpg,https://pimg.1px.tw/wonderfood/1438527977-4232248246.jpg,PhotoCap_128.jpg
+467,page_022_ext_03,images/page_022_ext_03_image_11.jpg,https://pimg.1px.tw/wonderfood/1438577527-3306932532.jpg,PhotoCap_138.jpg
+468,page_022_ext_03,images/page_022_ext_03_image_12.jpg,https://pimg.1px.tw/wonderfood/1438577603-760086354.jpg,PhotoCap_155.jpg
+469,page_022_ext_03,images/page_022_ext_03_image_13.jpg,https://pimg.1px.tw/wonderfood/1438577634-728592704.jpg,PhotoCap_175.jpg
+470,page_022_ext_03,images/page_022_ext_03_image_14.jpg,https://pimg.1px.tw/wonderfood/1438577672-4027136810.jpg,PhotoCap_203.jpg
+471,page_022_ext_03,images/page_022_ext_03_image_15.jpg,https://pimg.1px.tw/wonderfood/1438577670-2041610874.jpg,PhotoCap_190.jpg
+472,page_022_ext_03,images/page_022_ext_03_image_16.jpg,https://pimg.1px.tw/wonderfood/1431875456-3534492629.jpg,PhotoCap_224.jpg
+473,page_036,images/page_036_image_01.jpg,https://supertaste-images.tvbs.com.tw/api/v1/legacy/img/program/upload/2019/08/15/20190815173827-6e8f3262.jpg?w=1200&q=75,快來這裡當網美！睡在蓮葉上扮拇指姑娘，彩色鉛筆迷宮、蓮花盪鞦韆超美拍
+474,page_036,images/page_036_image_02.jpg,https://supertaste-images.tvbs.com.tw/api/v1/legacy/img/program/upload/2019/04/17/20190417190204-b356a4b9.jpg?w=1440&q=75,快來這裡當網美！睡在蓮葉上扮拇指姑娘，彩色鉛筆迷宮、蓮花盪鞦韆超美拍
+475,page_036,images/page_036_image_03.jpg,https://supertaste-images.tvbs.com.tw/api/v1/legacy/img/program/upload/2019/08/15/20190815164512-95f72933.jpg?w=1440&q=75,▲超可愛的彩色鉛筆迷宮，讓人拍照拍上癮。（圖片提供：桃桃'S旅人手札）
+476,page_036,images/page_036_image_04.jpg,https://supertaste-images.tvbs.com.tw/api/v1/legacy/img/program/upload/2019/08/15/20190815165835-a890f9ee.jpg?w=1440&q=75,▲躺在大王蓮上，整個人就像是「拇指姑娘」一樣。（圖片提供：Darren蘋果樹）
+477,page_036,images/page_036_image_05.jpg,https://supertaste-images.tvbs.com.tw/api/v1/legacy/img/program/upload/2019/08/15/20190815170350-06a08f22.jpg?w=1440&q=75,▲蓮花盪鞦韆是今年蓮花季最熱打卡點。（圖片提供：觀音區蓮花園休閒農業區-2019桃園蓮花季）
+478,page_036,images/page_036_image_06.jpg,https://supertaste-images.tvbs.com.tw/api/v1/legacy/img/program/upload/2019/08/15/20190815164506-56fbd444.jpg?w=1440&q=75,快來這裡當網美！睡在蓮葉上扮拇指姑娘，彩色鉛筆迷宮、蓮花盪鞦韆超美拍
+479,page_036,images/page_036_image_07.jpg,https://supertaste-images.tvbs.com.tw/api/v1/legacy/img/program/upload/2019/08/15/20190815164513-38ff51b7.jpg?w=1440&q=75,▲以四合院為背景，別有一番古色古香的氛圍。（圖片提供：桃桃'S旅人手札）
+480,page_036,images/page_036_image_08.jpg,https://supertaste-images.tvbs.com.tw/api/v1/legacy/img/program/upload/2019/08/15/20190815164508-9802b321.jpg?w=1440&q=75,快來這裡當網美！睡在蓮葉上扮拇指姑娘，彩色鉛筆迷宮、蓮花盪鞦韆超美拍
+481,page_036,images/page_036_image_09.jpg,https://supertaste-images.tvbs.com.tw/api/v1/legacy/img/program/upload/2019/08/15/20190815171536-8a659981.jpg?w=1440&q=75,快來這裡當網美！睡在蓮葉上扮拇指姑娘，彩色鉛筆迷宮、蓮花盪鞦韆超美拍
+482,page_036,images/page_036_image_10.jpg,https://supertaste-images.tvbs.com.tw/api/v1/legacy/img/program/upload/2019/08/15/20190815171538-90ff5778.jpg?w=1440&q=75,▲青林農場也可以拍得十分夢幻、可愛。（圖片提供：觀音區蓮花園休閒農業區-2019桃園蓮花季）
+483,page_037,images/page_037_image_01.jpg,https://supertaste-images.tvbs.com.tw/api/v1/legacy/img/program/_data/i/upload/2025/08/14/20250814160524-fbcc6916-me.jpg?w=1200&q=75,清境農場、埔心牧場都輸了！全台最夯農場狂吸86萬人，免費入園、拍美照
+484,page_037,images/page_037_image_02.jpg,https://supertaste-images.tvbs.com.tw/api/v1/legacy/img/program/_data/i/upload/2025/08/14/20250814160513-6b2fb55b-me.jpg?w=1440&q=75,▲觀音蓮花園休閒農業區內有許多農場、蓮園。（圖片來源：shutterstock達志影像）
+485,page_039,images/page_039_image_01.jpg,https://v3-statics.mirrormedia.mg/images/20220809101059-3c3b1ee3c3bf244f40a71e237bde88c4-w2400.jpg,騎乘YouBike遨遊在洋溢自然氣息的觀音區街道。
+486,page_039,images/page_039_image_02.jpg,https://v3-statics.mirrormedia.mg/images/20220809101121-f62821573b8e3ce01832244eb004a1b8-w2400.jpg,厚吐司裡夾入滿溢的手作餡料，顛覆一成不變的早餐選擇。
+487,page_039,images/page_039_image_03.jpg,https://v3-statics.mirrormedia.mg/images/20220809101115-da003d989360e5a9914a87289fe25270-w2400.jpg,新鮮現作的美味厚吐司，只限外帶品嚐。
+488,page_039,images/page_039_image_04.jpg,https://v3-statics.mirrormedia.mg/images/20220809101132-78d8876c384b597bc396feccafbb2c46-w2400.jpg,水之丘主題公園引起話題的滑梯，配色呼應藍天白雲，舒心自適之情油然而生。
+489,page_039,images/page_039_image_05.jpg,https://v3-statics.mirrormedia.mg/images/20220809101133-f78e7a542db5cc512f78b2d6c8e19f3b-w2400.jpg,漫步於湖濱步道，沿途可展望開闊景致及湖岸風光。
+490,page_039,images/page_039_image_06.jpg,https://v3-statics.mirrormedia.mg/images/20220809101149-d5545bd376c77562f1b18fff55a3b6ab-w2400.jpg,拿出蜂箱巢片，全哥切開以蜂蠟密封的蜂巢，展示儲存其中的琥珀色蜂蜜。
+491,page_039,images/page_039_image_07.jpg,https://v3-statics.mirrormedia.mg/images/20220809101205-df9a07de53555461ffde05392c226aeb-w2400.jpg,全哥展示蜂箱中的蜜蜂生活，看女王蜂、工蜂各司其職，以及剛破蛹而出的蜂寶寶。
+492,page_039,images/page_039_image_08.jpg,https://v3-statics.mirrormedia.mg/images/20220809101201-61568df42dee1ce9e5d95ec6df72f53a-w2400.jpg,從地景展示館可向周邊順遊，看百年的白沙岬燈塔，走大園潮音海或觀音白沙屯觀景步道。
+493,page_039,images/page_039_image_09.jpg,https://v3-statics.mirrormedia.mg/images/20220809101211-512099d90b3b8268a8dba860b41cdca1-w2400.jpg,草漯沙丘地景展示館的模型，帶領初次到訪的人一覽沙丘的地理位置及地形概況，以及周邊景點。
+494,page_039,images/page_039_image_10.jpg,https://v3-statics.mirrormedia.mg/images/20220809101217-4920b21d3aa94aa7eab471e92cf38e78-w2400.jpg,六六驛站美式餐廳的美國牛肉餐點原汁原味，讓人感受在66號公路上旅行的豪放暢快。
+495,page_039,images/page_039_image_11.jpg,https://v3-statics.mirrormedia.mg/images/20220809101218-e7bc96885acd170fb45e1f3bf41c61fc-w2400.jpg,美式料理風格不必多加修飾，大口吃肉的爽快感，才是精華所在。
+496,page_040,images/page_040_image_01.jpg,https://ytimg.yam.com/images/article/202308/2810412280.jpg,"白沙岬燈塔,草漯沙丘,崙坪文化地景園區,白千層綠色隧道,觀音海濱風車,客家工藝聚落,潮音海觀景步道,桃園,觀音區,秘境,輕旅行秘境指南,燈塔,沙漠,綠色隧道,觀音秘境,自行車道,龍貓隧道,桃園觀"
+497,page_040,images/page_040_image_02.jpg,https://ytimg.yam.com/images/article/202204/2511220772.jpg,"白沙岬燈塔,草漯沙丘,崙坪文化地景園區,白千層綠色隧道,觀音海濱風車,客家工藝聚落,潮音海觀景步道,桃園,觀音區,秘境,輕旅行秘境指南,燈塔,沙漠,綠色隧道,觀音秘境,自行車道,龍貓隧道,桃園觀"
+498,page_040,images/page_040_image_03.jpg,https://ytimg.yam.com/images/article/202204/2709081138.jpg,"白沙岬燈塔,草漯沙丘,崙坪文化地景園區,白千層綠色隧道,觀音海濱風車,客家工藝聚落,潮音海觀景步道,桃園,觀音區,秘境,輕旅行秘境指南,燈塔,沙漠,綠色隧道,觀音秘境,自行車道,龍貓隧道,桃園觀"
+499,page_040,images/page_040_image_04.jpg,https://ytimg.yam.com/images/article/202204/2709114782.jpg,"白沙岬燈塔,草漯沙丘,崙坪文化地景園區,白千層綠色隧道,觀音海濱風車,客家工藝聚落,潮音海觀景步道,桃園,觀音區,秘境,輕旅行秘境指南,燈塔,沙漠,綠色隧道,觀音秘境,自行車道,龍貓隧道,桃園觀"
+500,page_040,images/page_040_image_05.jpg,https://ytimg.yam.com/images/article/202204/2511560126.jpg,"白沙岬燈塔,草漯沙丘,崙坪文化地景園區,白千層綠色隧道,觀音海濱風車,客家工藝聚落,潮音海觀景步道,桃園,觀音區,秘境,輕旅行秘境指南,燈塔,沙漠,綠色隧道,觀音秘境,自行車道,龍貓隧道,桃園觀"
+501,page_041,images/page_041_image_01.jpg,https://cdn-smiletaiwan.cw.com.tw/ckeditor/202002/ckeditor-5e57638b8a345.jpg,
+502,page_041,images/page_041_image_02.jpg,https://cdn-smiletaiwan.cw.com.tw/ckeditor/202002/ckeditor-5e5763a7daf60.jpg,
+503,page_041,images/page_041_image_03.jpg,https://cdn-smiletaiwan.cw.com.tw/ckeditor/202002/ckeditor-5e5764e50ae35.jpg,
+504,page_041,images/page_041_image_04.jpg,https://cdn-smiletaiwan.cw.com.tw/ckeditor/202002/ckeditor-5e5763c5ba943.jpg,
+505,page_041,images/page_041_image_05.jpg,https://cdn-smiletaiwan.cw.com.tw/ckeditor/202002/ckeditor-5e5763d7d8e3b.jpg,
+506,page_041,images/page_041_image_06.jpg,https://cdn-smiletaiwan.cw.com.tw/ckeditor/202002/ckeditor-5e5763e2898ca.jpg,
+507,page_041,images/page_041_image_07.jpg,https://cdn-smiletaiwan.cw.com.tw/ckeditor/202002/ckeditor-5e5763e9e2349.jpg,
+508,page_041,images/page_041_image_08.jpg,https://cdn-smiletaiwan.cw.com.tw/ckeditor/202002/ckeditor-5e57641346a65.jpg,
+509,page_013,images/page_013_image_17.jpg,https://ezgo.ardswc.gov.tw/_api/content/images/agrispots/741/1920x1080_6ed7f4240684457285f67a9f08e50620.jpg,
+510,page_013,images/page_013_image_18.png,https://ezgo.ardswc.gov.tw/images/global/google.png,
+511,page_013,images/page_013_image_19.jpg,https://ezgo.ardswc.gov.tw/_api/content/images/agrispots/741/1024x768_6ed7f4240684457285f67a9f08e50620.jpg,
+512,page_013,images/page_013_image_20.jpg,https://ezgo.ardswc.gov.tw/_api/content/images/agrispots/34136/1024x768_agrispots-image-zd7to8dxv065hqj7n5crpq.jpg,
+513,page_013,images/page_013_image_21.jpg,https://ezgo.ardswc.gov.tw/_api/content/images/agrispots/34137/1024x768_agrispots-image-mnwgcmap0ecsx_iexsannq.jpg,
+514,page_013,images/page_013_image_22.jpg,https://ezgo.ardswc.gov.tw/_api/content/images/agrispots/34138/1024x768_agrispots-image-vmmnqzlsm0wgg-flre6f7g.jpg,
+515,page_013,images/page_013_image_23.jpg,https://ezgo.ardswc.gov.tw/_api/content/images/agrispots/34139/1024x768_agrispots-image-zb_f7pko9esntb569ccfvq.jpg,
+516,page_013,images/page_013_image_24.jpg,https://ezgo.ardswc.gov.tw/_api/content/images/agrispots/34140/1024x768_agrispots-image-u29pnqp230ui-raa64lc6q.jpg,
+517,page_013,images/page_013_image_25.jpg,https://ezgo.ardswc.gov.tw/_api/content/images/agrispots/30558/1024x768_agrispots-image-kbkp56_b9u60gdfwmffgxw.jpg,
+518,page_013,images/page_013_image_26.jpg,https://ezgo.ardswc.gov.tw/_api/content/images/agrispots/30560/1024x768_agrispots-image-uk1lfi3v00ossikr4dkyzw.jpg,
+519,page_013,images/page_013_image_27.jpg,https://ezgo.ardswc.gov.tw/_api/content/images/agrispots/30563/1024x768_agrispots-image-rdquraweceu_azppqsatbq.jpg,
+520,page_013,images/page_013_image_28.jpg,https://ezgo.ardswc.gov.tw/_api/content/images/agrispots/30565/1024x768_agrispots-image-s8kskpmdokatygro8y-n2q.jpg,
+521,page_013_ext_03,images/page_013_ext_03_image_33.jpg,https://www.bip.gov.tw/iphw/kuangin/images/rwd/cover/02.jpg,首頁形象圖
+522,page_013_ext_03,images/page_013_ext_03_image_34.png,https://www.bip.gov.tw/iphw/_commons/images/adv/adv_2507-04.png,產業競爭力發展中心 logo
+523,page_013_ext_03,images/page_013_ext_03_image_35.png,https://www.bip.gov.tw/iphw/_commons/images/adv/adv_2507-05.png,產業發展署 logo
+524,page_013_ext_03,images/page_013_ext_03_image_36.jpg,https://www.bip.gov.tw/iphw/_commons/images/adv/ad_250630_taisugar.jpg,台灣糖業宿舍招租 logo
+525,page_013_ext_03,images/page_013_ext_03_image_37.png,https://www.bip.gov.tw/iphw/_commons/images/adv/adv_2507-02.png,中華民國工業區廠商聯合總會 logo
+526,page_013_ext_03,images/page_013_ext_03_image_38.png,https://www.bip.gov.tw/iphw/_commons/images/adv/adv_2507-01.png,中華民國全國商業總會 logo
+527,page_013_ext_03,images/page_013_ext_03_image_39.png,https://www.bip.gov.tw/iphw/_commons/images/adv/adv_2507-03.png,中華民國全國工業總會 logo
+528,page_013_ext_03,images/page_013_ext_03_image_40.png,https://www.bip.gov.tw/iphw/_commons/images/adv/adv_2507-06.png,經濟部 logo
+529,page_013_ext_03,images/page_013_ext_03_image_41.jpg,https://www.bip.gov.tw/iphw/_commons/images/adv/2109_smartpark.jpg,產業園區廠商情資平台 logo
+530,page_013_ext_03,images/page_013_ext_03_image_42.jpg,https://www.bip.gov.tw/iphw/_commons/images/adv/ATTCH3.jpg,矯正機關自營商品展售商城
+531,page_013_ext_03,images/page_013_ext_03_image_43.jpg,https://www.bip.gov.tw/iphw/_commons/images/adv/260916.jpg,全民數位素養自我評量 logo
+532,page_013_ext_03,images/page_013_ext_02_image_04.png,https://www.bip.gov.tw/iphw/_commons/images/AA2.0.png,AA無障礙標章圖
+533,page_013_ext_07,images/page_013_ext_02_image_04.png,https://www.bip.gov.tw/iphw/_commons/images/AA2.0.png,AA無障礙標章圖
+534,page_013_ext_09,images/page_013_ext_02_image_04.png,https://www.bip.gov.tw/iphw/_commons/images/AA2.0.png,AA無障礙標章圖
+535,page_013_ext_10,images/page_013_ext_02_image_04.png,https://www.bip.gov.tw/iphw/_commons/images/AA2.0.png,AA無障礙標章圖
+536,page_013_ext_11,images/page_013_ext_02_image_04.png,https://www.bip.gov.tw/iphw/_commons/images/AA2.0.png,AA無障礙標章圖
+537,page_013_ext_12,images/page_013_ext_02_image_04.png,https://www.bip.gov.tw/iphw/_commons/images/AA2.0.png,AA無障礙標章圖
+538,page_013_ext_13,images/page_013_ext_02_image_04.png,https://www.bip.gov.tw/iphw/_commons/images/AA2.0.png,AA無障礙標章圖
+539,page_013_ext_15,images/page_013_ext_02_image_04.png,https://www.bip.gov.tw/iphw/_commons/images/AA2.0.png,AA無障礙標章圖
+540,page_013_ext_16,images/page_013_ext_16_image_45.jpg,https://www.bip.gov.tw/iphw/kuangin/images/sewage/01.jpg,入口處
+541,page_013_ext_16,images/page_013_ext_16_image_46.jpg,https://www.bip.gov.tw/iphw/kuangin/images/sewage/02.jpg,污水處理全貌
+542,page_013_ext_16,images/page_013_ext_16_image_47.jpg,https://www.bip.gov.tw/iphw/kuangin/images/sewage/03.jpg,儲存池
+543,page_013_ext_16,images/page_013_ext_16_image_48.jpg,https://www.bip.gov.tw/iphw/kuangin/images/sewage/flowchart.jpg,污水處理流程圖
+544,page_013_ext_16,images/page_013_ext_02_image_04.png,https://www.bip.gov.tw/iphw/_commons/images/AA2.0.png,AA無障礙標章圖
+545,page_013_ext_17,images/page_013_ext_17_image_49.jpg,https://www.bip.gov.tw/iphw/kuangin/images/content/incinerator_02觀音.jpg,焚化廠址及區位圖
+546,page_013_ext_17,images/page_013_ext_02_image_04.png,https://www.bip.gov.tw/iphw/_commons/images/AA2.0.png,AA無障礙標章圖
+547,page_013_ext_28,images/page_013_ext_28_image_54.jpg,https://ws.tycg.gov.tw/001/Upload/166/relpic/15791/5413/dbf288a3-f477-496e-b4b1-acb3706f7dcd.jpg,/001/Upload/166/relpic/15791/5413/dbf288a3-f477-496e-b4b1-acb3706f7dcd.jpg
+548,page_013_ext_28,images/page_013_ext_28_image_55.jpg,https://ws.tycg.gov.tw/001/Upload/166/relpic/15791/5413/81559ad0-aff2-4aa1-b19c-ab3725ac14df.jpg,/001/Upload/166/relpic/15791/5413/81559ad0-aff2-4aa1-b19c-ab3725ac14df.jpg
+549,page_013_ext_28,images/page_013_ext_28_image_56.jpg,https://ws.tycg.gov.tw/001/Upload/166/relpic/15791/5413/0bcff6f9-8fa6-47be-b334-d2706d9a50f0.jpg,/001/Upload/166/relpic/15791/5413/0bcff6f9-8fa6-47be-b334-d2706d9a50f0.jpg
+550,page_013_ext_28,images/page_013_ext_28_image_57.jpg,https://ws.tycg.gov.tw/001/Upload/166/relpic/15791/5413/dbf288a3-f477-496e-b4b1-acb3706f7dcd@710x470.jpg,結婚專區全景1
+551,page_013_ext_28,images/page_013_ext_28_image_58.jpg,https://ws.tycg.gov.tw/001/Upload/166/relpic/15791/5413/0bcff6f9-8fa6-47be-b334-d2706d9a50f0@710x470.jpg,結婚專區全景3
+552,page_013_ext_28,images/page_013_ext_28_image_59.jpg,https://ws.tycg.gov.tw/001/Upload/166/relpic/15791/5413/81559ad0-aff2-4aa1-b19c-ab3725ac14df@710x470.jpg,結婚專區全景2
+553,page_013_ext_28,images/page_013_ext_28_image_60.jpg,https://ws.tycg.gov.tw/001/Upload/166/relpic/15791/5412/dfc3e0e1-67bd-4dcb-9c7c-cad008a4952c.jpg,藝文廊區
+554,page_013_ext_28,images/page_013_ext_28_image_61.jpg,https://ws.tycg.gov.tw/001/Upload/166/relpic/15791/5412/dfc3e0e1-67bd-4dcb-9c7c-cad008a4952c@710x470.jpg,藝文廊區
+555,page_013_ext_28,images/page_013_ext_28_image_62.jpg,https://ws.tycg.gov.tw/001/Upload/166/relpic/15791/5412/479af7f2-c283-4f38-9ada-cd8a4401fd35@710x470.jpg,藝文廊區-2
+556,page_013_ext_28,images/page_013_ext_28_image_63.jpg,https://ws.tycg.gov.tw/001/Upload/166/relpic/15791/5412/4ca421d0-9606-4f5a-a9c9-c69dd97140ff@710x470.jpg,藝文廊區-3
+557,page_013_ext_28,images/page_013_ext_02_image_05.png,https://www.guanyin-hro.tycg.gov.tw/images/egov.png,我的E政府
+558,page_013_ext_28,images/page_013_ext_02_image_06.png,https://www.guanyin-hro.tycg.gov.tw/images/aplusAA.png,通過AA等級無障礙網頁檢測
+559,page_013_ext_30,images/page_013_ext_02_image_05.png,https://www.guanyin-hro.tycg.gov.tw/images/egov.png,我的E政府
+560,page_013_ext_30,images/page_013_ext_02_image_06.png,https://www.guanyin-hro.tycg.gov.tw/images/aplusAA.png,通過AA等級無障礙網頁檢測
+561,page_013_ext_30,images/page_013_ext_02_image_07.jpg,https://ws.tycg.gov.tw/001/Upload/166/relpic/-1/166/6c671dfb-9e34-494f-b6e4-7fa08d385864.jpg,觀音戶政粉絲頁
+562,page_013_ext_30,images/page_013_ext_02_image_08.jpg,https://ws.tycg.gov.tw/001/Upload/166/relpic/-1/166/82c7cac5-8d1b-4cf5-862b-f58e96832b38.jpg,觀音戶政怎麼去
+563,page_013_ext_31,images/page_013_ext_31_image_66.png,https://ws.tycg.gov.tw/001/Upload/166/relpic/15791/5417/92256a2f-2220-4b96-9074-761642dcb73e.png,/001/Upload/166/relpic/15791/5417/92256a2f-2220-4b96-9074-761642dcb73e.png
+564,page_013_ext_31,images/page_013_ext_31_image_67.png,https://ws.tycg.gov.tw/001/Upload/166/relpic/15791/5417/92256a2f-2220-4b96-9074-761642dcb73e@710x470.png,觀音戶政logo
+565,page_013_ext_31,images/page_013_ext_02_image_05.png,https://www.guanyin-hro.tycg.gov.tw/images/egov.png,我的E政府
+566,page_013_ext_31,images/page_013_ext_02_image_06.png,https://www.guanyin-hro.tycg.gov.tw/images/aplusAA.png,通過AA等級無障礙網頁檢測
+567,page_013_ext_31,images/page_013_ext_02_image_07.jpg,https://ws.tycg.gov.tw/001/Upload/166/relpic/-1/166/6c671dfb-9e34-494f-b6e4-7fa08d385864.jpg,觀音戶政粉絲頁
+568,page_013_ext_31,images/page_013_ext_02_image_08.jpg,https://ws.tycg.gov.tw/001/Upload/166/relpic/-1/166/82c7cac5-8d1b-4cf5-862b-f58e96832b38.jpg,觀音戶政怎麼去
+569,page_013_ext_32,images/page_013_ext_32_image_68.gif,https://ws.tycg.gov.tw/001/Upload/166/relpic/15791/5419/800696db-3fa9-4944-927b-f6016b869f5e.gif,地理位置
+570,page_013_ext_32,images/page_013_ext_02_image_05.png,https://www.guanyin-hro.tycg.gov.tw/images/egov.png,我的E政府
+571,page_013_ext_32,images/page_013_ext_02_image_06.png,https://www.guanyin-hro.tycg.gov.tw/images/aplusAA.png,通過AA等級無障礙網頁檢測
+572,page_013_ext_32,images/page_013_ext_02_image_07.jpg,https://ws.tycg.gov.tw/001/Upload/166/relpic/-1/166/6c671dfb-9e34-494f-b6e4-7fa08d385864.jpg,觀音戶政粉絲頁
+573,page_013_ext_32,images/page_013_ext_02_image_08.jpg,https://ws.tycg.gov.tw/001/Upload/166/relpic/-1/166/82c7cac5-8d1b-4cf5-862b-f58e96832b38.jpg,觀音戶政怎麼去
+574,page_013_ext_33,images/page_013_ext_33_image_69.jpg,https://ws.tycg.gov.tw/001/Upload/166/relpic/15791/5429/e1e54477-c26e-49cf-a00e-f33a462ad293.jpg,/001/Upload/166/relpic/15791/5429/e1e54477-c26e-49cf-a00e-f33a462ad293.jpg
+575,page_013_ext_33,images/page_013_ext_02_image_05.png,https://www.guanyin-hro.tycg.gov.tw/images/egov.png,我的E政府
+576,page_013_ext_33,images/page_013_ext_02_image_06.png,https://www.guanyin-hro.tycg.gov.tw/images/aplusAA.png,通過AA等級無障礙網頁檢測
+577,page_013_ext_33,images/page_013_ext_02_image_07.jpg,https://ws.tycg.gov.tw/001/Upload/166/relpic/-1/166/6c671dfb-9e34-494f-b6e4-7fa08d385864.jpg,觀音戶政粉絲頁
+578,page_013_ext_33,images/page_013_ext_02_image_08.jpg,https://ws.tycg.gov.tw/001/Upload/166/relpic/-1/166/82c7cac5-8d1b-4cf5-862b-f58e96832b38.jpg,觀音戶政怎麼去
+579,page_013_ext_37,images/page_013_ext_02_image_05.png,https://www.guanyin-hro.tycg.gov.tw/images/egov.png,我的E政府
+580,page_013_ext_37,images/page_013_ext_02_image_06.png,https://www.guanyin-hro.tycg.gov.tw/images/aplusAA.png,通過AA等級無障礙網頁檢測
+581,page_013_ext_37,images/page_013_ext_02_image_07.jpg,https://ws.tycg.gov.tw/001/Upload/166/relpic/-1/166/6c671dfb-9e34-494f-b6e4-7fa08d385864.jpg,觀音戶政粉絲頁
+582,page_013_ext_37,images/page_013_ext_02_image_08.jpg,https://ws.tycg.gov.tw/001/Upload/166/relpic/-1/166/82c7cac5-8d1b-4cf5-862b-f58e96832b38.jpg,觀音戶政怎麼去
+583,page_013_ext_54,images/page_013_ext_02_image_09.png,https://www.ganquan-temple.org.tw/images/theme-c67/light.png,觀音甘泉寺
+584,page_013_ext_54,images/page_013_ext_02_image_10.png,https://www.ganquan-temple.org.tw/images/theme-c67/logo.png,觀音甘泉寺
+585,page_013_ext_54,images/page_013_ext_02_image_11.png,https://www.ganquan-temple.org.tw/images/theme-c67/global.png,觀音甘泉寺
+586,page_013_ext_54,images/page_013_ext_54_image_83.jpg,https://www.ganquan-temple.org.tw/upload-files/banner/2026-01-15-______.jpg,
+587,page_013_ext_54,images/page_013_ext_54_image_84.png,https://www.ganquan-temple.org.tw/images/theme-c67/history-pto.png,
+588,page_013_ext_54,images/page_013_ext_54_image_85.png,https://www.ganquan-temple.org.tw/images/theme-c67/history-cloud-1.png,
+589,page_013_ext_54,images/page_013_ext_54_image_86.png,https://www.ganquan-temple.org.tw/images/theme-c67/history-cloud-2.png,
+590,page_013_ext_54,images/page_013_ext_54_image_87.png,https://www.ganquan-temple.org.tw/images/theme-c67/history-cloud-3.png,
+591,page_013_ext_54,images/page_013_ext_54_image_88.png,https://www.ganquan-temple.org.tw/images/theme-c67/top-icon.png,go-top
+592,page_013_ext_54,images/page_013_ext_54_image_89.png,https://www.ganquan-temple.org.tw/images/theme-c67/phone-call.png,觀音甘泉寺
+593,page_013_ext_54,images/page_013_ext_54_image_90.png,https://www.ganquan-temple.org.tw/images/theme-c67/pin.png,觀音甘泉寺
+594,page_013_ext_54,images/page_013_ext_54_image_91.png,https://www.ganquan-temple.org.tw/images/theme-c67/clock.png,觀音甘泉寺
+595,page_013_ext_55,images/page_013_ext_02_image_09.png,https://www.ganquan-temple.org.tw/images/theme-c67/light.png,觀音甘泉寺
+596,page_013_ext_55,images/page_013_ext_02_image_10.png,https://www.ganquan-temple.org.tw/images/theme-c67/logo.png,觀音甘泉寺
+597,page_013_ext_55,images/page_013_ext_02_image_11.png,https://www.ganquan-temple.org.tw/images/theme-c67/global.png,觀音甘泉寺
+598,page_013_ext_55,images/page_013_ext_55_image_92.jpg,https://www.ganquan-temple.org.tw/upload-files/banner/enshrined-deities.jpg,
+599,page_013_ext_55,images/page_013_ext_02_image_16.png,https://www.ganquan-temple.org.tw/images/theme-c67/title-icon-2.png,
+600,page_013_ext_55,images/page_013_ext_55_image_93.png,https://www.ganquan-temple.org.tw/images/theme-c67/menu-bg.png,
+601,page_013_ext_55,images/page_013_ext_55_image_94.png,https://www.ganquan-temple.org.tw/upload-files/enshrined-deities/01.png,
+602,page_013_ext_55,images/page_013_ext_55_image_95.png,https://www.ganquan-temple.org.tw/upload-files/enshrined-deities/03.png,
+603,page_013_ext_55,images/page_013_ext_55_image_96.png,https://www.ganquan-temple.org.tw/upload-files/enshrined-deities/02.png,
+604,page_013_ext_55,images/page_013_ext_55_image_97.png,https://www.ganquan-temple.org.tw/upload-files/enshrined-deities/05.png,
+605,page_013_ext_55,images/page_013_ext_55_image_98.png,https://www.ganquan-temple.org.tw/upload-files/enshrined-deities/06.png,
+606,page_013_ext_55,images/page_013_ext_55_image_99.png,https://www.ganquan-temple.org.tw/upload-files/enshrined-deities/07.png,
+607,page_013_ext_56,images/page_013_ext_02_image_09.png,https://www.ganquan-temple.org.tw/images/theme-c67/light.png,觀音甘泉寺
+608,page_013_ext_56,images/page_013_ext_02_image_10.png,https://www.ganquan-temple.org.tw/images/theme-c67/logo.png,觀音甘泉寺
+609,page_013_ext_56,images/page_013_ext_02_image_11.png,https://www.ganquan-temple.org.tw/images/theme-c67/global.png,觀音甘泉寺
+610,page_013_ext_56,images/page_013_ext_02_image_16.png,https://www.ganquan-temple.org.tw/images/theme-c67/title-icon-2.png,
+611,page_013_ext_56,images/page_013_ext_56_image_100.png,https://www.ganquan-temple.org.tw/upload-files/newnewnew_____________________.png,
+612,page_013_ext_56,images/page_013_ext_55_image_93.png,https://www.ganquan-temple.org.tw/images/theme-c67/menu-bg.png,
+613,page_013_ext_56,images/page_013_ext_54_image_88.png,https://www.ganquan-temple.org.tw/images/theme-c67/top-icon.png,go-top
+614,page_013_ext_56,images/page_013_ext_54_image_89.png,https://www.ganquan-temple.org.tw/images/theme-c67/phone-call.png,觀音甘泉寺
+615,page_013_ext_56,images/page_013_ext_54_image_90.png,https://www.ganquan-temple.org.tw/images/theme-c67/pin.png,觀音甘泉寺
+616,page_013_ext_56,images/page_013_ext_54_image_91.png,https://www.ganquan-temple.org.tw/images/theme-c67/clock.png,觀音甘泉寺
+617,page_013_ext_57,images/page_013_ext_02_image_09.png,https://www.ganquan-temple.org.tw/images/theme-c67/light.png,觀音甘泉寺
+618,page_013_ext_57,images/page_013_ext_02_image_10.png,https://www.ganquan-temple.org.tw/images/theme-c67/logo.png,觀音甘泉寺
+619,page_013_ext_57,images/page_013_ext_02_image_11.png,https://www.ganquan-temple.org.tw/images/theme-c67/global.png,觀音甘泉寺
+620,page_013_ext_57,images/page_013_ext_57_image_101.jpg,https://www.ganquan-temple.org.tw/upload-files/banner/news.jpg,
+621,page_013_ext_57,images/page_013_ext_57_image_102.png,https://www.ganquan-temple.org.tw/upload-files/video/images7.png,丙午年2/16桃園甘泉寺
+622,page_013_ext_57,images/page_013_ext_57_image_103.png,https://www.ganquan-temple.org.tw/upload-files/video/images.png,萬家燈火 桃園觀音鄉『甘泉寺』新年快樂
+623,page_013_ext_57,images/page_013_ext_57_image_104.png,https://www.ganquan-temple.org.tw/upload-files/video/images2.png,石觀音佛祖神尊震靈紀念日
+624,page_013_ext_57,images/page_013_ext_57_image_105.png,https://www.ganquan-temple.org.tw/upload-files/video/images3.png,萬家燈火 桃園觀音鄉『甘泉寺』年度活動
+625,page_013_ext_57,images/page_013_ext_57_image_106.png,https://www.ganquan-temple.org.tw/upload-files/video/images4.png,萬家燈火 桃園觀音鄉『甘泉寺』
+626,page_013_ext_57,images/page_013_ext_57_image_107.png,https://www.ganquan-temple.org.tw/upload-files/video/images5.png,萬家燈火桃園觀音鄉
+627,page_013_ext_57,images/page_013_ext_57_image_108.png,https://www.ganquan-temple.org.tw/upload-files/video/images6.png,桃園航空城 觀音鄉甘泉寺各祈福新燈啟用
+628,page_013_ext_57,images/page_013_ext_57_image_109.png,https://www.ganquan-temple.org.tw/upload-files/news/20250603.png,甘泉寺是一處已有一百多年歷史的寺廟
+629,page_013_ext_60,images/page_013_ext_02_image_09.png,https://www.ganquan-temple.org.tw/images/theme-c67/light.png,觀音甘泉寺
+630,page_013_ext_60,images/page_013_ext_02_image_10.png,https://www.ganquan-temple.org.tw/images/theme-c67/logo.png,觀音甘泉寺
+631,page_013_ext_60,images/page_013_ext_02_image_11.png,https://www.ganquan-temple.org.tw/images/theme-c67/global.png,觀音甘泉寺
+632,page_013_ext_60,images/page_013_ext_60_image_112.jpg,https://www.ganquan-temple.org.tw/upload-files/banner/media.jpg,
+633,page_013_ext_60,images/page_013_ext_57_image_102.png,https://www.ganquan-temple.org.tw/upload-files/video/images7.png,丙午年2/16桃園甘泉寺
+634,page_013_ext_60,images/page_013_ext_57_image_103.png,https://www.ganquan-temple.org.tw/upload-files/video/images.png,萬家燈火 桃園觀音鄉『甘泉寺』新年快樂
+635,page_013_ext_60,images/page_013_ext_57_image_104.png,https://www.ganquan-temple.org.tw/upload-files/video/images2.png,石觀音佛祖神尊震靈紀念日
+636,page_013_ext_60,images/page_013_ext_57_image_105.png,https://www.ganquan-temple.org.tw/upload-files/video/images3.png,萬家燈火 桃園觀音鄉『甘泉寺』年度活動
+637,page_013_ext_60,images/page_013_ext_57_image_106.png,https://www.ganquan-temple.org.tw/upload-files/video/images4.png,萬家燈火 桃園觀音鄉『甘泉寺』
+638,page_013_ext_60,images/page_013_ext_57_image_107.png,https://www.ganquan-temple.org.tw/upload-files/video/images5.png,萬家燈火桃園觀音鄉
+639,page_013_ext_60,images/page_013_ext_57_image_108.png,https://www.ganquan-temple.org.tw/upload-files/video/images6.png,桃園航空城 觀音鄉甘泉寺各祈福新燈啟用
+640,page_013_ext_60,images/page_013_ext_57_image_109.png,https://www.ganquan-temple.org.tw/upload-files/news/20250603.png,甘泉寺是一處已有一百多年歷史的寺廟
+641,page_013_ext_67,images/page_013_ext_02_image_09.png,https://www.ganquan-temple.org.tw/images/theme-c67/light.png,觀音甘泉寺
+642,page_013_ext_67,images/page_013_ext_58_image_110.jpg,https://www.ganquan-temple.org.tw/upload-files/banner/event-news.jpg,
+643,page_013_ext_68,images/page_013_ext_02_image_09.png,https://www.ganquan-temple.org.tw/images/theme-c67/light.png,觀音甘泉寺
+644,page_013_ext_68,images/page_013_ext_02_image_10.png,https://www.ganquan-temple.org.tw/images/theme-c67/logo.png,觀音甘泉寺
+645,page_013_ext_68,images/page_013_ext_02_image_11.png,https://www.ganquan-temple.org.tw/images/theme-c67/global.png,觀音甘泉寺
+646,page_013_ext_68,images/page_013_ext_58_image_110.jpg,https://www.ganquan-temple.org.tw/upload-files/banner/event-news.jpg,
+647,page_013_ext_68,images/page_013_ext_02_image_19.png,https://www.ganquan-temple.org.tw/upload-files/news/202501231.png,
+648,page_013_ext_68,images/page_013_ext_54_image_88.png,https://www.ganquan-temple.org.tw/images/theme-c67/top-icon.png,go-top
+649,page_013_ext_68,images/page_013_ext_54_image_89.png,https://www.ganquan-temple.org.tw/images/theme-c67/phone-call.png,觀音甘泉寺
+650,page_013_ext_68,images/page_013_ext_54_image_90.png,https://www.ganquan-temple.org.tw/images/theme-c67/pin.png,觀音甘泉寺
+651,page_013_ext_68,images/page_013_ext_54_image_91.png,https://www.ganquan-temple.org.tw/images/theme-c67/clock.png,觀音甘泉寺
+652,page_013_ext_101,images/page_013_ext_02_image_04.png,https://www.bip.gov.tw/iphw/_commons/images/AA2.0.png,AA無障礙標章圖
+653,page_013_ext_104,images/page_013_ext_02_image_04.png,https://www.bip.gov.tw/iphw/_commons/images/AA2.0.png,AA無障礙標章圖
+654,page_013_ext_105,images/page_013_ext_02_image_04.png,https://www.bip.gov.tw/iphw/_commons/images/AA2.0.png,AA無障礙標章圖
+655,page_013_ext_123,images/page_013_ext_123_image_177.jpg,https://www.bip.gov.tw/iphw/kuangin/images/title_line.jpg,
+656,page_013_ext_123,images/page_013_ext_02_image_04.png,https://www.bip.gov.tw/iphw/_commons/images/AA2.0.png,AA無障礙標章圖
+657,page_013_ext_124,images/page_013_ext_123_image_177.jpg,https://www.bip.gov.tw/iphw/kuangin/images/title_line.jpg,
+658,page_013_ext_124,images/page_013_ext_02_image_04.png,https://www.bip.gov.tw/iphw/_commons/images/AA2.0.png,AA無障礙標章圖
+659,page_013_ext_125,images/page_013_ext_123_image_177.jpg,https://www.bip.gov.tw/iphw/kuangin/images/title_line.jpg,
+660,page_013_ext_125,images/page_013_ext_02_image_04.png,https://www.bip.gov.tw/iphw/_commons/images/AA2.0.png,AA無障礙標章圖
+661,page_013_ext_126,images/page_013_ext_123_image_177.jpg,https://www.bip.gov.tw/iphw/kuangin/images/title_line.jpg,
+662,page_013_ext_126,images/page_013_ext_02_image_04.png,https://www.bip.gov.tw/iphw/_commons/images/AA2.0.png,AA無障礙標章圖
+663,page_013_ext_127,images/page_013_ext_123_image_177.jpg,https://www.bip.gov.tw/iphw/kuangin/images/title_line.jpg,
+664,page_013_ext_127,images/page_013_ext_02_image_04.png,https://www.bip.gov.tw/iphw/_commons/images/AA2.0.png,AA無障礙標章圖
+665,page_013_ext_128,images/page_013_ext_123_image_177.jpg,https://www.bip.gov.tw/iphw/kuangin/images/title_line.jpg,
+666,page_013_ext_128,images/page_013_ext_02_image_04.png,https://www.bip.gov.tw/iphw/_commons/images/AA2.0.png,AA無障礙標章圖
+667,page_013_ext_129,images/page_013_ext_123_image_177.jpg,https://www.bip.gov.tw/iphw/kuangin/images/title_line.jpg,
+668,page_013_ext_129,images/page_013_ext_02_image_04.png,https://www.bip.gov.tw/iphw/_commons/images/AA2.0.png,AA無障礙標章圖
+669,page_013_ext_164,images/page_013_ext_02_image_04.png,https://www.bip.gov.tw/iphw/_commons/images/AA2.0.png,AA無障礙標章圖
+670,page_013_ext_166,images/page_013_ext_02_image_04.png,https://www.bip.gov.tw/iphw/_commons/images/AA2.0.png,AA無障礙標章圖
+671,page_013_ext_168,images/page_013_ext_02_image_04.png,https://www.bip.gov.tw/iphw/_commons/images/AA2.0.png,AA無障礙標章圖
+672,page_013_ext_170,images/page_013_ext_02_image_04.png,https://www.bip.gov.tw/iphw/_commons/images/AA2.0.png,AA無障礙標章圖
+673,page_013_ext_172,images/page_013_ext_02_image_04.png,https://www.bip.gov.tw/iphw/_commons/images/AA2.0.png,AA無障礙標章圖
+674,page_013_ext_174,images/page_013_ext_02_image_04.png,https://www.bip.gov.tw/iphw/_commons/images/AA2.0.png,AA無障礙標章圖
+675,page_013_ext_176,images/page_013_ext_02_image_04.png,https://www.bip.gov.tw/iphw/_commons/images/AA2.0.png,AA無障礙標章圖
+676,page_013_ext_178,images/page_013_ext_02_image_04.png,https://www.bip.gov.tw/iphw/_commons/images/AA2.0.png,AA無障礙標章圖
+677,page_013_ext_180,images/page_013_ext_02_image_04.png,https://www.bip.gov.tw/iphw/_commons/images/AA2.0.png,AA無障礙標章圖
+678,page_013_ext_182,images/page_013_ext_02_image_04.png,https://www.bip.gov.tw/iphw/_commons/images/AA2.0.png,AA無障礙標章圖
+679,page_013_ext_215,images/page_013_ext_02_image_09.png,https://www.ganquan-temple.org.tw/images/theme-c67/light.png,觀音甘泉寺
+680,page_013_ext_215,images/page_013_ext_02_image_10.png,https://www.ganquan-temple.org.tw/images/theme-c67/logo.png,觀音甘泉寺
+681,page_013_ext_215,images/page_013_ext_02_image_11.png,https://www.ganquan-temple.org.tw/images/theme-c67/global.png,觀音甘泉寺
+682,page_013_ext_215,images/page_013_ext_57_image_101.jpg,https://www.ganquan-temple.org.tw/upload-files/banner/news.jpg,
+683,page_013_ext_215,images/page_013_ext_54_image_88.png,https://www.ganquan-temple.org.tw/images/theme-c67/top-icon.png,go-top
+684,page_013_ext_215,images/page_013_ext_54_image_89.png,https://www.ganquan-temple.org.tw/images/theme-c67/phone-call.png,觀音甘泉寺
+685,page_013_ext_215,images/page_013_ext_54_image_90.png,https://www.ganquan-temple.org.tw/images/theme-c67/pin.png,觀音甘泉寺
+686,page_013_ext_215,images/page_013_ext_54_image_91.png,https://www.ganquan-temple.org.tw/images/theme-c67/clock.png,觀音甘泉寺
+687,page_013_ext_217,images/page_013_ext_02_image_09.png,https://www.ganquan-temple.org.tw/images/theme-c67/light.png,觀音甘泉寺
+688,page_013_ext_217,images/page_013_ext_02_image_10.png,https://www.ganquan-temple.org.tw/images/theme-c67/logo.png,觀音甘泉寺
+689,page_013_ext_217,images/page_013_ext_02_image_11.png,https://www.ganquan-temple.org.tw/images/theme-c67/global.png,觀音甘泉寺
+690,page_013_ext_217,images/page_013_ext_57_image_101.jpg,https://www.ganquan-temple.org.tw/upload-files/banner/news.jpg,
+691,page_013_ext_217,images/page_013_ext_54_image_88.png,https://www.ganquan-temple.org.tw/images/theme-c67/top-icon.png,go-top
+692,page_013_ext_217,images/page_013_ext_54_image_89.png,https://www.ganquan-temple.org.tw/images/theme-c67/phone-call.png,觀音甘泉寺
+693,page_013_ext_217,images/page_013_ext_54_image_90.png,https://www.ganquan-temple.org.tw/images/theme-c67/pin.png,觀音甘泉寺
+694,page_013_ext_217,images/page_013_ext_54_image_91.png,https://www.ganquan-temple.org.tw/images/theme-c67/clock.png,觀音甘泉寺
+695,page_013_ext_220,images/page_013_ext_02_image_09.png,https://www.ganquan-temple.org.tw/images/theme-c67/light.png,觀音甘泉寺
+696,page_013_ext_220,images/page_013_ext_02_image_10.png,https://www.ganquan-temple.org.tw/images/theme-c67/logo.png,觀音甘泉寺
+697,page_013_ext_220,images/page_013_ext_02_image_11.png,https://www.ganquan-temple.org.tw/images/theme-c67/global.png,觀音甘泉寺
+698,page_013_ext_220,images/page_013_ext_57_image_101.jpg,https://www.ganquan-temple.org.tw/upload-files/banner/news.jpg,
+699,page_013_ext_220,images/page_013_ext_54_image_88.png,https://www.ganquan-temple.org.tw/images/theme-c67/top-icon.png,go-top
+700,page_013_ext_220,images/page_013_ext_54_image_89.png,https://www.ganquan-temple.org.tw/images/theme-c67/phone-call.png,觀音甘泉寺
+701,page_013_ext_220,images/page_013_ext_54_image_90.png,https://www.ganquan-temple.org.tw/images/theme-c67/pin.png,觀音甘泉寺
+702,page_013_ext_220,images/page_013_ext_54_image_91.png,https://www.ganquan-temple.org.tw/images/theme-c67/clock.png,觀音甘泉寺
+703,page_013_ext_221,images/page_013_ext_02_image_09.png,https://www.ganquan-temple.org.tw/images/theme-c67/light.png,觀音甘泉寺
+704,page_013_ext_221,images/page_013_ext_57_image_101.jpg,https://www.ganquan-temple.org.tw/upload-files/banner/news.jpg,
+705,page_013_ext_232,images/page_013_ext_02_image_09.png,https://www.ganquan-temple.org.tw/images/theme-c67/light.png,觀音甘泉寺
+706,page_013_ext_232,images/page_013_ext_02_image_10.png,https://www.ganquan-temple.org.tw/images/theme-c67/logo.png,觀音甘泉寺
+707,page_013_ext_232,images/page_013_ext_02_image_11.png,https://www.ganquan-temple.org.tw/images/theme-c67/global.png,觀音甘泉寺
+708,page_013_ext_232,images/page_013_ext_232_image_200.jpg,https://www.ganquan-temple.org.tw/upload-files/news/20250913-1.jpg,
+709,page_013_ext_232,images/page_013_ext_54_image_88.png,https://www.ganquan-temple.org.tw/images/theme-c67/top-icon.png,go-top
+710,page_013_ext_232,images/page_013_ext_54_image_89.png,https://www.ganquan-temple.org.tw/images/theme-c67/phone-call.png,觀音甘泉寺
+711,page_013_ext_232,images/page_013_ext_54_image_90.png,https://www.ganquan-temple.org.tw/images/theme-c67/pin.png,觀音甘泉寺
+712,page_013_ext_232,images/page_013_ext_54_image_91.png,https://www.ganquan-temple.org.tw/images/theme-c67/clock.png,觀音甘泉寺
+713,page_013_ext_237,images/page_013_ext_02_image_09.png,https://www.ganquan-temple.org.tw/images/theme-c67/light.png,觀音甘泉寺
+714,page_013_ext_237,images/page_013_ext_237_image_201.png,https://www.ganquan-temple.org.tw/upload-files/artifact-introduction/stone-lion-01.png,
+715,page_013_ext_369,images/page_013_ext_02_image_04.png,https://www.bip.gov.tw/iphw/_commons/images/AA2.0.png,AA無障礙標章圖
+716,page_013_ext_417,images/page_013_ext_02_image_04.png,https://www.bip.gov.tw/iphw/_commons/images/AA2.0.png,AA無障礙標章圖
