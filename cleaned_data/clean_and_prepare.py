@@ -659,12 +659,22 @@ def main() -> None:
             if fname not in existing_image_files:
                 dropped_image_reasons["磁碟查無對應圖檔"] += 1
                 continue
+            img_url = clean_str(img.get("source_url")) or clean_str(img.get("original_url"))
+            # 排除網站公版圖示、Logo、無障礙標章與 Banner
+            img_url_low = (img_url or "").lower()
+            UI_NOISE_PATTERNS = [
+                "aa2.0.png", "aplusaa.png", "egov.png", "logo.png", "top-icon",
+                "phone-call", "/pin.png", "/clock.png", "/global.png", "/light.png",
+                "title_line", "/banner/", "/theme-", "/_commons/images/",
+            ]
+            if any(p in img_url_low for p in UI_NOISE_PATTERNS):
+                dropped_image_reasons["網站Logo/無障礙標章/介面圖示"] += 1
+                continue
             if norm_file in seen_img_files:
                 dropped_image_reasons["同文章重複圖片"] += 1
                 continue
             seen_img_files.add(norm_file)
 
-            img_url = clean_str(img.get("source_url")) or clean_str(img.get("original_url"))
             raw_cap = clean_str(img.get("caption")) or clean_str(img.get("alt"))
             if raw_cap in (None, "", "（原網頁未提供圖說）", "圖片", "image"):
                 cap = None
