@@ -49,6 +49,16 @@ FRAME_TEXT = {
     7: '並在「崙坪文化地景園區」散步',
     8: '最後到「白沙岬燈塔」參觀',
 }
+# 2026-12-22 勘誤：原始爬取紀錄把查證網址誤包了一對半形括號，導致爬取器
+# 把它當成相對 URL（InvalidSchema）。清洗 CSV 已改為正規網址；原始 Git
+# 紀錄保持不動，所以這裡只對這一筆做「原值 -> 勘誤值」的嚴格對照。
+# 詳見 database/勘誤紀錄.md。
+SOURCE_URL_ERRATA = {
+    'page_013_ext_01': (
+        '(https://ezgo.ardswc.gov.tw/zh-tw/leisure-area/1529/)',
+        'https://ezgo.ardswc.gov.tw/zh-tw/leisure-area/1529/',
+    ),
+}
 SCHEMA = """-- 觀音區地方知識資料庫：結構與真實資料（UTF-8 / MySQL 8.0）
 -- 來源：cleaned_data/csv、output/index.jsonl、原始 VTT 與 Git 留存爬取紀錄。
 -- 執行前請先在伺服器手動建立並選用全新的空白資料庫，名稱可自訂。
@@ -245,7 +255,12 @@ def main() -> None:
         record = source.get(row['doc_id'])
         if not record:
             raise ValueError(f"找不到原始來源紀錄：{row['doc_id']}")
-        if str(record.get('source_url', '')).strip() != row['source_url']:
+        recorded_url = str(record.get('source_url', '')).strip()
+        if row['doc_id'] in SOURCE_URL_ERRATA:
+            original_url, corrected_url = SOURCE_URL_ERRATA[row['doc_id']]
+            if recorded_url != original_url or row['source_url'] != corrected_url:
+                raise ValueError(f"勘誤網址與原紀錄／正規網址不符：{row['doc_id']}")
+        elif recorded_url != row['source_url']:
             raise ValueError(f"來源網址不一致：{row['doc_id']}")
         raw = record.get('crawled_at')
         if not raw:
@@ -335,14 +350,8 @@ def main() -> None:
                 raise ValueError(f"公開縮圖缺少原始網址：{row['doc_id']}")
             row['frame_source_url'] = source_url
             row['frame_provenance_note'] = '原始爬取紀錄列有公開縮圖；授權及本地檔對應仍應核實。'
-            if frame_id == 1:
-                row['frame_desc'] = '公開影片封面縮圖；影片主題涵蓋草漯沙丘、白沙岬燈塔與飛機探訪。'
-            elif frame_id == 5:
-                row['frame_desc'] = '公開短影片封面縮圖；影片主題涵蓋百合花海、綠色隧道與白沙岬燈塔。'
         else:
             row['frame_provenance_note'] = '本地後續存有截圖，但原爬取紀錄標示未取得代表畫面；取得過程與授權待核實。'
-            if frame_id == 7:
-                row['frame_desc'] = '崙坪文化地景園區：龜殼造型劇場外觀。'
 
     # 使用 topological sort 而非暫時關閉外鍵；所有參照都在真正開啟 FK 的情況下插入。
     def parent_first(rows: list[dict[str, str]], key: str, parent: str) -> list[dict[str, str]]:

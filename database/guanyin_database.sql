@@ -4258,7 +4258,7 @@ INSERT INTO `documents` (`doc_id`, `category_id`, `doc_type`, `source_kind`, `pa
 2026/07/30
 有關環境部部近期將派員至本(觀音)園區執行工業區體檢工作，並進行環境中有害空氣污染物及揮發性有機物監（檢）測作業，請園區內各業者，加強落實空氣污染防制工作，詳如說明，請查照。
 相關資料:', 192, NULL, '官方與機構', 'success', NULL, '2026-11-07 20:22:38', '2026-11-07T12:22:38+00:00'),
-  ('page_013_ext_01', 32, '網頁', 'seed', NULL, '蓮花園休閒農業區－農業易遊網（網址格式錯誤）', '(https://ezgo.ardswc.gov.tw/zh-tw/leisure-area/1529/)', '農業易遊網', NULL, NULL, NULL, 0, NULL, '官方與機構', 'failed', 'InvalidSchema: No connection adapters were found for ''(https://ezgo.ardswc.gov.tw/zh-tw/leisure-area/1529/)''', '2026-11-07 20:03:32', '2026-11-07T12:03:32+00:00'),
+  ('page_013_ext_01', 32, '網頁', 'seed', NULL, '蓮花園休閒農業區－農業易遊網', 'https://ezgo.ardswc.gov.tw/zh-tw/leisure-area/1529/', '農業易遊網', NULL, NULL, NULL, 0, NULL, '官方與機構', 'failed', '原爬取失敗（歷史紀錄）：原匯入網址誤含一對半形括號，requests 擲出 InvalidSchema。已於 2026-12-22 勘誤移除括號，並以 HTTP GET 複測（200，頁面標題為「蓮花園休閒農業區－農業易遊網」）；本列正文未重新擷取，故保留 failed。', '2026-11-07 20:03:32', '2026-11-07T12:03:32+00:00'),
   ('page_013_ext_20', 31, '網頁', 'internal', NULL, '經濟部觀音產業園區資源（無法存取）－廠商位置平面圖.jpg', 'https://www.bip.gov.tw/iphw/kuangin/images/content/廠商位置平面圖.jpg', '經濟部觀音產業園區服務中心', NULL, NULL, NULL, 0, NULL, '官方與機構', 'unavailable', 'content is not HTML: image/jpeg', '2026-11-07 20:07:27', '2026-11-07T12:07:27+00:00'),
   ('page_013_ext_52', 51, '網頁', 'internal', NULL, '桃園市戶政資訊網（連線失敗）', 'http://household.tycg.gov.tw/index.php', '桃園市戶政資訊網', NULL, NULL, NULL, 0, NULL, '官方與機構', 'failed', 'ConnectionError: HTTPConnectionPool(host=''household.tycg.gov.tw'', port=80): Max retries exceeded with url: /index.php (Caused by NewConnectionError("HTTPConnection(host=''household.tycg.gov.tw'', port=80): Failed to establish a new connection: [Errno 101] Network is unreachable"))', '2026-11-07 20:09:04', '2026-11-07T12:09:04+00:00'),
   ('page_013_ext_130', 31, '網頁', 'internal', NULL, '經濟部觀音產業園區資源（無法存取）－rss.jsp?t=1', 'https://www.bip.gov.tw/iphw/kuangin/rss/rss.jsp?t=1', '經濟部觀音產業園區服務中心', NULL, NULL, NULL, 0, NULL, '官方與機構', 'unavailable', 'content is not HTML: application/rss+xml;charset=UTF-8', '2026-11-07 20:13:10', '2026-11-07T12:13:10+00:00'),
@@ -5992,23 +5992,23 @@ INSERT INTO `subtitles` (`seg_id`, `doc_id`, `seq_no`, `start_time`, `end_time`,
 
 -- frames: 17 筆；保留來源 ID 以利交叉查核。
 INSERT INTO `frames` (`frame_id`, `doc_id`, `time_point`, `frame_type`, `frame_file`, `frame_desc`, `time_precision_note`, `frame_provenance_note`, `frame_source_url`, `frame_acquired_at`) VALUES
-  (1, 'page_026', NULL, '影片縮圖', 'videos/page_026_thumbnail_01.jpg', '公開影片封面縮圖；影片主題涵蓋草漯沙丘、白沙岬燈塔與飛機探訪。', '來源未記錄實際擷取時刻；時間未知。', '原始爬取紀錄列有公開縮圖；授權及本地檔對應仍應核實。', 'https://i.ytimg.com/vi/2hbu5n9VLZY/maxresdefault.jpg', NULL),
+  (1, 'page_026', NULL, '影片縮圖', 'videos/page_026_thumbnail_01.jpg', '公開影片封面縮圖：客機特寫，右上紅字「超狂收藏」，下方白字「觀音區到底藏了什麼？」。', '來源未記錄實際擷取時刻；時間未知。', '原始爬取紀錄列有公開縮圖；授權及本地檔對應仍應核實。', 'https://i.ytimg.com/vi/2hbu5n9VLZY/maxresdefault.jpg', NULL),
   (2, 'page_026', '00:10:17.550', '代表畫面截圖', 'videos/page_026_thumbnail_02.png', '崙坪文化地景園區：日治時期觀音崙坪受信所紅磚建築遺跡導覽畫面', '由畫面文字對照 VTT 台詞開始時間，為近似參考，非實際擷取時刻。', '本地後續存有截圖，但原爬取紀錄標示未取得代表畫面；取得過程與授權待核實。', NULL, NULL),
   (3, 'page_026', '00:16:58.166', '代表畫面截圖', 'videos/page_026_thumbnail_03.png', '觀音龍貓公車站：和美幼兒園旁彩繪外牆與造型郵筒打卡景點', '由畫面文字對照 VTT 台詞開始時間，為近似參考，非實際擷取時刻。', '本地後續存有截圖，但原爬取紀錄標示未取得代表畫面；取得過程與授權待核實。', NULL, NULL),
   (4, 'page_026', '00:25:19.233', '代表畫面截圖', 'videos/page_026_thumbnail_04.png', '國定古蹟白沙岬燈塔：純白磚造燈塔外觀與百年法國進口燈具介紹', '由畫面文字對照 VTT 台詞開始時間，為近似參考，非實際擷取時刻。', '本地後續存有截圖，但原爬取紀錄標示未取得代表畫面；取得過程與授權待核實。', NULL, NULL),
-  (5, 'page_027', NULL, '影片縮圖', 'videos/page_027_thumbnail_01.jpg', '公開短影片封面縮圖；影片主題涵蓋百合花海、綠色隧道與白沙岬燈塔。', '來源未記錄實際擷取時刻；時間未知。', '原始爬取紀錄列有公開縮圖；授權及本地檔對應仍應核實。', 'https://i.ytimg.com/vi/uRHrog9kbvA/maxresdefault.jpg', NULL),
+  (5, 'page_027', NULL, '影片縮圖', 'videos/page_027_thumbnail_01.jpg', '公開短影片封面縮圖：成排樹木形成的林蔭道路與前景的白色百合花，中央文字「桃園觀音一日遊」。', '來源未記錄實際擷取時刻；時間未知。', '原始爬取紀錄列有公開縮圖；授權及本地檔對應仍應核實。', 'https://i.ytimg.com/vi/uRHrog9kbvA/maxresdefault.jpg', NULL),
   (6, 'page_027', '00:00:05.000', '代表畫面截圖', 'videos/page_027_thumbnail_02.png', '白千層鐵炮百合花園：盛開的純白鐵炮百合花海與賞花遊客', '由畫面文字對照 VTT 台詞開始時間，為近似參考，非實際擷取時刻。', '本地後續存有截圖，但原爬取紀錄標示未取得代表畫面；取得過程與授權待核實。', NULL, NULL),
-  (7, 'page_027', '00:00:13.466', '代表畫面截圖', 'videos/page_027_thumbnail_03.png', '崙坪文化地景園區：龜殼造型劇場外觀。', '由畫面文字對照 VTT 台詞開始時間，為近似參考，非實際擷取時刻。', '本地後續存有截圖，但原爬取紀錄標示未取得代表畫面；取得過程與授權待核實。', NULL, NULL),
+  (7, 'page_027', '00:00:13.466', '代表畫面截圖', 'videos/page_027_thumbnail_03.png', '崙坪文化地景園區：大草坪後方的龜殼造型劇場，外觀為銀灰色弧形殼體。', '由畫面文字對照 VTT 台詞開始時間，為近似參考，非實際擷取時刻。', '本地後續存有截圖，但原爬取紀錄標示未取得代表畫面；取得過程與授權待核實。', NULL, NULL),
   (8, 'page_027', '00:00:16.466', '代表畫面截圖', 'videos/page_027_thumbnail_04.png', '白沙岬燈塔：藍天下的白色燈塔塔身仰視特寫', '由畫面文字對照 VTT 台詞開始時間，為近似參考，非實際擷取時刻。', '本地後續存有截圖，但原爬取紀錄標示未取得代表畫面；取得過程與授權待核實。', NULL, NULL),
-  (9, 'page_030', NULL, '影片縮圖', 'videos/page_030_thumbnail_01.jpg', '華視新聞雜誌封面縮圖：歷史那一刻石門水庫遷村故事', '來源未記錄實際擷取時刻；時間未知。', '原始爬取紀錄列有公開縮圖；授權及本地檔對應仍應核實。', 'https://i.ytimg.com/vi/AWP_v5I0zYA/maxresdefault.jpg', NULL),
-  (10, 'page_030', NULL, '代表畫面截圖', 'videos/page_030_thumbnail_02.png', '石門水庫遷村計畫路線圖：標示 278 戶遷往觀音草漯、大潭、樹林、大崙尾等移民新村', '來源未記錄實際擷取時刻；時間未知。', '本地後續存有截圖，但原爬取紀錄標示未取得代表畫面；取得過程與授權待核實。', NULL, NULL),
+  (9, 'page_030', NULL, '影片縮圖', 'videos/page_030_thumbnail_01.jpg', '華視新聞雜誌精選封面縮圖：牌樓街景疊字「歷史那一刻 石門水庫移民新村」。', '來源未記錄實際擷取時刻；時間未知。', '原始爬取紀錄列有公開縮圖；授權及本地檔對應仍應核實。', 'https://i.ytimg.com/vi/AWP_v5I0zYA/maxresdefault.jpg', NULL),
+  (10, 'page_030', NULL, '代表畫面截圖', 'videos/page_030_thumbnail_02.png', '華視新聞雜誌「石門水庫遷村計畫」地圖：標示共 278 戶、觀音沿海的新村位置與大溪中庄，底部字幕為「移往最靠近的大溪中庄」。', '來源未記錄實際擷取時刻；時間未知。', '本地後續存有截圖，但原爬取紀錄標示未取得代表畫面；取得過程與授權待核實。', NULL, NULL),
   (11, 'page_030', NULL, '代表畫面截圖', 'videos/page_030_thumbnail_03.png', '觀音沿海沙丘防風林與風力發電機：記錄移民遷村後的濱海故土風貌', '來源未記錄實際擷取時刻；時間未知。', '本地後續存有截圖，但原爬取紀錄標示未取得代表畫面；取得過程與授權待核實。', NULL, NULL),
-  (12, 'page_032', NULL, '影片縮圖', 'videos/page_032_thumbnail_01.jpg', '影片封面縮圖：桃園觀音一日遊景點串聯介紹', '來源未記錄實際擷取時刻；時間未知。', '原始爬取紀錄列有公開縮圖；授權及本地檔對應仍應核實。', 'https://i.ytimg.com/vi/8SGwUFnAP-U/maxresdefault.jpg', NULL),
-  (13, 'page_032', NULL, '代表畫面截圖', 'videos/page_032_thumbnail_02.png', '觀音甘泉寺正殿內部：光明燈柱、香爐與信眾參拜實景', '來源未記錄實際擷取時刻；時間未知。', '本地後續存有截圖，但原爬取紀錄標示未取得代表畫面；取得過程與授權待核實。', NULL, NULL),
-  (14, 'page_032', NULL, '代表畫面截圖', 'videos/page_032_thumbnail_03.png', '觀音草漯沙丘夕陽：沙紋地形、海岸夕照與白色風力發電機', '來源未記錄實際擷取時刻；時間未知。', '本地後續存有截圖，但原爬取紀錄標示未取得代表畫面；取得過程與授權待核實。', NULL, NULL),
+  (12, 'page_032', NULL, '影片縮圖', 'videos/page_032_thumbnail_01.jpg', '公開影片封面縮圖：從林間步道望向白色燈塔，疊字「桃園觀音區一日小旅行 沒想到觀音這麼美！」。', '來源未記錄實際擷取時刻；時間未知。', '原始爬取紀錄列有公開縮圖；授權及本地檔對應仍應核實。', 'https://i.ytimg.com/vi/8SGwUFnAP-U/maxresdefault.jpg', NULL),
+  (13, 'page_032', NULL, '代表畫面截圖', 'videos/page_032_thumbnail_02.png', '觀音甘泉寺寺內：成排金色燈柱、銅爐與信眾合十參拜的畫面。', '來源未記錄實際擷取時刻；時間未知。', '本地後續存有截圖，但原爬取紀錄標示未取得代表畫面；取得過程與授權待核實。', NULL, NULL),
+  (14, 'page_032', NULL, '代表畫面截圖', 'videos/page_032_thumbnail_03.png', '觀音草漯沙丘夕陽：沙紋地形、海岸夕照與風力發電機剪影。', '來源未記錄實際擷取時刻；時間未知。', '本地後續存有截圖，但原爬取紀錄標示未取得代表畫面；取得過程與授權待核實。', NULL, NULL),
   (15, 'page_033', NULL, '影片縮圖', 'videos/page_033_thumbnail_01.jpg', '影片封面縮圖：桃園觀音小城鎮自行車旅遊與大王蓮挑戰', '來源未記錄實際擷取時刻；時間未知。', '原始爬取紀錄列有公開縮圖；授權及本地檔對應仍應核實。', 'https://i.ytimg.com/vi_webp/kjTZZOL4YYc/maxresdefault.webp', NULL),
-  (16, 'page_033', NULL, '代表畫面截圖', 'videos/page_033_thumbnail_02.png', '觀音區埤塘與農田空拍景觀：呈現客家先民開墾的埤塘水景地貌', '來源未記錄實際擷取時刻；時間未知。', '本地後續存有截圖，但原爬取紀錄標示未取得代表畫面；取得過程與授權待核實。', NULL, NULL),
-  (17, 'page_033', NULL, '代表畫面截圖', 'videos/page_033_thumbnail_03.png', '觀音蓮荷園休閒農場入口：園區紅磚建築與售票入園資訊', '來源未記錄實際擷取時刻；時間未知。', '本地後續存有截圖，但原爬取紀錄標示未取得代表畫面；取得過程與授權待核實。', NULL, NULL);
+  (16, 'page_033', NULL, '代表畫面截圖', 'videos/page_033_thumbnail_02.png', '桃園臺地埤塘與農田空拍景觀：水塘、農田與聚落交錯，呈現先民築塘蓄水的水利地景。', '來源未記錄實際擷取時刻；時間未知。', '本地後續存有截圖，但原爬取紀錄標示未取得代表畫面；取得過程與授權待核實。', NULL, NULL),
+  (17, 'page_033', NULL, '代表畫面截圖', 'videos/page_033_thumbnail_03.png', '觀音蓮荷園休閒農場：主持人站在園區櫃檯前，背景可見紅磚建築、票價表與「蓮荷園歡迎您」招牌。', '來源未記錄實際擷取時刻；時間未知。', '本地後續存有截圖，但原爬取紀錄標示未取得代表畫面；取得過程與授權待核實。', NULL, NULL);
 
 -- keywords: 102 筆；保留來源 ID 以利交叉查核。
 INSERT INTO `keywords` (`keyword_id`, `keyword`) VALUES
@@ -6038,7 +6038,7 @@ INSERT INTO `keywords` (`keyword_id`, `keyword`) VALUES
   (24, '天然氣'),
   (25, '電力');
 INSERT INTO `keywords` (`keyword_id`, `keyword`) VALUES
-  (26, '大潭發電廠相關報導（前端'),
+  (26, '大潭發電廠相關報導'),
   (27, '大潭火力發電廠'),
   (28, '石門水庫'),
   (29, '移民新村'),
@@ -6052,7 +6052,7 @@ INSERT INTO `keywords` (`keyword_id`, `keyword`) VALUES
   (37, '卡拉社'),
   (38, '口述歷史'),
   (39, '卡拉社專書報導'),
-  (40, '電子期刊第 59 期另一'),
+  (40, '原住民族文獻第59期'),
   (41, '濱海遊憩區'),
   (42, '草漯沙丘'),
   (43, '藻礁'),
@@ -6103,7 +6103,7 @@ INSERT INTO `keywords` (`keyword_id`, `keyword`) VALUES
   (86, '第三航廈'),
   (87, '蓮荷園'),
   (88, '拇指姑娘'),
-  (89, '休閒農'),
+  (89, '休閒農業區'),
   (90, '免費入園'),
   (91, '觀光'),
   (92, '海岸'),
