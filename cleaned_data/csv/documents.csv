@@ -4100,7 +4100,7 @@ page_013_ext_417,31,網頁,internal,,觀音產業園區公告－有關環境部�
 2026/07/30
 有關環境部部近期將派員至本(觀音)園區執行工業區體檢工作，並進行環境中有害空氣污染物及揮發性有機物監（檢）測作業，請園區內各業者，加強落實空氣污染防制工作，詳如說明，請查照。
 相關資料:",192,,官方與機構,success,,2026-11-07 12:22:38
-page_013_ext_01,32,網頁,seed,,蓮花園休閒農業區－農業易遊網（網址格式錯誤）,(https://ezgo.ardswc.gov.tw/zh-tw/leisure-area/1529/),農業易遊網,,,,0,,官方與機構,failed,InvalidSchema: No connection adapters were found for '(https://ezgo.ardswc.gov.tw/zh-tw/leisure-area/1529/)',2026-11-07 12:03:32
+page_013_ext_01,32,網頁,seed,,蓮花園休閒農業區－農業易遊網,https://ezgo.ardswc.gov.tw/zh-tw/leisure-area/1529/,農業易遊網,,,,0,,官方與機構,failed,原爬取失敗（歷史紀錄）：原匯入網址誤含一對半形括號，requests 擲出 InvalidSchema。已於 2026-12-22 勘誤移除括號，並以 HTTP GET 複測（200，頁面標題為「蓮花園休閒農業區－農業易遊網」）；本列正文未重新擷取，故保留 failed。,2026-11-07 12:03:32
 page_013_ext_20,31,網頁,internal,,經濟部觀音產業園區資源（無法存取）－廠商位置平面圖.jpg,https://www.bip.gov.tw/iphw/kuangin/images/content/廠商位置平面圖.jpg,經濟部觀音產業園區服務中心,,,,0,,官方與機構,unavailable,content is not HTML: image/jpeg,2026-11-07 12:07:27
 page_013_ext_52,51,網頁,internal,,桃園市戶政資訊網（連線失敗）,http://household.tycg.gov.tw/index.php,桃園市戶政資訊網,,,,0,,官方與機構,failed,"ConnectionError: HTTPConnectionPool(host='household.tycg.gov.tw', port=80): Max retries exceeded with url: /index.php (Caused by NewConnectionError(""HTTPConnection(host='household.tycg.gov.tw', port=80): Failed to establish a new connection: [Errno 101] Network is unreachable""))",2026-11-07 12:09:04
 page_013_ext_130,31,網頁,internal,,經濟部觀音產業園區資源（無法存取）－rss.jsp?t=1,https://www.bip.gov.tw/iphw/kuangin/rss/rss.jsp?t=1,經濟部觀音產業園區服務中心,,,,0,,官方與機構,unavailable,content is not HTML: application/rss+xml;charset=UTF-8,2026-11-07 12:13:10

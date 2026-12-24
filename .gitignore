@@ -4,3 +4,9 @@ __pycache__/
 .DS_Store
 .chrome-profile/
 *.tmp.png
+
+# 本機重建工作區：模型權重、虛擬環境、下載快取、個別音訊與 QA 暫存檔
+# 不納入版本控制；成片、字幕、修正後的 SQL 與說明文件才進提交。
+video_work/
+voice_work/
+database/_check/
